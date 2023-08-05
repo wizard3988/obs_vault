@@ -1,2 +1,2 @@
-# OBS_Study
- 所有關於Study的筆記
+# Study 保險庫
+所有關於Study的筆記
