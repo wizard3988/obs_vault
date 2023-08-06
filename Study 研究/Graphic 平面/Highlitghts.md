@@ -17,3 +17,7 @@ The word “uniform: is key here
 
 # Qualitative Issues 定性的問題
 Perceptions 看法, Conventions 慣例, Proximity 鄰近
+
+## Lines
+The lines has three functions
+
