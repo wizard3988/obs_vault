@@ -1,5 +1,5 @@
 
-TAG: #Graphicdesign #Logo 
+TAG: #Graphicdesign #Logo #Information 
 
 Blogs such as Brand New celebrate logo redesigns and tend to talk more about the font and color choices than what the companies really represent.
 
@@ -14,3 +14,6 @@ First published in 1935, the Federal Highway Administration’s (FHWA) “Manual
 (MUTCD) states that it “shall be recognized as the national standard for all traffic control devices installed on any street, highway bikeway, or rivate road open to public travel”
 
 The word “uniform: is key here
+
+# #
+
