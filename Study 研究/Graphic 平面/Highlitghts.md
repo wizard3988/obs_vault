@@ -23,3 +23,6 @@ The lines has three functions
 - As the definition of an edge or boundary of an area or object (a container of space)  為區域對象的邊界或邊緣下定義
 - As a connection or pointer from one object to another (or from an object to its label) 為兩個物件作為連結點或指引
 - As a linear elements, such as a road or trackage (軌跡), in maps and diagrams, connoting something that we know as width but whose function is one dimensional.
+
+# Unintended consequences of shape 無意的形狀
+
