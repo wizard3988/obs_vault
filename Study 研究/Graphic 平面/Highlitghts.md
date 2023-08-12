@@ -26,3 +26,7 @@ The lines has three functions
 
 # Unintended consequences of shape 無意的形狀
 
+![[IMG_0716.jpeg]]
+The vertical measurement of each triangle represents distance of depth and the horizainal base represents a perioid of time. When you connect the three points they make a triangle. That‘s differnet.
+
+### Triangle 三角形
