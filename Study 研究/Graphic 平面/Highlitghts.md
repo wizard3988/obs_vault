@@ -30,4 +30,6 @@ The lines has three functions
 The vertical measurement of each triangle represents distance of depth and the horizainal base represents a perioid of time. When you connect the three points they make a triangle. That‘s differnet.
 
 ### Triangle 三角形
-A triangle defines an area, and a comparison of triangles suggests that there is meaning in their proportions and areas.
+A triangle defines an area, and a comparison of triangles suggests that there is meaning in their proportions and areas. A wide, short triangle should intuitively connote something different than a narrow, tall triangle. But in this case that is untrue: the porpotion and size of triangles mean nothing.  三角形定義一個區域
+
+
