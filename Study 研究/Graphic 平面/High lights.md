@@ -10,7 +10,7 @@ But as more competitions pop up, it is important for designers to examine how co
 
 First published in 1935, the Federal Highway Administration’s (FHWA) “Manual on Uniform Traffic Control” (MUTCD)
 
-(MUTCD) states that it “shall be recognized as the national standard for all traffic control devices installed on any street, highway bikeway, or rivate road open to public travel”
+(MUTCD) states that it “shall be recognized as the national standard for all traffic control devices installed on any street, highway bikeway, or private road open to public travel”
 
 The word “uniform: is key here
 
@@ -26,9 +26,9 @@ The lines has three functions
 # Unintended consequences of shape 無意的形狀
 
 ![[IMG_0716.jpeg]]
-The vertical measurement of each triangle represents distance of depth and the horizainal base represents a perioid of time. When you connect the three points they make a triangle. That‘s differnet.
+The vertical measurement of each triangle represents distance of depth and the horizainal base represents a perioid of time. When you connect the three points they make a triangle. That‘s different.
 
 ### Triangle 三角形
-A triangle defines an area, and a comparison of triangles suggests that there is meaning in their proportions and areas. A wide, short triangle should intuitively connote something different than a narrow, tall triangle. But in this case that is untrue: the porpotion and size of triangles mean nothing.  三角形定義一個區域
+A triangle defines an area, and a comparison of triangles suggests that there is meaning in their proportions and areas. A wide, short triangle should intuitively connote something different than a narrow, tall triangle. But in this case that is untrue: the proportion and size of triangles mean nothing.  三角形定義一個區域
 
 
