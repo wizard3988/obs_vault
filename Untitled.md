@@ -20,4 +20,8 @@ If some sign is needed at all, it should be one of confirmation, to make a visit
 
 If a message is too big or too visually loud, if it overwhelms and negates other things such as 
 - The feeling (感受) 
-- Architectural materials（） the play of light, reflections, the texture of surfaces, transparency, distant views
+- Architectural materials（建築材質） 
+- The play of light reflections (燈的擺放)
+- The texture of surfaces (表面的材質）
+- Transparency (透明度) 
+- Distant views (景深)
