@@ -12,4 +12,8 @@ Environmental graphic designers, generally working behind the scenes, can have s
 - **The basics of architecture **(建築基礎)
 - Industrial design (工業設計)
 - Color theory （色彩學）
-- graphic design and typography
+- Graphic design and typography
+
+# 序二
+
+If some sign is needed at all, it should be one of confirmation, to make a visitor comfortable with the path taken.
