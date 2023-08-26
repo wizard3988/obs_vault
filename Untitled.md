@@ -17,3 +17,7 @@ Environmental graphic designers, generally working behind the scenes, can have s
 # 序二
 
 If some sign is needed at all, it should be one of confirmation, to make a visitor comfortable with the path taken.
+
+If a message is too big or too visually loud, if it overwhelms and negates other things such as 
+- The feeling (感受) 
+- Architectural materials（） the play of light, reflections, the texture of surfaces, transparency, distant views
