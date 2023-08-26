@@ -1,4 +1,4 @@
-#Guideline 
+#Guideline #information 
 
 Blogs such as Brand New celebrate logo redesigns and tend to talk more about the font and color choices than what the companies really represent.
 
