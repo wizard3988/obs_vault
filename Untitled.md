@@ -5,4 +5,5 @@ Source: https://www.wiley.com/en-us/Signage+and+Wayfinding+Design%3A+A+Complete+
 
 # 序
 
-Environmental graphic design  plays a role in  both aspects of these places
+Environmental graphic designers, generally working behind the scenes, can have significant impact on how we experience the physical world.
+由於工作的內容通常會直接影響到人們的行動，Enviromental deisgner 
