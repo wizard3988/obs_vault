@@ -25,5 +25,5 @@ If a message is too big or too visually loud, if it overwhelms and negates other
 - The texture of surfaces (表面的材質）
 - Transparency (透明度) 
 - Distant views (景深)
+ Then the message is not quite right
  
-Then the message is not quite right
