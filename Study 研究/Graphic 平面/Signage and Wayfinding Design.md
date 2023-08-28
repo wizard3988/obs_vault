@@ -29,5 +29,7 @@ If a message is too big or too visually loud, if it overwhelms and negates other
 
 # What is Environmental Graphic Design?
 
+> 	our need to hear and be heard, see and be seen, touch and be touched, that is, to communicate with our fellow human is fundamental to our well-being and, indeed, our survival.
+
 
  
