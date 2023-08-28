@@ -27,5 +27,7 @@ If a message is too big or too visually loud, if it overwhelms and negates other
 - Distant views (景深)
  Then the message is not quite right
 
+# What is Environmental Graphic Design?
+
 
  
