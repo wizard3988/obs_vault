@@ -26,4 +26,6 @@ If a message is too big or too visually loud, if it overwhelms and negates other
 - Transparency (透明度) 
 - Distant views (景深)
  Then the message is not quite right
+
+
  
