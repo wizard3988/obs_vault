@@ -33,5 +33,4 @@ If a message is too big or too visually loud, if it overwhelms and negates other
 
 As cites grew and mobility increased, making the built environment more complex , people‘s need for information to better understand, navigate , and use their surroundings also grew.
 
-
  
