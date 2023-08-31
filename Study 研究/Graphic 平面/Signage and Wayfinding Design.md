@@ -31,5 +31,5 @@ If a message is too big or too visually loud, if it overwhelms and negates other
 
 > 	our need to hear and be heard, see and be seen, touch and be touched, that is, to communicate with our fellow human is fundamental to our well-being and, indeed, our survival.
 
-
+As cites grew and mobility increased, making the built enviroment more 
  
