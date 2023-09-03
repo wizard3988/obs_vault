@@ -30,7 +30,21 @@ If a message is too big or too visually loud, if it overwhelms and negates other
 # What is Environmental Graphic Design?
 
 > 	our need to hear and be heard, see and be seen, touch and be touched, that is, to communicate with our fellow human is fundamental to our well-being and, indeed, our survival.
+> 	
+As cites grew and mobility increased, making the built environment more complex , people‘s need for information to better understand, navigate , and use their surroundings also grew, the word *enhance* is key
+Most notably that architectural graphics encompassed the planning and communication of information on 3 D objects in the built environment
 
-As cites grew and mobility increased, making the built environment more complex , people‘s need for information to better understand, navigate , and use their surroundings also grew.
+延伸資料：
+SEGD
+The SEDG (Society of Experimental Graphic Design) is a global community of professionals who create experiences that connect people to place.
 
- 
+# The spectrum of EGD activity
+
+![[IMG_0772.jpeg]]
+
+## Signage and way-finding（指示/指路）
+Which orients people to a site and helps them navigate
+
+
+- Interpretation （翻譯）- which tells a story about a site
+- Placemaking - Which creates a distinctive image for a site
