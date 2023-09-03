@@ -44,7 +44,7 @@ The SEDG (Society of Experimental Graphic Design) is a global community of profe
 
 ## Signage and way-finding（指示/指路）
 Which orients people to a site and helps them navigate
-
+Typically, the primary objective of a signage program is to help people find their way through an environment, whereas effective 
 
 - Interpretation （翻譯）- which tells a story about a site
 - Placemaking - Which creates a distinctive image for a site
