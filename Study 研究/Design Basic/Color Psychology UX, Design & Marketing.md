@@ -10,3 +10,5 @@ Introduction
 ### 1.6 Color models and primary colors
 ![[IMG_0869.jpeg]]
 Primary Colors are colors that can combined to build all other colors in the color spectrum
+### 1.7 Some key color terms
+Three pf the key techinical terms that helps us understand the link between color and emotion are **hue**, **brightness**, and **saturation**
