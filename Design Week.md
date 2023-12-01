@@ -22,5 +22,8 @@ Pollinator path maker.
 “Problem solving” -> Rethinking System
 “Exhibitions/debate/research” -> Enacted speculations, or testing ground
 #### Testing Ground
-Zoöp -project
+
+**Zoöp -project**
 - An organization model for cooperation between humans and other-than-human life, that safeguards in their life.
+**New Store**
+- As a designer we should asking ourself, do we really need to create new stuff?
