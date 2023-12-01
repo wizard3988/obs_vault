@@ -27,3 +27,5 @@ Pollinator path maker.
 - An organization model for cooperation between humans and other-than-human life, that safeguards in their life.
 **New Store**
 - As a designer we should asking ourself, do we really need to create new stuff?
+
+### Elastic Bridging
