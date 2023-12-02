@@ -27,3 +27,12 @@ Pollinator path maker.
 - An organization model for cooperation between humans and other-than-human life, that safeguards in their life.
 **New Store**
 - As a designer we should asking ourself, do we really need to create new stuff?
+
+## Elastic Design
+### Trends in Technology
+- High available of data
+- Applied AI
+- Digital Future (Super App)
+- Web 3
+- Immersive Reality
+- Cloud
