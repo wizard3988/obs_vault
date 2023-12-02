@@ -14,28 +14,35 @@ Aric 提出幾個論點
 > 	Can we look at the center in the different kind of form?
 
 介紹了男人、女人不同時期為中心的思維
+![[Da_Vinci_Vitruve_Luc_Viatour.jpg]]
+提到了幾個 Project
 - Design by animal project - Swedish
+- Terraform the monarch sanctuary - New York 
+https://www.terreform.org/monarch-sanctuary
+- Andres JaqueOffice - Spain. 
+https://officeforpoliticalinnovation.com/
+- Pollinator path maker.
+https://pollinator.art/pathmaker
 
-Designing with/using other life
-Designing 
+> 	Designing with/using other life 
+> 	為誰設計，用甚麼來做設計
+### Culture Institutions 文化機構
+而如何實踐，Aric 提提了幾個方向
 
-Tereform, the monarch santuaary - New York
-
-Andres JaqueOffice - Spain. 
-
-Pollinator path maker.
-
-### Culture Institutions
 “Problem solving” -> Rethinking System
 “Exhibitions/debate/research” -> Enacted speculations, or testing ground
-#### Testing Ground
+#### Testing Ground 案例
 
-**Zoöp -project**
+**Zoöp -project** 
 - An organization model for cooperation between humans and other-than-human life, that safeguards in their life.
-**New Store**
-- As a designer we should asking ourself, do we really need to create new stuff?
+https://zoop.earth/
 
-## Elastic Design
+> 	As a designer we should asking ourself, do we really need to create new stuff?
+
+## Elastic Design 彈性設計
+
+講者﹔
+Srini Srinivasan 認為面對新科技的到來我們擋不住，身為設計師的我們不用害怕隨時保持彈性
 ### Trends in Technology
 - High available of data
 - Applied AI
