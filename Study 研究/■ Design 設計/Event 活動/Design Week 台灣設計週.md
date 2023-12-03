@@ -74,3 +74,11 @@ Katarzyna Matul
 Www.Tyiko.Com
 
 AI is happening, if you‘re thinking right now it‘s too late, you need to think forward it, think of the future 
+
+AI has two sides
+Passive (Weak) AI
+Active (Power) AI - Estimate outcome based on relevance
+
+1. Deign is a series od decisioms
+2. Design is a tool to ()
+3. De. Sign is the sign of God in ur hands
