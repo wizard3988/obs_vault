@@ -53,3 +53,21 @@ Srini Srinivasan 認為面對新科技的到來我們擋不住，身為設計師
 
 12/3 (Sun)
 Polish Graphic Design
+
+Polish Poster
+The reason is popular ofc for designer, also some communist in the back
+At that time Polish Poster is on a very high ground, support by money which is very weird
+
+People who do Polish Poster normally are illustrator, this tell us how transform ur position into other position
+
+
+AI
+
+I see Ai as a big process, mention about Industry revolution, talking about tghe history about computer, back in the day computer is for scinece
+
+And it‘s crucial that when you born under computer, because that‘s ur rewards that‘s not special to you
+
+When photography invented, many artist are terrified
+
+Katarzyna Matul
+
