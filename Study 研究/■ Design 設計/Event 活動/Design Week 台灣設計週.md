@@ -62,8 +62,7 @@ At that time Polish Poster is on a very high ground, support by money which is v
 
 People who do Polish Poster normally are illustrator, this tell us how transform ur position into other position
 
-
-AI
+## AI
 
 I see Ai as a big process, mention about Industry revolution, talking about tghe history about computer, back in the day computer is for scinece
 
