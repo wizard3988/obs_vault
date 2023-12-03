@@ -50,3 +50,6 @@ Srini Srinivasan 認為面對新科技的到來我們擋不住，身為設計師
 - Web 3
 - Immersive Reality
 - Cloud
+
+12/3 (Sun)
+Polish Graphic Design
