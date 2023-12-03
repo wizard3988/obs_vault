@@ -71,3 +71,6 @@ When photography invented, many artist are terrified
 
 Katarzyna Matul
 
+Www.Tyiko.Com
+
+AI is happening, if you‘re thinking right now it‘s too late, you need to think forward it, think of the future 
