@@ -82,3 +82,7 @@ Active (Power) AI - Estimate outcome based on relevance
 1. Deign is a series od decisioms
 2. Design is a tool to ()
 3. De. Sign is the sign of God in ur hands
+
+AI 不彈性，AI 只注意結果，你餵了什麼它就出什麼
+所有的演算法都是要有原因
+軟技術，你必須去學習一些你不是在電腦上完成的，多去和人交流，開發你腦袋，暸解你的創意
