@@ -86,3 +86,9 @@ Active (Power) AI - Estimate outcome based on relevance
 AI 不彈性，AI 只注意結果，你餵了什麼它就出什麼
 所有的演算法都是要有原因
 軟技術，你必須去學習一些你不是在電腦上完成的，多去和人交流，開發你腦袋，暸解你的創意
+
+Alan Wang
+
+以“蘋果日報”提及其過往傳統畫法的分鏡來繪製 CG
+Stability. Ai
+提到了“Senior”的重要，這些 Senior 是要有情感且有決定權的人來決定是否用 AI
