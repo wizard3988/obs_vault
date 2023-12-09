@@ -54,6 +54,7 @@ Srini Srinivasan 認為面對新科技的到來我們擋不住，身為設計師
 ## 台灣 x 波蘭設計論壇-AI接力・設計接棒 Taiwan X Poland Design Forum: Illustration and Graphic Design In the Coming Ai
 
 12/3 (Sun)
+
 Polish Graphic Design
 
 Polish Poster
