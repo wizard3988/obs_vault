@@ -9,13 +9,14 @@ https://nieuweinstituut.nl/
 Aric 提到現在的品牌雖然強調減少水的使用、碳足跡或是使用環保的材質再製他們的商品、計劃，不過這些品牌或公司並沒有去執行能復原(Recover)地球的行為，並認為我們大家的意識必須要從 Less Bad 提升到 Being Good 做出能對地球環境好的行為
 
 Aric 提出幾個論點
-### Human Centered
+## Human Centered
 
 > 	Can we look at the center in the different kind of form?
 
 介紹了男人、女人不同時期為中心的思維
 ![[Da_Vinci_Vitruve_Luc_Viatour.jpg]]
 提到了幾個 Project
+
 - Design by animal project - Swedish
 - Terraform the monarch sanctuary - New York 
 https://www.terreform.org/monarch-sanctuary
@@ -26,9 +27,9 @@ https://pollinator.art/pathmaker
 
 > 	Designing with/using other life 
 > 	為誰設計，用甚麼來做設計
-### Culture Institutions 文化機構
-而如何實踐，Aric 提提了幾個方向
+## Culture Institutions 文化機構
 
+而如何實踐，Aric 提提了幾個方向
 “Problem solving” -> Rethinking System
 “Exhibitions/debate/research” -> Enacted speculations, or testing ground
 #### Testing Ground 案例
@@ -38,12 +39,12 @@ https://pollinator.art/pathmaker
 https://zoop.earth/
 
 > 	As a designer we should asking ourself, do we really need to create new stuff?
-
 ## Elastic Design 彈性設計
 
 講者﹔
 Srini Srinivasan 認為面對新科技的到來我們擋不住，身為設計師的我們不用害怕隨時保持彈性
-### Trends in Technology
+## Trends in Technology
+
 - High available of data
 - Applied AI
 - Digital Future (Super App)
@@ -51,14 +52,16 @@ Srini Srinivasan 認為面對新科技的到來我們擋不住，身為設計師
 - Immersive Reality
 - Cloud
 
-## 台灣 x 波蘭設計論壇-AI接力・設計接棒 Taiwan X Poland Design Forum: Illustration and Graphic Design In the Coming Ai
+## 台灣 x 波蘭設計論壇-AI 接力・設計接棒 Taiwan X Poland Design Forum: Illustration and Graphic Design In the Coming Ai
 
-12/3 (Sun)
-Polish Graphic Design
+講者﹔
+Rene Wawrzkiewicz - 波蘭平面設計基金會 Polish Graphic Design Foundation
+## Polish Graphic Design
 
-Polish Poster
-The reason is popular ofc for designer, also some communist in the back
-At that time Polish Poster is on a very high ground, support by money which is very weird
+Polish Poster 波蘭海報
+提到波蘭海報為何有名以及其歷史發展，由於波蘭過去是個共產主義的國家，海報其功用作為一種傳達、宣傳，在當時共產政府下得到了大量資金，且這些海報設計師在當時是一個屬於高階的工作。
+
+
 
 People who do Polish Poster normally are illustrator, this tell us how transform ur position into other position
 
