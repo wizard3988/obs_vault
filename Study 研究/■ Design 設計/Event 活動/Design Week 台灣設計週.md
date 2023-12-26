@@ -57,11 +57,14 @@ Srini Srinivasan 認為面對新科技的到來我們擋不住，身為設計師
 
 Polish Graphic Design
 
-Polish Poster
+Polish Poster 波蘭海報
+
 The reason is popular ofc for designer, also some communist in the back
 At that time Polish Poster is on a very high ground, support by money which is very weird
 
 People who do Polish Poster normally are illustrator, this tell us how transform ur position into other position
+
+總結：當有新技術誕生時，你會感到驚恐，以波蘭過去的例子告訴設計師不用害怕改變
 
 ## AI
 
