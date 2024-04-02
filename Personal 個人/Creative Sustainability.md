@@ -9,3 +9,9 @@
 3. 設計思考 (Design thinking)
 4. 沉浸式學習 (Blended learning) 可能就是實習？
 6. **實際產出結果 (Strong connections to practical outcomes)**
+
+畢業重點 (The graduates of the programme)
+1. 努力的去了解？(The endeavour to understand)
+2. 調適系統現象跟弱點 (Address systemic phenomena & wicked problems)
+
+ 
