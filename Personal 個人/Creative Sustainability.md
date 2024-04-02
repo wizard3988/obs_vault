@@ -7,4 +7,4 @@
 教學目標（pedagogical approach）
 1. 整合教學（Integrating teaching & research）
 2. 案例分析 (Problem-based learning)
-3. 
+3. 設計思考
