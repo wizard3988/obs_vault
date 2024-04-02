@@ -33,7 +33,7 @@ Aalto 有哪些特色？
 
 - 12,000 euros per academic for **bachelor‘s degree** programmes. 
 （學士通常讀 3 年）
-- 15,000 euros per academic for **bachelor‘s degree** programmes. 
+- 15,000 euros per academic for **master‘s degree** programmes. 
 （碩士通常讀 2 年）
 
 ### Scholarships 獎學金
@@ -47,4 +47,3 @@ Aalto University scholarships cover either 50% (Category B) or 100% (Category A)
 ### How to apply for a scholarship?
 
 If you are a non-EU/EEA citizen, you can apply for the scholarship when you apply to Aalto University, scholarship **must be** applied during the application period. It is not possible to apply for the scholarship after the application period has ended.
-
