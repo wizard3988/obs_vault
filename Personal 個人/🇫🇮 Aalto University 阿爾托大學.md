@@ -25,7 +25,7 @@ Aalto 有哪些特色？
 # Aalto 科系
 
 ### Collaborative and Industrial Design (CoID) ![[IMG_0816.jpeg]]
-### Creative Sustainability ![[IMG_0818.jpeg]]
+### [[Creative Sustainability]] ![[IMG_0818.jpeg]]
 
 ## Scholarships and Tuition Fees 獎學金和學費
 
