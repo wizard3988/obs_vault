@@ -34,3 +34,5 @@
 ## Mikko Jalas
 Creative Sustainability, ARTS
 
+預期學習成果 Intended learning outcomes
+- 
