@@ -11,11 +11,19 @@
 4. 沉浸式學習 (Blended learning) 可能就是實習？
 6. **實際產出結果 (Strong connections to practical outcomes)**
 
-畢業重點 (The graduates of the programme)
+## 畢業重點 (The graduates of the programme)
+
 1. 努力的去了解？(The endeavour to understand)
 2. 調適系統現象跟弱點 (Address systemic phenomena & wicked problems)
 
-學習目標 (Programme description)
+## 學習目標 (Programme description)
+
+學習比重 Major studies
+- 主修 Advanced major studies 60 cr
+- 論文 Thesis 30 cr
+- 選修 Elective studies 30 cr
+
+
 
 
  
