@@ -26,5 +26,6 @@
 目標：
 1. Good theoretical and general knowledge of as well as artistic and practical expertise in their field of study as well as a general knowledge of the field of arts
 2. Knowledge and skills needed for independent (獨立) and demanding artistic work and for **multidisciplinary collaboration** （多面向合作） as well as knowledge and skills needed to apply scientific knowledge and scientific methods（科學可行之下解決）
-3. 
- 
+3. Knowledge and skills to perform, both independently and collaboratively, demanding expert, development and management duties of the field, and to cooperate internationally
+4. Knowledge and skills needed for education leading to a Doctor of Arts (Art and Design) degree and for lifelong learning
+5. Good language and communication skills for work in the field of arts and for international operations and cooperation
