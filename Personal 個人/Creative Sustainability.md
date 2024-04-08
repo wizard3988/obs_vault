@@ -29,3 +29,8 @@
 3. Knowledge and skills to perform, both independently and collaboratively, demanding expert, development and management duties of the field, and to cooperate internationally
 4. Knowledge and skills needed for education leading to a Doctor of Arts (Art and Design) degree and for lifelong learning
 5. Good language and communication skills for work in the field of arts and for international operations and cooperation
+
+系主任 Director of the Master‘s programme:
+## Mikko Jalas
+Creative Sustainability, ARTS
+
