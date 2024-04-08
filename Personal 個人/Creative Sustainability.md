@@ -23,7 +23,8 @@
 - 論文 Thesis 30 cr
 - 選修 Elective studies 30 cr
 
-
-
-
+目標：
+1. Good theoretical and general knowledge of as well as artistic and practical expertise in their field of study as well as a general knowledge of the field of arts
+2. Knowledge and skills needed for independent (獨立) and demanding artistic work and for **multidisciplinary collaboration** （多面向合作） as well as knowledge and skills needed to apply scientific knowledge and scientific methods（科學可行之下解決）
+3. 
  
