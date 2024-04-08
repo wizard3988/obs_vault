@@ -3,7 +3,7 @@
 官網：[https://www.aalto.fi/en/creative-sustainability]()
 是一個三方（藝術學院、商學院、化工院）一起的 programme, 你將與**不同領域**的學生一起學習、工作，組成一個團隊負責解決不同的問題（multidisciplinary team）and create novel（感覺會有論文）  sustainable solution 對於人、城市、工業、和商業環境。
 
-教學目標 (Pedagogical approach)
+#教學目標 (Pedagogical approach)
 1. 整合教學 (Integrating teaching & research)
 2. 案例分析 (Problem-based learning)
 3. 設計思考 (Design thinking)
@@ -13,5 +13,8 @@
 畢業重點 (The graduates of the programme)
 1. 努力的去了解？(The endeavour to understand)
 2. 調適系統現象跟弱點 (Address systemic phenomena & wicked problems)
+
+學習目標 (Programme description)
+
 
  
