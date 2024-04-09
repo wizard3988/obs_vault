@@ -35,4 +35,8 @@
 Creative Sustainability, ARTS
 
 預期學習成果 Intended learning outcomes
-- 
+- Systems thinking: Students are able to use systems thinking to create new holistic and critical understandings of complex sustainability challenges and socio-ecological relations.
+- Multidisciplinary competences: Students are able to work in teams with different experts and stakeholders, combine knowledge and skills from different disciplines, and co-create innovative solutions for real-life challenges.
+- Sustainability in materials use: Students understand the constraints on the use of natural resources, the principles of resource-efficiency, circular economy and innovation for new sustainable materials, and are able to use analytical tools for sustainable materials use.
+- Design thinking: Students are able to use tools and methods to support creativity and imagination and to facilitate dialogue, empathy and collaboration in creative processes.
+- Sustainability management: Students are able to develop, speak for and manage sustainability initiatives in businesses and other organizations, are able to work proactively to promote sustainable development through responsible business, and recognise the capacities of public policy in promoting sustainability innovation.
