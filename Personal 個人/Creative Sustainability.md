@@ -41,5 +41,6 @@ Creative Sustainability, ARTS
 - Design thinking: Students are able to use tools and methods to support creativity and imagination and to facilitate dialogue, empathy and collaboration in creative processes.
 - Sustainability management: Students are able to develop, speak for and manage sustainability initiatives in businesses and other organizations, are able to work proactively to promote sustainable development through responsible business, and recognise the capacities of public policy in promoting sustainability innovation.
 - 必修聯合課程
-- 
+- ![[IMG_1007.jpeg]]
+設計學位
 - ![[IMG_1008.jpeg]]
