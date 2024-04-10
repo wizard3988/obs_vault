@@ -24,7 +24,7 @@ Aalto 有哪些特色？
 台灣的一學期（約四個月 18 週）Aaltto 分為五個 period，就是每種課程約 6~7 週，好處就是可以短時間內高度入學習，半年內可以選非常多樣性的課程
 # Aalto 科系
 
-### Collaborative and Industrial Design (CoID) ![[IMG_0816.jpeg]]
+### [[Collaborative and Industrial Design]] (CoID) ![[IMG_0816.jpeg]]
 ### [[Creative Sustainability]] ![[IMG_0818.jpeg]]
 
 ## Scholarships and Tuition Fees 獎學金和學費
