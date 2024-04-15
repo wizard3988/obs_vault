@@ -17,6 +17,13 @@ AI automates an increasing part of our jobs and reduces demand for designers in 
 ### New Tools
 Generative AI (GenAiI)
 Large Language Models (LLMs)
-### Purpose
+### PRO
 Streaming their design processes - 精簡設計流程
-Eliminating manual task - 
+Eliminating manual task - 去除手動事項
+### CONS
+Designers be more productive & acquire some new superpowers
+
+# 2. Saturation 飽和度
+
+Supply of designers outstrips demand. Market is still uncertain.
+
