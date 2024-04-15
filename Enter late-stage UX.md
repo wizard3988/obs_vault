@@ -14,5 +14,9 @@ AI automates an increasing part of our jobs and reduces demand for designers in 
 
  ====*AI is both lifting you up and pushing you out.*
 
+### New Tools
 Generative AI (GenAiI)
 Large Language Models (LLMs)
+### Purpose
+Streaming their design processes - 精簡設計流程
+Eliminating manual task - 
