@@ -1,2 +1,0 @@
-# Collaborative and Industrial Design 
-
