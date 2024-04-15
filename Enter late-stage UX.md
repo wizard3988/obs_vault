@@ -1,0 +1,1 @@
+Talking about capitalism, late-stage UX is characterized by its **market saturation (市場飽和）**, heavy focus on **financial growth（財務增長）**, **commoditization (商品化)**, and increased finacialization.
