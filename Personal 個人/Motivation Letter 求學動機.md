@@ -1,3 +1,5 @@
+## DAFT
+
 在我成長的階段，家庭時常讓我們接觸戶外、接觸不同文化，其中我看到了人與人不同的遭遇、人無視環境進而破壞等種種，每一次的發現都讓我知道人和環境的依賴和責任緊密度，也更讓我認定生為人應具備關懷社會關懷環境的責任的極大重要性，我參與淨灘、淨山自備環保餐具，買二手衣或是買有永續認證的商品，努力且將自己的生活環繞在永續，而今天我想將我所擁有的熱情專業化，進而有了申請學校的動機
 
 本身為設計科畢業，經歷大學設計課程，再到實際出社會做了設計工作，其中累積大量美感和創意，在三年的工作經驗裡，我在設計領域學到最大的就是設計它是有教育成分在的且他應該是有溫度的，以手機介面裡的按鈕為例，按鈕置放位置會因為每個使用者習慣而有不同，我們設計師必須去調查且克服不同挑戰去改良而設計出新的位置，順利的流程在無意識中也教育了使用者這樣的擺放是友善且良好的。教育是永續中非常重要的一部分因為它會改變人的思考進而有所行動，而我希望帶著設計專業能力與我成長背景所擁有的同理心，重新思考這個社會架構用新方法在可行的範圍內架起人與環境人與人之間的橋樑，設計並非無止盡的創新，有時候我們僅需要審視現有的其中去做改良。
@@ -5,6 +7,8 @@
 科技不斷地進步持續為永續注入一股活水之外，除了嚴守保護環境的責任，更不能忘了其中的人與人，工作薪資的平衡、上下游供應商的追溯，等各種碳排放量，這些都是該考慮進去的，而如何更實際的達成這些要求，我認爲 aalto 跨領域課程的開放和擁有的資源能讓我接觸不同背景的人激發出改變，我相信我所擁有的熱誠和態度能持續讓我在永續上有所貢獻。
 
 --———————-
+
+## V1 
 
 在我成長的過程中，家庭時常給予我實地接觸戶外和不同文化的機會，看到也意識到地球上的種種，隨著年齡的增長，我知道生為人應具備了解不同社會階層和環境的責任。除了家庭背景，我持續關注我們與環境之間的關係，以及思考我們留給後代的遺產。我看到了氣候變化、資源枯竭和生物多樣性流失等問題，這些都是急需應對的挑戰。我以個人實踐永續，如參與淨灘、淨山活動，以及支持永續認證的商品，然而，我更認為實現永續發展不僅需要在技術和環境保護方面取得進步，也需要重新檢視和重塑社會結構，建立更加公平和包容的社會制度。因此，我希望能夠在學術和專業領域中進一步探索永續發展的議題，並尋找創新的解決方案，以應對當前社會和環境所面臨的挑戰。
 
@@ -27,3 +31,7 @@ Having grown up in Taiwan, I have developed a deep understanding of local sustai
 In addition, I will actively participate in actual design work, transforming theoretical knowledge into practical action. I plan to find practical projects in sustainable design, such as architecture, product design, or even society systems. Through collaboration with relevant organizations or professional teams, I will apply the sustainable concepts and solutions I have learned to actual design projects.
 
 On this journey, I am confident that the openness and richness of the school's interdisciplinary courses will be an excellent platform for my learning. I look forward to being able to communicate and learn with people from different backgrounds through these courses, broaden my horizons, and explore more possibilities for sustainable development. This will be a rich and challenging experience, and I believe that I will continue to grow and learn in the process, and fully prepare for the future path of sustainable design.
+
+--————————
+
+## V 2
