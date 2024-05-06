@@ -102,3 +102,7 @@ The challenges behind sustainability are indeed immense and weighty. Reflecting 
 
 ## V 6
 
+“What makes us human is we have the imagination to be creative”
+設計無所不在，我們身處的現今社會大部分都已被設計過，社會的體制、文明，人類會不斷的創造去重塑自己的文化，這充滿交涉、爭執的複雜過程會產生各種後果，無論這些後果是有意識的抑或是無意識的，但也正因為人類有能力想像未來、轉變現在，這都讓我們去思考如何主動且有意識的去改變。
+
+設計師在這個社會中扮演社在過去大學以商業學系畢業，順勢進入到設計產業做了三年的多媒體設計，最常被問到的問題就是“這個設計好在哪？”
