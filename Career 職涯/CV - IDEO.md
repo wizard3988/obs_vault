@@ -1,5 +1,5 @@
 投職原因：
-算是以一個粉絲心態去求職，佩服IDEO的Design System 以及 Human Centre 的設計核心。
+算是以一個粉絲心態去求職，佩服IDEO的Design System 以及 Human Centre 的設計核心，以自我推薦的去求職希望能有一職缺或是實習的機會
 
 -
 
