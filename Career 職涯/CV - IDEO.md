@@ -1,3 +1,8 @@
+投職原因：
+算是以一個粉絲心態去求職，佩服IDEO的Design System 以及 Human Centre 的設計核心。
+
+-
+
 Dear Hiring Team at IDEO,
 
 I hope this message finds you well. 
