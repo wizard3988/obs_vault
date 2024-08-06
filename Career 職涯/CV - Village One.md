@@ -13,3 +13,5 @@ The salary for this position is up to 5500€/ month (up to 66k/year)
 #### 公司背景：
 一個位於德國柏林的工作室，從官網給出的訊息感覺這個小工作室是強調 **合作、有意義、謹慎篩選客戶的**一間公司，公司成員包括策略、前端開法、後端開發、設計。
 #### CV:
+
+Dear Hiring Team at 
