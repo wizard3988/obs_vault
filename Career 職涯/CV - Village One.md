@@ -28,4 +28,4 @@ Here are few skill I’ve done during the time:
 - 2D animation (Blender based)
 - Illustration (Vector Art)
 
-I may not the most experienced  
+To be transparent with the hiring team, I’m currently aiming to study abroad, study Creative Sustainability in Aalto University, in the same time I can show my skills and ability, that’s why remote work and flexible working time sound really on click.  
