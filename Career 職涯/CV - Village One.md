@@ -18,9 +18,11 @@ Dear Hiring Team at Village One
 
 Previously I’m a Multimedia Designer for Steed Technology Co. Ltd. A startup in Taiwan. I spent lots of time rethink how design contribute to the society and give positive impact. I keep this as a core during my work and lifestyle, that tells me I should take more responsibility and awareness to be a better designer. Just a glaze 3 years past I resign the job and seeking for a change, Then I saw Village One, I amazed by your vision and the transparent information they simply line up my vision too, it brights me up and I’m excited and humbled hoping for this opportunity.
 
-During the past 3 years of employment, I help Steed Technology Co. Ltd. design an E-learning product called Seymour. This experience required me to do lots of research and experience including in-house brain-storming, design thinking, cooperating with content & engineer department and analyze feedbacks from different stack holder , I handle one vision refresh project with client’s designer, propose different styles, express the design language. Few things I’ve learned and created during this employment are
+During the past 3 years of employment, I help Steed Technology Co. Ltd. design an E-learning product called Seymour. This experience required me to do lots of research and experience including in-house brain-storming, design thinking, cooperating with content & engineer department and analyze feedbacks from different stack holders, for the business I propose vision refresh project once with client’s designer, discussed the needs, the pain-points and express the design language accordantly. 
 
-- User Interface (Responsive, Accessible Friendly)
+Here are few skill I’ve done and created during the time:
+
+- Product User Interface Design (Responsive, Accessible Friendly)
 - User Research (Empathy, Understand user’s need)
 - 2D animation
 - Illustration
