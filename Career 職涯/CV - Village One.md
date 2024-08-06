@@ -31,3 +31,6 @@ Here are few skill I’ve done during the time:
 To be transparent with the hiring team, I’m currently aiming to study abroad, study Creative Sustainability in Aalto University, that’s why a remote work and flexible working time sound really on click and in the same time use the earn for my study, but this is just in my perspective, for hiring team this can be a concern sometimes, it’s understandable.
 
 I’m gratefully thank you for reading this, if hiring team have any concern or need more information, I’m really happy to help that.
+
+
+Previously I was a Multimedia Designer for Steed Technology Co. Ltd. A startup in Taiwan. I spent lots of time thinking about how design contributes to society and has a positive impact. I keep this as a core during my work and lifestyle, which tells me I should take more responsibility and awareness to be a better designer. Just a glaze 3 years past I resigned from the job and sought a change, Then I saw Village One, I was amazed by your vision and the transparent information they simply line up with my vision too, it brights me up and I’m excited and humbled hoping for this opportunity.
