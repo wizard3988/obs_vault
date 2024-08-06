@@ -16,3 +16,4 @@ The salary for this position is up to 5500€/ month (up to 66k/year)
 
 Dear Hiring Team at Village One
 
+I’m writing to express my strong interest in Digital Designer at Village One, 
