@@ -16,4 +16,4 @@ The salary for this position is up to 5500€/ month (up to 66k/year)
 
 Dear Hiring Team at Village One
 
-I am a designer 
+Previously I’m a Multimedia Designer  
