@@ -23,7 +23,7 @@ During the past 3 years of employment, I help Steed Technology Co. Ltd. design a
 Here are few skill I’ve done and created during the time:
 
 - Web App User Interface Design (Responsive, Accessible Friendly)
-- User Research (Empathy, Understand user’s need)
+- User Research (Analyze Survey, )
 - 2D animation
 - Illustration
  
