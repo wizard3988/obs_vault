@@ -23,3 +23,4 @@ During the past 3 years of employment, I help Steed Technology Co. Ltd. design a
 - User Interface (Accessible Friendly)
 - User Research (Empathy, Understand user’s need)
 - 2D animation
+- Illustration
