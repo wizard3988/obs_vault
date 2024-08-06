@@ -20,11 +20,12 @@ Previously I’m a Multimedia Designer for Steed Technology Co. Ltd. A startup i
 
 During the past 3 years of employment, I help Steed Technology Co. Ltd. design an E-learning product called Seymour. This experience required me to do lots of research and experience including in-house brain-storming, design thinking, cooperating with content & engineer department and analyze feedbacks from different stack holders, for the business I propose vision refresh project once with client’s designer, discussed the needs, the pain-points and express the design language accordantly. 
 
-Here are few skill I’ve done and created during the time:
+Here are few skill I’ve done during the time:
+(Can look more details in the portfolio)
 
 - Web App User Interface Design (Responsive, Accessible Friendly)
-- User Research (Analyze Survey, )
-- 2D animation
-- Illustration
- 
-Ethical project choose is really important
+- User Research (Analyze Survey, Adjust Feedbacks)
+- 2D animation (Blender based)
+- Illustration (Vector Art)
+
+I may not the most experienced  
