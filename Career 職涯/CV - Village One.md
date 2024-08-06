@@ -32,6 +32,8 @@ To be transparent with the hiring team, I’m currently aiming to study abroad, 
 
 I’m gratefully thank you for reading this, if hiring team have any concern or need more information, I’m really happy to help that.
 
+---
+
 
 Dear Hiring Team at Village One
 
