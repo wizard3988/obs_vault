@@ -16,4 +16,4 @@ The salary for this position is up to 5500€/ month (up to 66k/year)
 
 Dear Hiring Team at Village One
 
-Previously I’m a Multimedia Designer for Steed Techonology Co. Ltd. A startup in Taiwan. During this 3 years of employment I contribute 
+Previously I’m a Multimedia Designer for Steed Technology Co. Ltd. A startup in Taiwan, just a glaze 3 years past, I resign the job,  
