@@ -51,5 +51,8 @@ Here are a few skills I’ve done during this time:
 
 To offer full transparency, I am currently aiming to pursue my studies abroad at Aalto University, focusing on Creative Sustainability. I believe that remote work and flexible working hours offer an ideal solution for me to support my education financially while contributing effectively to the team. While I understand that this may raise concerns for the hiring team, I am confident in my ability to manage both responsibilities successfully.
 
+Warm regards,
+
+WEI-TSE TANG
 
 
