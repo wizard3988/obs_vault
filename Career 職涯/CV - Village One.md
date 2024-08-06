@@ -20,7 +20,9 @@ Previously I’m a Multimedia Designer for Steed Technology Co. Ltd. A startup i
 
 During the past 3 years of employment, I help Steed Technology Co. Ltd. design an E-learning product called Seymour. I participate in-house brain-storming and design thinking as well cooperate with content & engineer department, I handle one vision refresh project with client’s designer, propose different styles, express the design language. Few things I’ve learned and created during this employment are
 
-- User Interface (Accessible Friendly)
+- User Interface (Responsive, Accessible Friendly)
 - User Research (Empathy, Understand user’s need)
 - 2D animation
 - Illustration
+ 
+Ethical project choose is really important
