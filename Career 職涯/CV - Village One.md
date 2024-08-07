@@ -56,3 +56,28 @@ Warm regards,
 WEI-TSE TANG
 
 
+---
+**Dear Hiring Team at Village One,**
+
+I am writing to express my enthusiasm for the Digital Designer position at Village One. With three years of experience at Steed Technology Co. Ltd., a startup in Taiwan, I have honed my skills in design, user research, and collaboration. Throughout my career, I have consistently prioritized the societal impact of design, striving to create meaningful and positive experiences for users. This principle has guided my work and remains central to my professional and personal ethos.
+
+In my previous role as a Multimedia Designer at Steed Technology Co. Ltd., I played a pivotal role in developing the E-learning product Seymour®. My contributions spanned research, in-house brainstorming, design thinking, and close collaboration with the content and engineering teams. One of my significant achievements was proposing and leading a vision refresh project, which aligned the client's design language with business needs, resulting in enhanced user engagement and satisfaction.
+
+Some of the key skills I bring include:
+
+- **Web App User Interface Design**: Creating responsive, accessible-friendly designs.
+- **User Research**: Conducting surveys, analyzing feedback, and implementing improvements.
+- **2D Animation**: Developing engaging animations using Blender.
+- **Illustration**: Crafting detailed vector art.
+
+For further insights into my work, please refer to my portfolio.
+
+I am particularly drawn to Village One because of the alignment between your vision and my own. The transparency and purpose-driven approach of your organization resonate deeply with me, and I am excited about the possibility of contributing to your team.
+
+In the spirit of transparency, I am currently preparing to pursue studies at Aalto University in Creative Sustainability. I believe remote work and flexible hours would allow me to effectively balance my educational goals with my professional contributions to Village One. I understand that this may raise concerns, and I genuinely respect the importance of this decision for your team. However, I am confident in my ability to manage both responsibilities effectively and would be grateful for the opportunity to discuss how we can make this arrangement work.
+
+Thank you for considering my application. I would be thrilled to discuss how I can contribute to Village One and look forward to the possibility of an interview.
+
+**Warm regards,**
+
+**WEI-TSE TANG**
