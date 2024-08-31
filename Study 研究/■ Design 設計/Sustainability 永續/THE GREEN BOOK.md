@@ -5,7 +5,7 @@
 - 土地開發商動工前，必須提供該法案 110%的「 [生物多樣性淨收益 Biodiversity Net Gains, BNG](https://www.gov.uk/guidance/understanding-biodiversity-net-gain#what-bng-is) 」執行方法包刮復原現場貨場外的生物棲息環境，廠商也可向政府購買相當金額的「 [生物信用額度 Biodiversity Credits, Biocredits](https://csr.cw.com.tw/article/42955) 」
 
 實現淨零碳排有三階段
-#### 1. 碳盤查 Disclosure
+#### 1. [碳盤查 Disclosure](https://www.tejwin.com/insight/carbon-footprint-verification/)
 碳盤查就像幫企業做健康檢查，檢查總碳排放，再依結果分析哪個營運環節（生產、銷售、供應等）是主要排放熱點，了解後去比較，評估並規劃。**了解碳排放的大小**、**了解碳排的分布**
 碳排查程序
 ![[TEJ-11-%E7%A2%B3%E7%9B%A4%E6%9F%A5%E3%80%81%E7%AF%84%E7%96%87%E4%B8%80%E4%BA%8C%E4%B8%89-%E5%85%A7%E5%9C%963-768x893.jpeg]]
