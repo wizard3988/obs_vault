@@ -6,5 +6,6 @@
 
 實現淨零碳排有三階段
 - 碳盤查 Disclosure
+碳盤查就像幫企業做健康檢查，檢查總碳排放，在一結果分析哪個
 - 減碳 Reduction
 - 碳匯 Sequestration
