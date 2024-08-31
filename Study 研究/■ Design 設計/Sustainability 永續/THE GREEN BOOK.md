@@ -10,5 +10,5 @@
 碳排查程序
 ![[TEJ-11-%E7%A2%B3%E7%9B%A4%E6%9F%A5%E3%80%81%E7%AF%84%E7%96%87%E4%B8%80%E4%BA%8C%E4%B8%89-%E5%85%A7%E5%9C%963-768x893.jpeg]]
 #### 2. 減碳 Reduction
-#### 3. 碳匯 Sequestration
-碳匯就是二氧化碳的倉庫
+#### 3. 碳匯 Sequestration (Carbon Sink)
+碳匯就是儲存二氧化碳的倉庫
