@@ -29,8 +29,6 @@ And I think that's actually the intent with which we started this, which is, at 
 -
 Who knows? And don't think it matters at the end of the day, as long as we're seeing the results that you talked about earlier, Tom, and as long as we're seeing genuine action, which is what we want to see from the companies, as long as we're seeing operational decarbonization steps being taken, as long as we're seeing transparency in the measurement and reporting. So those kinds of credibility steps are important, right?
 -
-“I'm honestly outraged that we continue to spend so much time spinning on things that don't matter. I know we've had this conversation amongst the three of us quite a bit, but for those of you who have not been part of-”
-
-From Outrage + Optimism: The Climate Pledge Turns Five, Sep 19, 2024
-https://podcasts.apple.com/nl/podcast/outrage-optimism/id1459416461?i=1000669994416&r=2983
-This material may be protected by copyright.
+“I'm honestly outraged that we continue to spend so much time spinning on things that don't matter. I know we've had this conversation amongst the three of us quite a bit, but for those of you who have not been part of
+-
+that is there's a lot of finger pointing about the perfectionism of how this is being done or how companies are sharing information, or how they're not sharing information, or how they're doing it right, or how they're doing it wrong instead of focusing on doing. I am someone who is personally passionate, and I think at a company that is person that is corporately passionate about action, and results, and data, and taking things and making them operational. I am interested in action, and whether or not that's successful or a failure, in just making steps forward.
