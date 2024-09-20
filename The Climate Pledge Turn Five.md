@@ -5,3 +5,5 @@ The Climate Pledge 「氣候宣言」
 Kara Hurst - Chief sustainability Office in Amazon
 -
 moss and lichen
+-
+use innovation and inventiveness and customer obsession
