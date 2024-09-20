@@ -19,6 +19,7 @@ willingness, share solutions and failure
 -
 CSO
 -
-Science was telling us we need to decarbonize our operations and we need to invest in nature
+Science was telling us we need to decarbonize our operations and we need to invest in nature, efficiency is the key, get to the target in a short time but with bigger impact.
 -
-
+There’s a bunch of things that we don’t necessary to have solution where we still looking for, and we need transformation and need inventiveness
+-
