@@ -23,3 +23,5 @@ Science was telling us we need to decarbonize our operations and we need to inve
 -
 There’s a bunch of things that we don’t necessary to have solution where we still looking for, and we need transformation and need inventiveness
 -
+some company they might not be able to take meaningful action for the first year, but it might be just part of the journy
+-
