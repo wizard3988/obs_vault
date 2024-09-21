@@ -3,8 +3,9 @@ The Climate Pledge 「氣候宣言」
 亞馬遜（Amazon）創辦人暨執行長、全球首富 Jeff Bezos，於 2019.9.19 日發表對抗氣候變遷的「氣候宣言」，該宣言的目標是企業要在 2040 年達到碳中和，比 Paris Agreement「巴黎協定」設定的碳中和期程還要早 10 年。
 -
 Kara Hurst - Chief sustainability Office in Amazon
+https://trellis.net/article/author/kara-hurst/
 -
-moss and lichen
+moss and lichen 
 -
 use innovation and inventiveness and customer obsession
 -
