@@ -1,0 +1,35 @@
+The Climate Pledge 「氣候宣言」
+-
+亞馬遜（Amazon）創辦人暨執行長、全球首富 Jeff Bezos，於 2019.9.19 日發表對抗氣候變遷的「氣候宣言」，該宣言的目標是企業要在 2040 年達到碳中和，比 Paris Agreement「巴黎協定」設定的碳中和期程還要早 10 年。
+-
+Kara Hurst - Chief sustainability Office in Amazon
+https://trellis.net/article/author/kara-hurst/
+-
+moss and lichen 
+-
+use innovation and inventiveness and customer obsession
+-
+when they don’t know how to do, they came here together (community)
+-
+Laneshift project C40
+-
+Q.
+What are some of things are you would say that we’re learning about how to do successful collaboration between companies?
+A.
+willingness, share solutions and failure
+-
+CSO
+-
+Science was telling us we need to decarbonize our operations and we need to invest in nature, efficiency is the key, get to the target in a short time but with bigger impact.
+-
+There’s a bunch of things that we don’t necessary to have solution where we still looking for, and we need transformation and need inventiveness
+-
+some company they might not be able to take meaningful action for the first year, but it might be just part of the journy
+-
+And I think that's actually the intent with which we started this, which is, at the end of the day, companies are not monolithic, right? And they're made up of human beings, all of whom may have their own intrinsic motivation and take inspiration and our motivation from a number of different things, and may have signed up for a whole host of things.
+-
+Who knows? And don't think it matters at the end of the day, as long as we're seeing the results that you talked about earlier, Tom, and as long as we're seeing genuine action, which is what we want to see from the companies, as long as we're seeing operational decarbonization steps being taken, as long as we're seeing transparency in the measurement and reporting. So those kinds of credibility steps are important, right?
+-
+“I'm honestly outraged that we continue to spend so much time spinning on things that don't matter. I know we've had this conversation amongst the three of us quite a bit, but for those of you who have not been part of
+-
+that is there's a lot of finger pointing about the perfectionism of how this is being done or how companies are sharing information, or how they're not sharing information, or how they're doing it right, or how they're doing it wrong instead of focusing on doing. I am someone who is personally passionate, and I think at a company that is person that is corporately passionate about action, and results, and data, and taking things and making them operational. I am interested in action, and whether or not that's successful or a failure, in just making steps forward.
