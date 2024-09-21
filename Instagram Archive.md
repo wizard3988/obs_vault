@@ -10,6 +10,20 @@
 - https://www.instagram.com/above.and.over/
 - https://www.instagram.com/pale_berlin/
 - https://www.instagram.com/lindenisenough/
+- https://www.instagram.com/bricksixty/
+- https://www.instagram.com/eyecsuperstore/
+- https://www.instagram.com/palmes.society/
+- https://www.instagram.com/shopfreshcutflowers/
+- https://www.instagram.com/seventeenthirtythree/
+- https://www.instagram.com/nomanwalksalone/
+- https://www.instagram.com/ringo21_/
+- https://www.instagram.com/shopmistergreen/
+- https://www.instagram.com/methfountain/
+- https://www.instagram.com/franckpellegrino/
+- https://www.instagram.com/brotherbrotherla/
+- https://www.instagram.com/another_aspect/
+- https://www.instagram.com/kotn/
+- https://www.instagram.com/tombogo/
 藝術家
 - https://www.instagram.com/harriet_lowther/
 - https://www.instagram.com/stevenrhodesart/
@@ -18,12 +32,23 @@
 - https://www.instagram.com/psa_press/
 - https://www.instagram.com/fondazioneluciofontana/
 - https://www.instagram.com/twohairs1201/
+- https://www.instagram.com/yone69harajuku/
+- https://www.instagram.com/mad.dog.jones/
+- https://www.instagram.com/wangdashia_work/
+- https://www.instagram.com/lunaluna/
+- https://www.instagram.com/b0rdalo_ii/
 二手店
 - https://www.instagram.com/foundindianavintage/
 - https://www.instagram.com/rexco.usa/
 - https://www.instagram.com/vintage_0311/
 - https://www.instagram.com/c14_vintage/
 - https://www.instagram.com/oldschooloutdoor/
+- https://www.instagram.com/tryagainvintage/
+- https://www.instagram.com/baseone1972/
+- https://www.instagram.com/oldschooloutdoor/
+- https://www.instagram.com/intramuralshop/
 
 書店
 - https://www.instagram.com/bookshop_us/
+- https://www.instagram.com/moom.bookshop/
+- https://www.instagram.com/strandbookstore/
