@@ -28,6 +28,8 @@ Science was telling us we need to decarbonize our operations and we need to inve
 是重點。
 
 There’s a bunch of things that we don’t necessary to have solution where we still looking for, and we need transformation and need inventiveness
+
+在永續的路上仍有許多事情我們
 -
 some company they might not be able to take meaningful action for the first year, but it might be just part of the journy
 -
