@@ -10,6 +10,7 @@ moss and lichen 苔蘚與苔蘚病
 use innovation and inventiveness and customer obsession
 -
 when they don’t know how to do, they came here together (community)
+永續的推進需要大家一起的加入
 -
 Laneshift project C40
 -
