@@ -18,7 +18,7 @@ What are some of things are you would say that we’re learning about how to do 
 A.
 willingness, share solutions and failure
 -
-CSO
+- CSO (Chief Sustainability Officer，CSO)
 -
 Science was telling us we need to decarbonize our operations and we need to invest in nature, efficiency is the key, get to the target in a short time but with bigger impact.
 -
