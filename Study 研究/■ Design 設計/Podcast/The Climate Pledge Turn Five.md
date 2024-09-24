@@ -39,7 +39,9 @@ And I think that's actually the intent with which we started this, which is, at 
 
 我認為這正是我們發起這個計劃的目的，說到底公司並不是獨自的是由一群人建立起來的，所有人都有自己的內在動機透過不同事物去激發我們的靈感。
 -
-Who knows? And don't think it matters at the end of the day, as long as we're seeing the results that you talked about earlier, Tom, and as long as we're seeing genuine action, which is what we want to see from the companies, as long as we're seeing operational decarbonization steps being taken, as long as we're seeing transparency in the measurement and reporting. So those kinds of credibility steps are important, right?
+As long as we're seeing genuine action, which is what we want to see from the companies, as long as we're seeing operational decarbonization steps being taken, as long as we're seeing transparency in the measurement and reporting. So those kinds of credibility steps are important, right?
+
+只要我們
 -
 “I'm honestly outraged that we continue to spend so much time spinning on things that don't matter. I know we've had this conversation amongst the three of us quite a bit, but for those of you who have not been part of
 -
