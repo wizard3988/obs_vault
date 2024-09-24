@@ -37,7 +37,7 @@ some company they might not be able to take meaningful action for the first year
 -
 And I think that's actually the intent with which we started this, which is, at the end of the day, companies are not monolithic, right? And they're made up of human beings, all of whom may have their own intrinsic motivation and take inspiration and our motivation from a number of different things, and may have signed up for a whole host of things.
 
-我認為這正是我們發起
+我認為這正是我們發起這個計劃的目的，說到底
 -
 Who knows? And don't think it matters at the end of the day, as long as we're seeing the results that you talked about earlier, Tom, and as long as we're seeing genuine action, which is what we want to see from the companies, as long as we're seeing operational decarbonization steps being taken, as long as we're seeing transparency in the measurement and reporting. So those kinds of credibility steps are important, right?
 -
