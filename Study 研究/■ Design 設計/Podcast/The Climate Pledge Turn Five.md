@@ -18,6 +18,7 @@ Q.
 What are some of things are you would say that we’re learning about how to do successful collaboration between companies?
 A.
 willingness, share solutions and failure
+自發性地分享解方和失敗
 -
 - CSO (Chief Sustainability Officer，CSO)
 -
