@@ -41,7 +41,7 @@ And I think that's actually the intent with which we started this, which is, at 
 -
 As long as we're seeing genuine action, which is what we want to see from the companies, as long as we're seeing operational decarbonization steps being taken, as long as we're seeing transparency in the measurement and reporting. So those kinds of credibility steps are important, right?
 
-只要我們
+只要我們能看到實際的行動也正是我們希望能從公司上看到的改變，只要我們看到經營與執行逐步的開始進行，只要我們看到測量與報告的透明化，這可性的行動才是我們要的不是嗎？
 -
 “I'm honestly outraged that we continue to spend so much time spinning on things that don't matter. I know we've had this conversation amongst the three of us quite a bit, but for those of you who have not been part of
 -
