@@ -33,7 +33,7 @@ There’s a bunch of things that we don’t necessary to have solution where we 
 -
 some company they might not be able to take meaningful action for the first year, but it might be just part of the journey
 
-有些公司他們未必能在第一年做出
+有些公司他們未必能在第一年做出有意義的行動，或許這是過程中的一部分
 -
 And I think that's actually the intent with which we started this, which is, at the end of the day, companies are not monolithic, right? And they're made up of human beings, all of whom may have their own intrinsic motivation and take inspiration and our motivation from a number of different things, and may have signed up for a whole host of things.
 -
