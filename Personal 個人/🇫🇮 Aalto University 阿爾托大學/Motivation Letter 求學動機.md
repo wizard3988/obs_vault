@@ -1,5 +1,4 @@
 ## DRAFT
-
 在我成長的階段，家庭時常讓我們接觸戶外、接觸不同文化，其中我看到了人與人不同的遭遇、人無視環境進而破壞等種種，每一次的發現都讓我知道人和環境的依賴和責任緊密度，也更讓我認定生為人應具備關懷社會關懷環境的責任的極大重要性，我參與淨灘、淨山自備環保餐具，買二手衣或是買有永續認證的商品，努力且將自己的生活環繞在永續，而今天我想將我所擁有的熱情專業化，進而有了申請學校的動機
 
 本身為設計科畢業，經歷大學設計課程，再到實際出社會做了設計工作，其中累積大量美感和創意，在三年的工作經驗裡，我在設計領域學到最大的就是設計它是有教育成分在的且他應該是有溫度的，以手機介面裡的按鈕為例，按鈕置放位置會因為每個使用者習慣而有不同，我們設計師必須去調查且克服不同挑戰去改良而設計出新的位置，順利的流程在無意識中也教育了使用者這樣的擺放是友善且良好的。教育是永續中非常重要的一部分因為它會改變人的思考進而有所行動，而我希望帶著設計專業能力與我成長背景所擁有的同理心，重新思考這個社會架構用新方法在可行的範圍內架起人與環境人與人之間的橋樑，設計並非無止盡的創新，有時候我們僅需要審視現有的其中去做改良。
@@ -101,9 +100,6 @@ Finally, I would like to share my perspective on the current and future state�
 The challenges behind sustainability are indeed immense and weighty. Reflecting on my initial fear upon watching documentaries, I realized that such fear should not paralyze us. Instead, it should catalyze action and change. I aspire to leverage my personal background and design expertise to effect small changes in my personal life and innovative practices in professional fields, ultimately making substantial contributions to future design planning.
 
 ## V 6
-
-#### Draft
-
 “What makes us human is we have the imagination to be creative”
 
 設計無所不在，我們現今身處的社會周遭大部分都經過設計，小從工具大到社會的體制甚至人類的文明，擁有想像與設計能力的我們是與動物最大的不同之處，我們對未來有想像會嘗試改變現在，相互連接的設計影響著環境、社會、行為，我們透過設計手法以求解決問題、目的，設計的過程和結果也勢必會產生各種後果不論是否有意識的產生或是無意識的。
