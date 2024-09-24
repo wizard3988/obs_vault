@@ -29,7 +29,7 @@ Science was telling us we need to decarbonize our operations and we need to inve
 
 There’s a bunch of things that we don’t necessary to have solution where we still looking for, and we need transformation and need inventiveness
 
-在永續的路上仍有許多事情我們未必有解決方案，但我們仍持續尋找，我們需要改變以及創新的方法。
+在永續的路上仍有許多事情我們未必有解決方案，但我們仍持續尋找改變以及創新的方法。
 -
 some company they might not be able to take meaningful action for the first year, but it might be just part of the journy
 -
