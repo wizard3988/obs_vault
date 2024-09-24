@@ -23,7 +23,7 @@ willingness, share solutions and failure
 - CSO (Chief Sustainability Officer，CSO)
 -
 Science was telling us we need to decarbonize our operations and we need to invest in nature, efficiency is the key, get to the target in a short time but with bigger impact.
-科學告訴我們必須去減少經營或過程中的碳排放
+科學告訴我們必須去減少經營或過程中的碳排放，我們必須去在自然資源上有所投資
 -
 There’s a bunch of things that we don’t necessary to have solution where we still looking for, and we need transformation and need inventiveness
 -
