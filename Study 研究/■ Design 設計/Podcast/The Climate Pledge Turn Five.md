@@ -5,7 +5,7 @@ The Climate Pledge 「氣候宣言」
 Kara Hurst - Chief sustainability Office in Amazon
 https://trellis.net/article/author/kara-hurst/
 -
-moss and lichen 
+moss and lichen 苔蘚與苔蘚病
 -
 use innovation and inventiveness and customer obsession
 -
