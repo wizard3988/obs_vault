@@ -31,7 +31,9 @@ There’s a bunch of things that we don’t necessary to have solution where we 
 
 在永續的路上仍有許多事情我們未必有解決方案，但我們仍持續尋找改變以及創新的方法。
 -
-some company they might not be able to take meaningful action for the first year, but it might be just part of the journy
+some company they might not be able to take meaningful action for the first year, but it might be just part of the journey
+
+有些公司他們未必能在第一年做出
 -
 And I think that's actually the intent with which we started this, which is, at the end of the day, companies are not monolithic, right? And they're made up of human beings, all of whom may have their own intrinsic motivation and take inspiration and our motivation from a number of different things, and may have signed up for a whole host of things.
 -
