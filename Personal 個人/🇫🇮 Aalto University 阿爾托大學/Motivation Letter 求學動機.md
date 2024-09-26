@@ -111,6 +111,7 @@ The challenges behind sustainability are indeed immense and weighty. Reflecting 
 ![[IMG_1436.jpeg]]
 ### 簡單的背景介紹
 Brief Personal Background
+-
 
 ### 使用者設計所帶來的影響
 Impact of Design on User Experience
