@@ -13,3 +13,5 @@ And C, they have to be credible. Speaking to substantive regulations, laws, and 
 
 “That's certainly what we're saying. But remember, we the people can give a popular mandate to leaders to show the resolution they're gonna need to resist the lobbying that's gonna wanna erode those decisive mandates. And we, the companies, are already, some of you, thank you, out there, making the coalitions that are committing to buy 100% or make 100% renewable energy, 100% EV fleets.”
 -
+“Norway's tip to EVs, the UK's shutdown coal power. It's all about that coalition of action.”
+-
