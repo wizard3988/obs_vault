@@ -123,5 +123,6 @@ importance of Sustainable Design
 Desire to Intergrate Sustainability into Design
 ### 重申對於設計和永續的熱情
 Reinteration of Passion of Design and Sustainability
-
-
+### 對於課程的熱忱
+Expression of Enthusiasm for the Program
+### 
