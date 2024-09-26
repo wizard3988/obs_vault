@@ -17,3 +17,9 @@ And C, they have to be credible. Speaking to substantive regulations, laws, and 
 -
 “Yes, I fully agree. Governments should really be thinking about three networks. Energy, transportation
 -
+“What can or should or are leading investors, leading corporations doing to sort of support government and to help in this process?”
+-
+“So this, yesterday we had a massive meeting where I basically said we don't need more promises, we don't need more targets, we need implementation plans that are really government, investors, business led.”
+-
+NDCs
+-
