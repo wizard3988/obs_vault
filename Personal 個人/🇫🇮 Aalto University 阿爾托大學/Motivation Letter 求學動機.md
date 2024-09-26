@@ -119,4 +119,9 @@ Contribution to the Field of Sustainability
 Commercial Design Studies
 ### 永續設計的重要性
 importance of Sustainable Design
-### 
+### 渴望將永續帶入設計
+Desire to Intergrate Sustainability into Design
+### 重申對於設計和永續的熱情
+Reinteration of Passion of Design and Sustainability
+
+
