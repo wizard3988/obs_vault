@@ -9,3 +9,7 @@ And C, they have to be credible. Speaking to substantive regulations, laws, and 
 -
 “But what we are able to show is that the tipping points that these policies will trigger reinforce each other. So batteries that come out of electric vehicles and go onto the grid, they reinforce the tipping point to renewable power and so on. And we need those cascades of positive tipping points to have any hope of the acceleration and action we need to halve those greenhouse gas emissions in five and a bit years.”
 -
+“So, it's time to take the training wheels off. And only governments can do that. Only governments can move from subsidies and incentives and all of that to clear mandates.”
+
+“That's certainly what we're saying. But remember, we the people can give a popular mandate to leaders to show the resolution they're gonna need to resist the lobbying that's gonna wanna erode those decisive mandates. And we, the companies, are already, some of you, thank you, out there, making the coalitions that are committing to buy 100% or make 100% renewable energy, 100% EV fleets.”
+-
