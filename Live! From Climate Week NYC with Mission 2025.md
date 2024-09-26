@@ -21,6 +21,6 @@ And C, they have to be credible. Speaking to substantive regulations, laws, and 
 -
 “So this, yesterday we had a massive meeting where I basically said we don't need more promises, we don't need more targets, we need implementation plans that are really government, investors, business led.”
 -
-NDCs
+NDCs, COP
 -
 “Public interest policy”
