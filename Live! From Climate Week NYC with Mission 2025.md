@@ -24,3 +24,8 @@ And C, they have to be credible. Speaking to substantive regulations, laws, and 
 NDCs, COP
 -
 “Public interest policy”
+-
+“I think the headline I would like to have after COP 30 is that was a COP about implementation, implementation and speedy implementation. I think we have a lot of promise at COP 28. Many things have been agreed, and what we need now is implementation.
+
+And who implements? Sub-national governments, private sector, obviously federal governments as well. And we need to work together to speed up and accelerate.”
+-
