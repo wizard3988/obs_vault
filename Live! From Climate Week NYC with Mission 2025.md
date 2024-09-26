@@ -15,3 +15,5 @@ And C, they have to be credible. Speaking to substantive regulations, laws, and 
 -
 “Norway's tip to EVs, the UK's shutdown coal power. It's all about that coalition of action.”
 -
+“Yes, I fully agree. Governments should really be thinking about three networks. Energy, transportation
+-
