@@ -112,4 +112,5 @@ The challenges behind sustainability are indeed immense and weighty. Reflecting 
 ### 簡單的背景介紹 Brief Personal Background
 
 ### 使用者設計所帶來的影響 Impact of Design on User Experience
-### 設計為永續能帶來的貢獻 
+### 設計為永續能帶來的貢獻 Contribution to the Field of Sustainability
+### 就讀商業設計所學到的東西
