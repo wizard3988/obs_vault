@@ -42,6 +42,7 @@ The number of scholarships per degree programme is limited and depends on the ov
 ##### Scope of scholarship
 
 Aalto University scholarships cover either 50% (Category B) or 100% (Category A) of the tuition fee. Aalto University scholarships are awarded as tuition fee waivers. Students are expected to cover all living expeneses (app. 800 euros permonth
-### How to apply for a scholarship?
+##### How to apply for a scholarship?
 
 If you are a non-EU/EEA citizen, you can apply for the scholarship when you apply to Aalto University, scholarship **must be** applied during the application period. It is not possible to apply for the scholarship after the application period has ended.
+### Why Study Sustainability?
