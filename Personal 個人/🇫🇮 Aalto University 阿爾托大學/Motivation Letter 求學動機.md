@@ -111,6 +111,7 @@ The challenges behind sustainability are indeed immense and weighty. Reflecting 
 ![[IMG_1436.jpeg]]
 ### 簡單的背景介紹
 Brief Personal Background
+
 ### 使用者設計所帶來的影響
 Impact of Design on User Experience
 ### 設計為永續能帶來的貢獻
@@ -125,4 +126,5 @@ Desire to Intergrate Sustainability into Design
 Reinteration of Passion of Design and Sustainability
 ### 對於課程的熱忱
 Expression of Enthusiasm for the Program
-### 
+### 謝謝貴校對於我申請的考慮
+Call to Action for Consideration
