@@ -112,7 +112,7 @@ The challenges behind sustainability are indeed immense and weighty. Reflecting 
 ### 簡單的背景介紹
 Brief Personal Background
 -
-
+家中有四個人，爸爸遊媽和一位和我相差兩歲的哥哥，家中的教育方式總是根據
 ### 使用者設計所帶來的影響
 Impact of Design on User Experience
 ### 設計為永續能帶來的貢獻
