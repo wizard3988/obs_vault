@@ -130,5 +130,6 @@ Desire to Intergrate Sustainability into Design
 Reinteration of Passion of Design and Sustainability
 ### 對於課程的熱忱
 Expression of Enthusiasm for the Program
+而Aalto有來自54個國家的學生，有來自不同領域但有共同永續目標這樣的文化交流是我所嚮往的，以我來自台灣的設計理念和大家一起在Aalto裡試圖為永續提供創新的解決方法，Aalto課程中擁有充分且多元的課程有System thinking有建築環境也有政府法規及商業經濟讓我感到非常全面，而學校的工作坊是我非常期待的一個體驗能實際去做而非僅有學術上的研討彈性也充滿挑戰，生涯規劃提到有新創也有非營利組這些都讓我相信貴校有足夠的資源也非常照顧我們這些學生，會是個很忙但充足且活潑的學術殿堂，未來我希望能在Aalto中了解到更多關於研究和開發的例子，比如都市規劃、替代能源或是創新的設計產品服務。
 ### 謝謝貴校對於我申請的考慮
 Call to Action for Consideration
