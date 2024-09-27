@@ -44,3 +44,8 @@ Creative Sustainability, ARTS
 - ![[IMG_1007.jpeg]]
 設計學位
 - ![[IMG_1008.jpeg]]
+
+# 申請所需資料
+1. 在校成績
+2. 在學證明
+![[IMG_1443.jpeg]]
