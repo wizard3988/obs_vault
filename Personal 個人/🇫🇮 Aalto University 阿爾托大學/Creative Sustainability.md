@@ -54,3 +54,18 @@ Creative Sustainability, ARTS
 5. 求學動機
 
 ![[IMG_1443.jpeg]]
+
+**Motivation letter**
+
+The applicant must convey his/her motivation for studying in the Creative Sustainability programme by writing a letter of motivation. The letter should include responses to the following questions:
+
+- What is your most significant achievement or success in the area of sustainability and design?
+- Why do you want to become a student in the Creative Sustainability programme at Aalto University?
+- What types of projects would you like to do during your studies and as your masters’ thesis?
+- What do you want to do after the master programme?
+
+The maximum length of the motivation letter is 2000 characters, including spaces.
+
+**Language of application documents**
+
+The application documents must be submitted in English.
