@@ -152,4 +152,4 @@ In the future, I aim to gain insights into sustainable practices through Aaltoâ€
 Thank you for considering my application. I look forward to making a meaningful impact in global sustainability.
 
 Sincerely,  
-[Your Name]
+WEI-TSE TANG,
