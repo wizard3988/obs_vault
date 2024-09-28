@@ -153,3 +153,14 @@ Thank you for considering my application. I look forward to making a meaningful 
 
 Sincerely,  
 WEI-TSE TANG,
+
+
+I am writing to express my strong interest in the Creative Sustainability program at Aalto University. Growing up in a flexible household, my father's work as a tour guide exposed me to diverse cultures, igniting my creativity in art and music. This background instilled in me the value of "practical engagement," which is essential to my design thinking.
+
+I believe design shapes our lives in meaningful ways, impacting both business and society. In my four years of studying commercial design and working with Seymour®, an online learning platform, I see the designer as a bridge between clients and companies, much like sustainability connects various interests. To achieve this, I use user research and observation to understand users’ psychological and emotional needs, identify their pain points and expectations, and consider data collection methods during my investigations.
+
+However, I have recognized that design can inadvertently encourage overconsumption, prompting a shift from product-level to system-level thinking. Sustainable design emphasizes "need" over "want," integrating with science, technology, and policy. Despite many unresolved challenges in sustainability, I believe taking action and seeking innovative solutions is crucial. Ultimately, a commitment to instigating change reflects the values I've embraced since childhood: "practically engaging in doing and exploring."
+
+I am drawn to Aalto University for its interdisciplinary approach, where design, technology, and policy intersect. This environment fosters innovative thinking and community engagement, allowing me to explore sustainable practices in depth.
+
+Ultimately, I want a design approach focused on minimalism and essential human needs. After graduation, I plan to work with local communities on sustainable urban projects that boost social and environmental health. I envision creating spaces like community gardens and shared facilities that reflect local culture and support nature. Through design workshops and teamwork, I aim to help residents shape their urban areas and connect with policies that support these efforts. My goal is to build strong community ties and create urban spaces that promote well-being and sustainability.
