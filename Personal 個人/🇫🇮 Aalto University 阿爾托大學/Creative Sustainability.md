@@ -49,7 +49,7 @@ Creative Sustainability, ARTS
 
 1. 在校成績
 2. 在學證明/畢業證明
-3. 小於30MB的作品集（至少包括3個project）
+3. 小於30MB的作品集（至少包括3個project）(Name the file according to format: _Portfolio-lastname-firstname._)
 4. 英文能力證明
 5. 求學動機
 
