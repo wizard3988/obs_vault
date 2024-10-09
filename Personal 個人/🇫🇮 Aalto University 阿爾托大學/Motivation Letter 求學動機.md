@@ -166,17 +166,18 @@ I am drawn to Aalto University for its interdisciplinary approach, where design,
 Ultimately, I want a design approach focused on minimalism and essential human needs. After graduation, I plan to work with local communities on sustainable urban projects that boost social and environmental health. I envision creating spaces like community gardens and shared facilities that reflect local culture and support nature. Through design workshops and teamwork, I aim to help residents shape their urban areas and connect with policies that support these efforts. My goal is to build strong community ties and create urban spaces that promote well-being and sustainability.
 
 # Final
+
 Dear Admissions Team,
 
-I am writing to express my strong interest in the Creative Sustainability program at Aalto University. Growing up in a flexible household, my father's work as a tour guide exposed me to diverse cultures, igniting my creativity in art and music and instilling the value of “practical engagement” in my design thinking.
+I am excited to apply for the Creative Sustainability program.
 
-I have come to understand that design goes beyond simple problem-solving; it influences perceptions and behaviors while maintaining social responsibility. My experience in UI and UX has taught me that effective design is a deliberate process that prioritizes user needs and highlights fundamental functions and values. This thoughtful approach is at the heart of sustainable design.
+Throughout my design journey, key experiences have reshaped my understanding of design's essence. As a user experience designer for a micro-learning platform, I focus on identifying user pain points and creating inclusive, accessible solutions that enhance learning and break down barriers. I view design as more than aesthetics; it’s a vital tool for addressing real user needs. While my work is primarily digital, I believe design fosters essential human connections and tackles real-world issues. This insight has inspired me to leverage user experience to promote sustainability, crafting designs that encourage harmony and balance for more sustainable user engagement and educational practices.
 
-My commitment to sustainable design motivates me to pursue Aalto’s Creative Sustainability program, as I understand that poor design can adversely affect the environment and society. I see effective interdisciplinary communication as vital to overcoming these challenges. Aalto’s rich blend of expertise and resources will empower me to turn innovative concepts into practical solutions, aligning with my aspiration to create designs that have a positive impact on communities and ecosystems.
+Aalto University’s Creative Sustainability program excites me with its broad approach to design. The courses—covering natural resource management, cultural studies, policy, and gender issues, along with practical workshops—provide a solid foundation in sustainability. Finland's deep-rooted commitment to balancing nature and humanity has been successfully demonstrated through urban and public design even more. This positive outcome inspires me to take action and be part of this transformative community.
 
-Sustainability goes beyond success or failure; it’s about meaningful action. In my studies, I will focus on essential human needs—such as air, water, and sustainable electronics—to promote sustainable behaviors in daily life. I plan to develop community initiatives that use technology for transparent data structures, to understand their consumption patterns and their impact on nature. After graduation, I aim to collaborate with local governments and NGOs on projects that enhance urban green spaces, improve public facilities, advocate for stronger policies, and support community-driven environmental initiatives.
+I intend to investigate sustainability challenges and opportunities within urban and suburban contexts, emphasizing how technology can enhance waste management and resource efficiency. By examining these dynamics, I aim to develop targeted solutions that reduce environmental footprints and foster a positive relationship with nature. Upon graduation, I plan to collaborate with local governments and community organizations to improve urban green spaces and advocate for effective policies that promote sustainable design practices.
 
-Thank you for considering my application. I look forward to contributing to the Creative Sustainability program at Aalto University.
+Thank you for considering my application. I look forward to contributing to Aalto University’s Creative Sustainability program.
 
 Sincerely,
 WEI-TSE TANG
