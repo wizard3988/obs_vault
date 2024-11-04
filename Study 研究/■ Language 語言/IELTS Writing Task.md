@@ -33,4 +33,7 @@ In addition, the benefit of banning phone for student outside the learning envir
 In clonclusion, it is undeniable that phone it is important in this modern life, but I strongly believe their use should be limited in school. With firm rule and limitations in some situations, students can be more present, learning more efficentely and build up a frieandships during their time in campus.
 
 ---
-Some people feels that boarding school (a)
+Some people feels that boarding schools (where students and puplis live at school during the term) are excellent option for children, where other disagree for a number of reason.
+
+Consider both sides of this debate and reach a conclusion.
+
