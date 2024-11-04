@@ -1,3 +1,3 @@
 ## Task
 
-Some school have restricted the use of mobile phone, is this a positive development or a negative one?
+Some school have <font color="#ff0000">restricted the use of mobile phone</font>, is this a positive development or a negative one?
