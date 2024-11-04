@@ -22,4 +22,7 @@ Lexical resource: wide range of vocabulary
 Grammatical range n accuracy: use grammer accurately, use some complex structure
 
 ---
+Some school have <font color="#ff0000">restricted the use of mobile phone</font>, is this a positive development or a negative one?
+
+It is common to see students have their own phone nowadays. While it is true phone can play a role about safetly, but many school choose to forbidden the phone used for their students, I think it is a positive rule to improve students mental health and physical interaction.
 
