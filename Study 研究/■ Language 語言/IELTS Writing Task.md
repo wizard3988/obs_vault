@@ -24,5 +24,5 @@ Grammatical range n accuracy: use grammer accurately, use some complex structure
 ---
 Some school have <font color="#ff0000">restricted the use of mobile phone</font>, is this a positive development or a negative one?
 
-It is common to see students have their own phone nowadays. While it is undoubly that phone can play a role for safety but many school choose to forbidden the phone used as a rule, I think it is a positive rule to improve students mental health and physical interaction.
+It is common to see students have their own phone nowadays. While it is undoubly that phone can play a role for safety, interactive and even learning many school choose to forbidden the phone used in the campus. In my view, this is a positive step and can improve students mental health and physical interaction.
 
