@@ -18,6 +18,6 @@ Link: Am I still on the topic? So banning phone can improve students real life a
 
 
 Tasl response: clear statements, follow the statement
-Cretieria: linking words
-Lexical resource: professional vocabulary
-Grammatical range
+Coherence and cohesion: linking words, organise information logically
+Lexical resource: wide range of vocabulary
+Grammatical range n accuracy: use grammer accurately, use some complex structure
