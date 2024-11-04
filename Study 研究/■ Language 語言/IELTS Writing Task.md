@@ -15,3 +15,9 @@ Explain: how? real life interactions with classmates
 Example: prove it! playing in the playground, doing exercise
 Effect: improve mental health and better interaction
 Link: Am I still on the topic? So banning phone can improve students real life activity, it’s positive
+
+
+Tasl response: clear statements, follow the statement
+Cretieria: linking words
+Lexical resource: professional vocabulary
+Grammatical range
