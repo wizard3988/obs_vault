@@ -26,4 +26,4 @@ Some school have <font color="#ff0000">restricted the use of mobile phone</font>
 
 It is common to see students have their own phone nowadays. While it is undoubly that phone can play a role for safety, interactive and even learning many school choose to forbidden the phone used in the campus. In my view, this is a positive step not only about academically but physically and socially too.
 
-Restricting phone in the classroom can improve learning. This is simply because without these devices there are fewer distractions for teachers and students. For example a tradintional class it’s a quiet place, if there’s a phone ring during the class can break the silence and can catching the attention from everyone 
+Restricting phone in the classroom can improve learning. This is simply because without these devices there are fewer distractions for teachers and students. For example a tradintional class it’s a quiet place, if there’s a phone ring or alerts during the class it can breaks the silence catching the attention from everyone 
