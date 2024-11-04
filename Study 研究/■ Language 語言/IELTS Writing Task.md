@@ -41,6 +41,8 @@ Good: save money, rent, for study who live far away no need to commute
 Bad: maybe some children need special treatment to take care, and school may not have enough skill to provide the case individual
 Conclude: it’s difficult to say it’s a excellet option as it should be optional and case by case
 
+---
+
 It is common for school providing accomandations for students as a option. While some peoples feels postive for the service, in the contrary they’re some arguments about the problem. A discussion with both side will be high-lighted in the following write up.
 
 First, campus provides not only academic learning but also giving dorm for teacher and students to stay. Consider the complexness of variety students came from. For instance international students or students who is not living nearby the campus area the choice to stay in borading school solved the commute and the barrier between student’s house and campus. In additionwith the lower price that boarding school normally has compared to the nearby area, such service can provide more flexibilty on the finacial aspect.
@@ -48,3 +50,15 @@ First, campus provides not only academic learning but also giving dorm for teach
 For those who take arguments. As every students come from differnt family background with indivisual issue some students may need special treatment for personal need. For example the specail medical equiptment required due to student’s illness such occasion it is tough for bording school to complise these requirments where lack of medical professional to take care everyone’s require.
 
 In cloclustion, borading school may provide afforable option and sloving the need of  commute generally it’s good for most of the cases, while it is not close to excellent for everyone as the variety of student’s personal background.
+
+(220)
+
+### AI Feedback:
+
+In recent years, many schools have offered accommodations for students, particularly in the form of boarding facilities. While some people view this service positively, others raise concerns about its effectiveness. This essay will discuss both sides of the argument.
+
+On one hand, boarding schools provide significant benefits, particularly for students who come from diverse backgrounds. For example, international students or those living far from campus can greatly benefit from on-site accommodations. By allowing these students to live on campus, boarding schools eliminate the challenges of commuting and help foster a sense of community. Additionally, boarding schools often offer more affordable housing options compared to nearby rental accommodations, which can ease the financial burden on families.
+
+However, there are valid arguments against the effectiveness of boarding schools. Every student has unique needs based on their individual circumstances. For instance, some students may require special medical equipment due to health issues. In such cases, boarding schools may struggle to provide the necessary support and care, especially if they lack trained medical professionals on staff. This limitation can make it difficult for some students to thrive in a boarding environment.
+
+In conclusion, while boarding schools offer affordable housing and alleviate commuting challenges for many students, they may not meet the needs of everyone due to the diverse backgrounds and individual requirements of students. It is essential for schools to consider these factors when designing accommodation programs to ensure that all students can benefit fully.
