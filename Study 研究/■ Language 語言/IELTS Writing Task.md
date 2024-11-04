@@ -31,3 +31,6 @@ Restricting phone in the classroom can improve learning. This is simply because 
 In addition, the benefit of banning phone for student outside the learning enviromentnot can have a impact on student’s social being. For example banning the usage of phone during lunchtime or naptime with reasonable reason forcing students have better time management to finish the lunch in time or do something real life activity with others. They may play game spending time chat or even just resting which in my opnion is way more healthier than starring on the phone and draining your eyes. Without the limitations from school, children simply can’t distinguse the line between learnign time and screen time. These social interaction and physical benefits can only possible with phone restrictions.
 
 In clonclusion, it is undeniable that phone it is important in this modern life, but I strongly believe their use should be limited in school. With firm rule and limitations in some situations, students can be more present, learning more efficentely and build up a frieandships during their time in campus.
+
+---
+Some people feels that boarding school (a)
