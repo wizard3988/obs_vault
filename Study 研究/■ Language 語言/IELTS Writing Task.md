@@ -33,7 +33,18 @@ In addition, the benefit of banning phone for student outside the learning envir
 In clonclusion, it is undeniable that phone it is important in this modern life, but I strongly believe their use should be limited in school. With firm rule and limitations in some situations, students can be more present, learning more efficentely and build up a frieandships during their time in campus.
 
 ---
-Some people feels that boarding schools (where students and puplis live at school during the term) are excellent option for children, where other disagree for a number of reason.
+Some people feels that boarding schools (where students and puplis live at school during the term) are <font color="#ff0000">excellent option</font> for children, where <font color="#ff0000">other disagree</font> for a number of reason.
 
-Consider both sides of this debate and reach a conclusion.
+<font color="#ff0000">Consider both sides</font> of this debate and <font color="#ff0000">reach a conclusion</font>.
 
+Good: save money, rent, for study who live far away no need to commute
+Bad: maybe some children need special treatment to take care, and school may not have enough skill to provide the case individual
+Conclude: it’s difficult to say it’s a excellet option as it should be optional and case by case
+
+It is common for school providing accomandations for students as a option. While some peoples feels postive for the service, in the contrary they’re some arguments about the problem. A discussion with both side will be high-lighted in the following write up.
+
+First, campus provides not only academic learning but also giving dorm for teacher and students to stay. Consider the complexness of variety students came from. For instance international students or students who is not living nearby the campus area the choice to stay in borading school solved the commute and the barrier between student’s house and campus. In additionwith the lower price that boarding school normally has compared to the nearby area, such service can provide more flexibilty on the finacial aspect.
+
+For those who take arguments. As every students come from differnt family background with indivisual issue some students may need special treatment for personal need. For example the specail medical equiptment required due to student’s illness such occasion it is tough for bording school to complise these requirments where lack of medical professional to take care everyone’s require.
+
+In cloclustion, borading school may provide afforable option and sloving the need of  commute generally it’s good for most of the cases, while it is not close to excellent for everyone as the variety of student’s personal background.
