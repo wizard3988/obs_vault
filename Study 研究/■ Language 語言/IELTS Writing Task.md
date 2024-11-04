@@ -16,8 +16,10 @@ Example: prove it! playing in the playground, doing exercise
 Effect: improve mental health and better interaction
 Link: Am I still on the topic? So banning phone can improve students real life activity, it’s positive
 
-
-Tasl response: clear statements, follow the statement
+Task response: clear statements, follow the statement
 Coherence and cohesion: linking words, organise information logically
 Lexical resource: wide range of vocabulary
 Grammatical range n accuracy: use grammer accurately, use some complex structure
+
+---
+
