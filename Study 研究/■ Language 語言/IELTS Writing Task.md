@@ -94,5 +94,5 @@ The variety of crimes are vary and it is undeniable crime can involve different 
 The solutions might have to track further down to the roots includining family educations and academic learning. Crime is not only present the own minds but a major issue to whole society. Perhaps the effect solutions is to involve law in course inside academic to let student understand the ideas, for teacher is to make sure keep on track on students behavior and give suitable prevent if could. Last but not lease we need a better system re-educationg these young criminal, helping them connect back to the society after spending time in jail.
 (268)
 
-> [!NOTE] Chagpt
+> [!NOTE] ChatGPT
 > Contents
