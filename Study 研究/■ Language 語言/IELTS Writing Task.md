@@ -80,4 +80,11 @@ Essay 的論點並非一面倒，使用這些文字能凸顯出你了解到情�
 
 ---
 
-**Crime appears to be rising in most countires in the world, especially young people. Identify the possible cause of this trend, and propose some solutions you think would be effective.**
+**Crime appears to be <font color="#c00000">rising</font> in most countires in the world, especially <font color="#c00000">young people.</font> Identify the <font color="#c00000">possible cause</font> of this trend, and propose some <font color="#c00000">solutions</font> you think would be effective.**
+
+Young people, not mature in the mind, can easy to control
+法律的漏洞導致犯罪集團使用年輕人來犯案
+
+加強教育的宣導
+
+In globally, the crime of young generation is on trend and growing in many different countires. In this discussion, few 
