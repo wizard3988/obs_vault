@@ -95,4 +95,7 @@ The solutions might have to track further down to the roots includining family e
 (268)
 
 > [!NOTE] ChatGPT
-> Contents
+>  1. **Develop ideas more thoroughly**: You mention causes and solutions but don't explain them in enough detail. Add examples or further explanations to clarify your points.
+>  2. **Improve cohesion**: Work on making sure your ideas flow logically from one to the next, using appropriate linking words.
+>  3. **Use a wider range of vocabulary**: Avoid repetition and try to use more varied vocabulary. Make sure your word choices are precise and clear.
+>  4. **Fix grammar errors**: Focus on subject-verb agreement, article usage, and sentence structure. Try using more complex sentences while ensuring they're grammatically correct.
