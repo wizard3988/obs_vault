@@ -22,7 +22,7 @@ Lexical resource: wide range of vocabulary
 Grammatical range n accuracy: use grammer accurately, use some complex structure
 
 ---
-Some school have <font color="#ff0000">restricted the use of mobile phone</font>, is this a positive development or a negative one?
+**Some school have <font color="#ff0000">restricted the use of mobile phone</font>, is this a positive development or a negative one?**
 
 It is common to see students have their own phone nowadays. While it is undoubtedly that phone can play a role for safety, communicative and even learning many school choose to forbidden the phone used in the campus. In my view, this is a positive step not only about academically but physically and socially too.
 
@@ -33,9 +33,9 @@ In addition, the benefit of banning phone can also bring the impact outside the 
 In conclusion, it is undeniable that phone it is important in this modern life, but I strongly believe their use should be limited in school. With firm rule and limitations in some situations, students can be more present and build up a friendship during their time in campus.
 
 ---
-Some people feels that boarding schools (where students and puplis live at school during the term) are <font color="#ff0000">excellent option</font> for children, where <font color="#ff0000">other disagree</font> for a number of reason.
+**Some people feels that boarding schools (where students and puplis live at school during the term) are <font color="#ff0000">excellent option</font> for children, where <font color="#ff0000">other disagree</font> for a number of reason.**
 
-<font color="#ff0000">Consider both sides</font> of this debate and <font color="#ff0000">reach a conclusion</font>.
+**<font color="#ff0000">Consider both sides</font> of this debate and <font color="#ff0000">reach a conclusion</font>.**
 
 Good: save money, rent, for study who live far away no need to commute
 Bad: maybe some children need special treatment to take care, and school may not have enough skill to provide the case individual
@@ -70,15 +70,14 @@ In conclusion, while boarding schools offer affordable housing and alleviate com
 Essay 的論點並非一面倒，使用這些文字能凸顯出你了解到情況的複雜性以及論點並非100%的正確。
 
 *Can be/ Perhaps/ tends to be/ might be/ should perhaps be/ consider/ may well lessen
-
 ##### <font color="#c00000">Don’t </font>
-
 *The expense is prohibitive*
 *The major factor is*
 *Such work is*
 *The police should have guns, because this protects them*
 ##### <font color="#00b050">Do</font>
-
 *The police should consider having guns, because this tends to protect them*
 
+---
 
+**Crime appears to be rising in most countires in the world, especially young people. Identify the possible cause of this trend, and propose some solutions you think would be effective.**
