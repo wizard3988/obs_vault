@@ -67,3 +67,7 @@ In conclusion, while boarding schools offer affordable housing and alleviate com
 
 ### Tentative language 嘗試性/實驗性語言
 
+Essay 的論點並非一面倒，使用這些文字能凸顯出你了解到情況的複雜性並非100%的確定。
+
+*Can be/ Perhaps/ tends to be/ might be/ should perhaps be/ consider/ may well lessen
+
