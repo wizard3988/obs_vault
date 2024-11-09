@@ -103,6 +103,6 @@ The solutions might have to track further down to the roots includining family e
 ---
 #### Option>Personal Viewpoint
 
-In many country ageing is growing consistently, and this presents the older peoples themselves with challenges as well as oppotunities. It seems to me that retirement is not in fact the most contented (滿足的）period of life, and I will explain why in this essay.
+In many country ageing is growing consistently, and this presents the older peoples themselves with challenges as well as oppotunities. It seems to me that retirement is not in fact the most <span style="background:rgba(163, 67, 31, 0.2)">contented</span> (滿足的）period of life, and I will explain why in this essay.
 
-**<font color="#0070c0">Firstly</font>**, retired people have to content with major issue with health. <font color="#0070c0">No matter how</font> optimistic a person is, and how conscientiously (認真地)
+**<font color="#0070c0">Firstly</font>**, retired people have to content with major issue with health. <font color="#0070c0">No matter how</font> optimistic a person is, and how <span style="background:rgba(163, 67, 31, 0.2)">conscientiously</span> (認真地) they try to keep fit, their health will inveitably ()
