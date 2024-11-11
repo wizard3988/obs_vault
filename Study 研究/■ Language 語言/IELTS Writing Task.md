@@ -118,3 +118,16 @@ In many country ageing is growing consistently, and this presents the older peop
 Discuss both these views and give your own opinion.
 
 Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Positive competition can increase the motivation, for example maybe bonus raised
+Cooperate is better in a long term wiht more understand with individual even it take more time
+
+---
+
+Many people believe competite with colleuges or classmates can have positive impact while some argue a cooperative enviroment is better than competition. Few arguments and opnions for both will be highlighted in the following write-up.
+
+Competions are vary and can be seen in many types between working enviroment and school, there’s individual there’s also a group project, but it is common to see competions comes for a reward system or price at least as a goal for each one. For example a salary bonus and a school badge that for student to show off. It is true that a reward based of target can brings people’s interests and raising a good motivation for participate and represent in the work or study but this is when this competition is positive and goes well. However during the competition we might incounter some negative factor such as unfair cheating or people’s sight covered by the reward leading to some relationship conflict.
+
+In the other hand, a cooperate between each members can involves more time than competions as cooperative means there are more than one person in this process which means more peoples and more possibility when comes to the idea difference but in the other hand a good cooperate can also reduce the time costs for example to seperate the skill and task to each departments letting everyone to work more efficient. However it is not solid to prove this is an disadvantage as if today it’s a project about creativity, that means you need more different aspects to complete and brain storming together to reach the accomplishment.
+
+In concluse. It is tough to say which is better between cooperative and competion without knowing the events or the content really is as it seems there are pros and cons for both. However as long we have sufficient understand about the goal of the project and the personality for the members. If can assign proper task for the right person indivisually and yet in the same time these group of people are aiming the same goal as a competition with differnt company or school I belived a strategy can combine these two together can make that most out of everyone.
