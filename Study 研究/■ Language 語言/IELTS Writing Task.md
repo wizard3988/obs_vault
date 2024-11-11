@@ -110,3 +110,11 @@ In many country ageing is growing consistently, and this presents the older peop
 <font color="#0070c0">It is true that</font> there are some positives to retirement, most <span style="background:rgba(163, 67, 31, 0.2)">notably</span>(顯著的/明顯的) the time to <span style="background:rgba(163, 67, 31, 0.2)">pursue</span>(追趕/糾纏) personal interests and the presence of grandchildren in many cases. <font color="#0070c0">Despite this</font>, it seems that for many older people, these pleasure are <span style="background:rgba(163, 67, 31, 0.2)">outweighed</span>(比…更重要) by issues which can cause stress and depression.
 
 <font color="#0070c0">To conclude</font>, the problems of health, financial concern and isolation combine together to make retirement a challenging and potentially difficult time for many, <font color="#0070c0">especially</font> when compared to the prime period of life.<font color="#0070c0"> This is not to say </font>that all retired people suffer in this way, but it appears to be the case very frequently.
+
+---
+
+**Some people think that competition at work, at school and in daily life is a good thing. Others believe that we should try to cooperate more, rather than competing against each other.**
+
+Discuss both these views and give your own opinion.
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
