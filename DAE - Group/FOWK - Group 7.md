@@ -2,5 +2,7 @@
 
 # FOWK
 
-The Festival for Other Way of Knowing
+The Festival for Other Way of Knowing. You will be working in groups <u>to develop in-situ public facing projects that engage other citizens with your matters of concern</u> as well as <u>to create a film documenting your interventions</u>.
+
+This is a actual festival that will take place on **February 11th.**
 
