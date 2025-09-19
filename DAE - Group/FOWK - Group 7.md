@@ -10,8 +10,9 @@ This is a actual festival that will take place on **February 11th.**
 
 Members: Gabriela Augustyniak, Zoë, Akshita, Wei-Tse
 
-| Date |     | Time |     |
-| ---- | --- | ---- | --- |
-|      |     |      |     |
+| Time  | Date                      | Things to Do |
+| ----- | ------------------------- | ------------ |
+| 15:00 | September. 25th. Thursday | Group Walk   |
+|       |                           |              |
 
 
