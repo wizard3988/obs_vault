@@ -8,5 +8,10 @@ This is a actual festival that will take place on **February 11th.**
 
 # Group 7
 
-Members: Gabriela Augustyniak, Zoë, Akshita, Wei Tse
+Members: Gabriela Augustyniak, Zoë, Akshita, Wei-Tse
+
+| Date |     | Time |     |
+| ---- | --- | ---- | --- |
+|      |     |      |     |
+
 
