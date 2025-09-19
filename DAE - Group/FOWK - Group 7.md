@@ -1,8 +1,12 @@
-[[9.19 Social Studio with Maxime Benvenuto and Pete 
-
 # FOWK
+
+[[9.19 Social Studio with Maxime Benvenuto and Pete Fung]]
 
 The Festival for Other Way of Knowing. You will be working in groups <u>to develop in-situ public facing projects that engage other citizens with your matters of concern</u> as well as <u>to create a film documenting your interventions</u>.
 
 This is a actual festival that will take place on **February 11th.**
+
+# Group 7
+
+Members: Gabriela Augustyniak, Zoë, Akshita, Wei Tse
 
