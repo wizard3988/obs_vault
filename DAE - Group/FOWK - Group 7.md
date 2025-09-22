@@ -1,6 +1,6 @@
 # FOWK
 
-[[9.19 Social Studio with Maxime Benvenuto and Pete Fung]]
+[[19. Sept - Social Studio with Maxime Benvenuto and Pete Fung]]
 
 The Festival for Other Way of Knowing. You will be working in groups <u>to develop in-situ public facing projects that engage other citizens with your matters of concern</u> as well as <u>to create a film documenting your interventions</u>.
 
