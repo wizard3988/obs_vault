@@ -1,3 +1,3 @@
 - One relationship among elements in the novel may well be that of conflict, but the reduction of narrative to conflict is absurd. (I have read a how-to-write manual that said, “A story should be seen as a battle,”
 - If science fiction is the mythology of modern technology, then its myth is tragic. “Technology,” or “modern science” (using the words as they are usually used, in an unexamined shorthand standing for the “hard” sciences and high technology founded upon continuous economic growth), is a heroic undertaking
-- 
+- Science fiction properly conceived, like all serious fiction, however funny, is a way of trying to describe what is in fact going on, what people actually do and feel, how people relate to everything else in this vast stack, this belly of the universe
