@@ -1,6 +1,6 @@
-# Intro Personal Practice
+# Workshop | 23/24 Sept | Entangled Grounds: What happens between the knots?
 
-Maxime Benvenuto
+Charly Blödel & Roberta di Cosmo
 #### Early Stage
 #### Later Stage
 ***To think about***
