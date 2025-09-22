@@ -1,0 +1,2 @@
+- One relationship among elements in the novel may well be that of conflict, but the reduction of narrative to conflict is absurd. (I have read a how-to-write manual that said, “A story should be seen as a battle,”
+- 
