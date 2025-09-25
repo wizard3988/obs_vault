@@ -40,7 +40,7 @@ Soundscape / smells / atmosphere:
 Notable interactions or events:
 ## Immediate Reflections
 
-Feeling unsafe (When you enter new area this is a normal reaction especially when this community is small) > Start to think this is a residency area based on personal knowledge (consider the architecture, the community service  )
+Feeling unsafe (When you enter new area this is a normal reaction especially when this community is small) > Start to think this is a residency area based on personal knowledge (consider the architecture, the community service prime care clinc kindergarten) >start to explore
  
 ## Visuals / Data
 
