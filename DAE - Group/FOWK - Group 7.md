@@ -51,4 +51,5 @@ Members: Gabriela Augustyniak, Zoë, Akshita, Wei-Tse
 - Reflections: What did this change in my perception?
 
 ## Related Literature
-- [[Research_Author_Year_Title]]
+- [[Walking_as_a_Research_Practice]]
+
