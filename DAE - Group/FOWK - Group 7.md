@@ -2,7 +2,7 @@
 
 [[19. Sept - Social Studio with Maxime Benvenuto and Pete Fung]]
 
-The Festival for Other Way of Knowing. You will be working in groups <u>to develop in-situ public facing projects that engage other citizens with your matters of concern</u> as well as <u>to create a film documenting your interventions</u>.
+The Festival for Other Way of Knowing. You will be working in groups <u>to develop in-situ public facing projects that engage other citizens with your matters of concern</u> as well as <u>to create a film documenting your interventions</u>
 
 This is a actual festival that will take place on **February 11th.**
 
@@ -39,7 +39,7 @@ Members: Gabriela Augustyniak, Zoë, Akshita, Wei-Tse
 ## Visuals / Data
 
 - Photos / sketches:
-![[IMG_4239.jpeg]] Map annotations:
+- Map annotations:
 ![[IMG_4240.png]]
 # Embodied Experience
 
