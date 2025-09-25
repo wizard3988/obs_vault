@@ -33,7 +33,15 @@ Expected focus (social use, urban design, atmosphere, etc.):
 Weather: Cloudy, Feels Cold
 ## Observations
 
-People & activities:
+~~Activated People & activities (Failed)~~
+
+~~Male: 23~~
+~~Female: 18~~
+~~Biking: 25~~
+~~Driving: 21~~
+~~Walking: 17~~
+~~Motor: 1~~
+
 Movement patterns (pedestrians, bikes, cars):
 Spatial characteristics (buildings, public space, greenery, utility):
 Soundscape / smells / atmosphere:
