@@ -33,7 +33,7 @@ Weather: Cloudy, Feels Cold
 Date: 
 ## Observations
 
-~~Activated People & activities (Failed)~~
+~~Movement Pattern (Failed)~~
 ~~Male: 23~~
 ~~Female: 18~~
 ~~Biking: 25~~
@@ -41,9 +41,6 @@ Date:
 ~~Walking: 17~~
 ~~Motor: 1~~
 
-
-
-Movement patterns (pedestrians, bikes, cars):
 Spatial characteristics (buildings, public space, greenery, utility):
 Soundscape / smells / atmosphere:
 Notable interactions or events:
@@ -55,16 +52,23 @@ When I enter a new area, especially in small communities, I often feel uneasy. H
 
 Photos / sketches:
 ![[IMG_4241.jpeg]]
-Map annotations:
+
+![[IMG_4247.jpeg]]![[IMG_4256.jpeg]]
+![[IMG_4255.jpeg]]
+![[IMG_4254.jpeg]]![[IMG_4248.jpeg]]![[IMG_4250.jpeg]]
+![[IMG_4252 1.jpeg]]![[IMG_4251.jpeg]]Visual Map:
+![[Map.png]] 
+
 # Embodied Experience
 
-Steps taken: 
-Time spent:
-Walking pace: (normal / slow / fast)
-Alternative perspective tried: (child’s-eye view, sitting at corner)
-Reflections: What did this change in my perception?
+Time spent: 50:49
+Walking pace: (<span style="background:#d3f8b6">normal</span> / slow / fast)
+
 
 ## Related Literature
 
 [[Walking_as_a_Research_Practice]]
 # For later
+
+Alternative perspective tried: (child’s-eye view, sitting at corner)
+Reflections: What did this change in my perception?
