@@ -19,7 +19,6 @@ Members: Gabriela Augustyniak, Zoë, Akshita, Wei-Tse
 # Fieldwork Notes – Philipsdorp, Eindhoven
 
 #filedwork #eindhoven #philipsdrop
-
 ## Context
 
 - Area: Philipsdorp (around Schouwbroekseweg, Strijpsestraat, Sint Severusstraat, Klimoplaan)
@@ -41,7 +40,8 @@ Members: Gabriela Augustyniak, Zoë, Akshita, Wei-Tse
 
 - Photos / sketches:
 ![[IMG_4239.jpeg]] Map annotations:
-## Embodied Experience
+![[IMG_4240.png]]
+# Embodied Experience
 
 - Steps taken: 
 - Time spent:
