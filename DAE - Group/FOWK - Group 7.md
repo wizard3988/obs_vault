@@ -47,15 +47,10 @@ Members: Gabriela Augustyniak, Zoë, Akshita, Wei-Tse
 - Steps taken: 
 - Time spent:
 - Walking pace: (normal / slow / fast)
-- Alternative perspective tried: (e.g., child’s-eye view, sitting at corner, etc.)
+- Alternative perspective tried: (child’s-eye view, sitting at corner)
 - Reflections: What did this change in my perception?
 
 ## Related Literature
 
 - [[Walking_as_a_Research_Practice]]
 # For later
-
-- _Walking at a child’s-eye height made Philipsdorp’s streets feel enclosed, almost like corridors._
-    
-- _The rhythm of my steps echoed the repetitive housing rows, reinforcing the neighborhood’s uniformity._
-
