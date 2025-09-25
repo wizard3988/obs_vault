@@ -40,7 +40,7 @@ Soundscape / smells / atmosphere:
 Notable interactions or events:
 ## Immediate Reflections
 
-Feeling unsafe (When you enter new area this is a normal reaction especially when this community is small) > Start to think this is a residency area based on personal knowledge (consider the architecture, the community service prime care clinc kindergarten) >start to explore
+Feeling unsafe when entering a new area is a normal reaction, especially in small communities. Based on personal knowledge, such as the architecture, community service, prime care clinic, and kindergarten, you might start to think that this is a residential area. You could then begin to explore and try to calculate the number of active people and things in the area, such as the gender and number of vehicles. However, you might realize that this approach may not be the most effective way to understand a community. Instead, you could start by considering static things, such as older buildings or landmarks, which can provide a foundation for understanding the community.
  
 ## Visuals / Data
 
