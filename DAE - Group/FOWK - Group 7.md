@@ -42,6 +42,13 @@ Members: Gabriela Augustyniak, Zoë, Akshita, Wei-Tse
 ## Visuals / Data
 - Photos / sketches:
 - Map annotations:
+- 
+## Embodied Experience
+- Steps taken: 
+- Time spent:
+- Walking pace: (normal / slow / fast)
+- Alternative perspective tried: (e.g., child’s-eye view, sitting at corner, etc.)
+- Reflections: What did this change in my perception?
 
 ## Related Literature
 - [[Research_Author_Year_Title]]
