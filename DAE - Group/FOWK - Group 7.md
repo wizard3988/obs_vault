@@ -40,7 +40,7 @@ Soundscape / smells / atmosphere:
 Notable interactions or events:
 ## Immediate Reflections
 
-When I enter a new area, especially in small communities, I often feel unsafe. However, I’ve learned that observing elements like architecture, community services, prime care clinics, and kindergartens can help me recognize it as a residential area. Initially, I might try to assess the community by counting active elements, such as people and vehicles, including their gender. But I’ve come to understand that this method isn’t always effective. Instead, focusing on static elements like older buildings or landmarks can offer a more solid foundation for understanding the community.
+When I enter a new area, especially in small communities, I often feel uneasy. However, I’ve discovered that observing elements like architecture, community services, prime care clinics, and kindergartens can help me identify it as a residential area. Initially, I might try to assess the community by counting active elements, such as people and vehicles, including their gender. But I’ve realized that this approach isn’t always effective. Instead, focusing on static elements like older buildings or landmarks provides a more reliable foundation for understanding the community. After this, I begin walking as a research method and start recording my observations
  
 ## Visuals / Data
 
