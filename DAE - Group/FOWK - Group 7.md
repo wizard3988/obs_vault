@@ -42,8 +42,15 @@ Date:
 ~~Motor: 1~~
 
 Spatial characteristics (buildings, public space, greenery, utility):
-Soundscape / smells / atmosphere:
+
+Public Trash Can (Big): 5
+Public Trash Can (Small): 10+1(yellow)
+
+Soundscape / smells / atmosphere: 
+Many animals, including chickens, sheep, and birds, create a peaceful atmosphere.
+
 Notable interactions or events:
+none
 ## Immediate Reflections
 
 When I enter a new area, especially in small communities, I often feel uneasy. However, I’ve discovered that observing elements like architecture, community services, prime care clinics, and kindergartens can help me identify it as a residential area. Initially, I might try to assess the community by counting active elements, such as people and vehicles, including their gender. But I’ve realized that this approach isn’t always effective. Instead, focusing on static elements like older buildings or landmarks provides a more reliable foundation for understanding the community. After this, I begin walking as a research method and start recording my observations
@@ -61,7 +68,7 @@ Photos / sketches:
 
 # Embodied Experience
 
-Time spent: 50:49
+![[IMG_4262.jpeg]]Time spent: 50:49
 Walking pace: (<span style="background:#d3f8b6">normal</span> / slow / fast)
 
 
