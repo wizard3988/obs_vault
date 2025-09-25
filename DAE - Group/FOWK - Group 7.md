@@ -14,7 +14,36 @@ Members: Gabriela Augustyniak, Zoë, Akshita, Wei-Tse
 | ----- | ------------------------- | ------------ |
 | 15:00 | September. 25th. Thursday | Group Walk   |
 |       |                           |              |
-# First Data
+---
+type: fieldnote
+date: {{date}}
+location: 
+tags: [fieldwork, Eindhoven]
+---
 
-# 
+# Fieldwork Notes
+
+## Basic Info
+- Date: Sep. 25
+- Time: 
+- Location: 
+- Weather/Context: 
+
+## Observations
+- People & activities:
+- Space & atmosphere:
+- Events / incidents:
+
+## Immediate Reflections
+- Surprises:
+- Connections to research question(s):
+- Possible interpretations:
+
+## Visuals / Data
+- Photos / sketches / recordings: 
+- Maps / diagrams: 
+
+## Related Literature
+- [[Research_Author_Year_Title]]
+
 
