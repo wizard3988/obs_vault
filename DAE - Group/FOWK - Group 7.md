@@ -26,23 +26,23 @@ Members: Gabriela Augustyniak, Zoë, Akshita, Wei-Tse
 - Route: Strijpsestraat > Sint Severusstraat > Schouwbroekseweg > Klimoplaan > Strijpsestraat
 - Purpose of observation: 
 - Expected focus (social use, urban design, atmosphere, etc.):
-
+- Weather: Cloudy, Feels Cold
 ## Observations
+
 - People & activities:
 - Movement patterns (pedestrians, bikes, cars):
 - Spatial characteristics (buildings, public space, greenery):
 - Soundscape / smells / atmosphere:
 - Notable interactions or events:
-
 ## Immediate Reflections
-- Surprises / contradictions:
-- How does this area compare to existing studies?
-- Links to research question(s):
 
+ Surprises / contradictions:
 ## Visuals / Data
+
 - Photos / sketches:
 - Map annotations:
 ## Embodied Experience
+
 - Steps taken: 
 - Time spent:
 - Walking pace: (normal / slow / fast)
@@ -50,6 +50,7 @@ Members: Gabriela Augustyniak, Zoë, Akshita, Wei-Tse
 - Reflections: What did this change in my perception?
 
 ## Related Literature
+
 - [[Walking_as_a_Research_Practice]]
 # For later
 
