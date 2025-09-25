@@ -22,7 +22,11 @@ Members: Gabriela Augustyniak, Zoë, Akshita, Wei-Tse
 ## Context
 
 Area: Philipsdorp (around Schouwbroekseweg, Strijpsestraat, Sint Severusstraat, Klimoplaan)
-Route: Strijpsestraat > Sint Severusstraat > Schouwbroekseweg > Klimoplaan > Strijpsestraat
+
+![[IMG_4238.jpeg]]
+
+Route: Strijpsestraat > Schouwbroekseweg > Lep > Klimoplaan > Strijpsestraat
+
 ![[IMG_4240.png]]
 Purpose of observation: 
 Expected focus (social use, urban design, atmosphere, etc.):
