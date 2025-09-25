@@ -21,36 +21,36 @@ Members: Gabriela Augustyniak, Zoë, Akshita, Wei-Tse
 #filedwork #eindhoven #philipsdrop
 ## Context
 
-- Area: Philipsdorp (around Schouwbroekseweg, Strijpsestraat, Sint Severusstraat, Klimoplaan)
-- Route: Strijpsestraat > Sint Severusstraat > Schouwbroekseweg > Klimoplaan > Strijpsestraat
-- Purpose of observation: 
-- Expected focus (social use, urban design, atmosphere, etc.):
-- Weather: Cloudy, Feels Cold
+Area: Philipsdorp (around Schouwbroekseweg, Strijpsestraat, Sint Severusstraat, Klimoplaan)
+Route: Strijpsestraat > Sint Severusstraat > Schouwbroekseweg > Klimoplaan > Strijpsestraat
+![[IMG_4240.png]]
+Purpose of observation: 
+Expected focus (social use, urban design, atmosphere, etc.):
+Weather: Cloudy, Feels Cold
 ## Observations
 
-- People & activities:
-- Movement patterns (pedestrians, bikes, cars):
-- Spatial characteristics (buildings, public space, greenery, utility):
-- Soundscape / smells / atmosphere:
-- Notable interactions or events:
+People & activities:
+Movement patterns (pedestrians, bikes, cars):
+Spatial characteristics (buildings, public space, greenery, utility):
+Soundscape / smells / atmosphere:
+Notable interactions or events:
 ## Immediate Reflections
 
  Surprises / contradictions:
 ## Visuals / Data
 
-- Photos / sketches:
+Photos / sketches:
 ![[IMG_4241.jpeg]]
-- Map annotations:
-![[IMG_4240.png]]
+Map annotations:
 # Embodied Experience
 
-- Steps taken: 
-- Time spent:
-- Walking pace: (normal / slow / fast)
-- Alternative perspective tried: (child’s-eye view, sitting at corner)
-- Reflections: What did this change in my perception?
+Steps taken: 
+Time spent:
+Walking pace: (normal / slow / fast)
+Alternative perspective tried: (child’s-eye view, sitting at corner)
+Reflections: What did this change in my perception?
 
 ## Related Literature
 
-- [[Walking_as_a_Research_Practice]]
+[[Walking_as_a_Research_Practice]]
 # For later
