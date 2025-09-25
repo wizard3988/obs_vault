@@ -39,6 +39,7 @@ Members: Gabriela Augustyniak, Zoë, Akshita, Wei-Tse
 ## Visuals / Data
 
 - Photos / sketches:
+![[IMG_4241.jpeg]]
 - Map annotations:
 ![[IMG_4240.png]]
 # Embodied Experience
