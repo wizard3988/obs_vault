@@ -42,7 +42,6 @@ Members: Gabriela Augustyniak, Zoë, Akshita, Wei-Tse
 ## Visuals / Data
 - Photos / sketches:
 - Map annotations:
-- 
 ## Embodied Experience
 - Steps taken: 
 - Time spent:
@@ -52,4 +51,9 @@ Members: Gabriela Augustyniak, Zoë, Akshita, Wei-Tse
 
 ## Related Literature
 - [[Walking_as_a_Research_Practice]]
+# For later
+
+- _Walking at a child’s-eye height made Philipsdorp’s streets feel enclosed, almost like corridors._
+    
+- _The rhythm of my steps echoed the repetitive housing rows, reinforcing the neighborhood’s uniformity._
 
