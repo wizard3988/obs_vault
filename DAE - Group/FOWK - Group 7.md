@@ -28,19 +28,20 @@ Area: Philipsdorp (around Schouwbroekseweg, Strijpsestraat, Sint Severusstraat, 
 Route: Strijpsestraat > Schouwbroekseweg > Lep > Klimoplaan > Strijpsestraat
 
 ![[IMG_4240.png]]
-Purpose of observation: 
-Expected focus (social use, urban design, atmosphere, etc.):
+
 Weather: Cloudy, Feels Cold
+Date: 
 ## Observations
 
 ~~Activated People & activities (Failed)~~
-
 ~~Male: 23~~
 ~~Female: 18~~
 ~~Biking: 25~~
 ~~Driving: 21~~
 ~~Walking: 17~~
 ~~Motor: 1~~
+
+
 
 Movement patterns (pedestrians, bikes, cars):
 Spatial characteristics (buildings, public space, greenery, utility):
