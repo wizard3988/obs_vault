@@ -30,7 +30,7 @@ Members: Gabriela Augustyniak, Zoë, Akshita, Wei-Tse
 
 - People & activities:
 - Movement patterns (pedestrians, bikes, cars):
-- Spatial characteristics (buildings, public space, greenery):
+- Spatial characteristics (buildings, public space, greenery, utility):
 - Soundscape / smells / atmosphere:
 - Notable interactions or events:
 ## Immediate Reflections
