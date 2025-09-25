@@ -13,37 +13,35 @@ Members: Gabriela Augustyniak, Zoë, Akshita, Wei-Tse
 | Time  | Date                      | Things to Do |
 | ----- | ------------------------- | ------------ |
 | 15:00 | September. 25th. Thursday | Group Walk   |
-|       |                           |              |
----
-type: fieldnote
-date: {{date}}
-location: 
-tags: [fieldwork, Eindhoven]
+
 ---
 
-# Fieldwork Notes
+# Fieldwork Notes – Philipsdorp, Eindhoven
 
-## Basic Info
-- Date: Sep. 25
-- Time: 
-- Location: 
-- Weather/Context: 
+#filedwork #eindhoven #philipsdrop
+
+## Context
+
+- Area: Philipsdorp (around Schouwbroekseweg, Strijpsestraat, Sint Severusstraat, Klimoplaan)
+- Route: Strijpsestraat > Sint Severusstraat > Schouwbroekseweg > Klimoplaan > Strijpsestraat
+- Purpose of observation: 
+- Expected focus (social use, urban design, atmosphere, etc.):
 
 ## Observations
 - People & activities:
-- Space & atmosphere:
-- Events / incidents:
+- Movement patterns (pedestrians, bikes, cars):
+- Spatial characteristics (buildings, public space, greenery):
+- Soundscape / smells / atmosphere:
+- Notable interactions or events:
 
 ## Immediate Reflections
-- Surprises:
-- Connections to research question(s):
-- Possible interpretations:
+- Surprises / contradictions:
+- How does this area compare to existing studies?
+- Links to research question(s):
 
 ## Visuals / Data
-- Photos / sketches / recordings: 
-- Maps / diagrams: 
+- Photos / sketches:
+- Map annotations:
 
 ## Related Literature
 - [[Research_Author_Year_Title]]
-
-
