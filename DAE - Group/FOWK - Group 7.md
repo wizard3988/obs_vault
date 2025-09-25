@@ -40,7 +40,7 @@ Soundscape / smells / atmosphere:
 Notable interactions or events:
 ## Immediate Reflections
 
-Feeling unsafe when entering a new area is a normal reaction, especially in small communities. Based on personal knowledge, such as the architecture, community service, prime care clinic, and kindergarten, you might start to think that this is a residential area. You could then begin to explore and try to calculate the number of active people and things in the area, such as the gender and number of vehicles. However, you might realize that this approach may not be the most effective way to understand a community. Instead, you could start by considering static things, such as older buildings or landmarks, which can provide a foundation for understanding the community.
+When I enter a new area, especially in small communities, I often feel unsafe. However, I’ve learned that observing elements like architecture, community services, prime care clinics, and kindergartens can help me recognize it as a residential area. Initially, I might try to assess the community by counting active elements, such as people and vehicles, including their gender. But I’ve come to understand that this method isn’t always effective. Instead, focusing on static elements like older buildings or landmarks can offer a more solid foundation for understanding the community.
  
 ## Visuals / Data
 
