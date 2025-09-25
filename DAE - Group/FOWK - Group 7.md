@@ -40,7 +40,7 @@ Soundscape / smells / atmosphere:
 Notable interactions or events:
 ## Immediate Reflections
 
- Surprises / contradictions:
+ 
 ## Visuals / Data
 
 Photos / sketches:
