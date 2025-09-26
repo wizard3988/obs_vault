@@ -30,7 +30,7 @@ Route: Strijpsestraat > Schouwbroekseweg > Lep > Klimoplaan > Strijpsestraat
 ![[IMG_4240.png]]
 
 Weather: Cloudy, Feels Cold
-Date: 
+Date: Sept 25. 15~15.50
 ## Observations
 
 ~~Movement Pattern (Failed)~~
