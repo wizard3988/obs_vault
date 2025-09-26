@@ -65,6 +65,8 @@ Photos / sketches:
 ![[IMG_4254.jpeg]]![[IMG_4248.jpeg]]![[IMG_4250.jpeg]]
 ![[IMG_4252 1.jpeg]]![[IMG_4251.jpeg]]Visual Map:
 ![[Map.png]] 
+Bird Song
+![[Untitled.mp3]]
 
 # Embodied Experience
 
