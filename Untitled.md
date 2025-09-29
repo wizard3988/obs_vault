@@ -1,4 +1,5 @@
 # Color
 
 # Look Up Later
-Josef Albers
+
+Josef Albers - Color Relativity
