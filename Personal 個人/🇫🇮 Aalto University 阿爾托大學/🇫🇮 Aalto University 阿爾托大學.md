@@ -7,6 +7,7 @@ https://www.facebook.com/deerporo
 https://www.aalto.fi/en/study-at-aalto/applying-to-masters-programmes
 
 # Aalto University 芬蘭
+#personal
 
 要問自己的問題（待補齊）
 
