@@ -2,4 +2,5 @@
 
 1. It has something to do with selfishness and authorship. We have learned in life that we have to shine as individual.
 2. 個人主義使得我們彼此隔離，增強分離你我的競爭，就連維持“我們同在一起“的社區意識都變的困難。但是，個人主義得影響並不侷限我們參與社會生活的方式，他還影響到我們如何看待社會生活，如何理解生活的方式
-3. 最小阻力路徑（Path of Least Resistance) 當人面臨多種選擇時，我們傾向選擇
+3. 最小阻力路徑（Path of Least Resistance) 當人面臨多種選擇時，我們傾向選擇輕鬆，較易達成的的路，這是一種被動行為，且
+4. 
