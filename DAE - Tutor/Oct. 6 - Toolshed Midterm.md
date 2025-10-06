@@ -9,3 +9,6 @@
 
 4. Low-hanging Food 這通常使用在策略與行動且是一種主動行為，容易取得、成本低、能快速達成的成果或機會。
 5. 社會生活在於人們如何通過社會系統而發生聯繫。除非社會關係改變，否則社會系統不會改變。
+6. Knowledge itself is power,” Francis Bacon wrote in the sixteenth century, but in the internet era, sorting knowledge might be even more powerful.
+---
+
