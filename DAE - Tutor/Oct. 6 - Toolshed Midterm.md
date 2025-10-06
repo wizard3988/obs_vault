@@ -14,3 +14,4 @@
 # Midterm
 - The results of the workshops carried out during the first part of the course: Share your learnings with us! 帶工作坊的成品，分享學習過程
 - A reflection on the concept of the “toolshed,” responding to the question: What is your part of social design toolshed?
+- Which direction, object, project do you take further? Formulate a research question that will guide your work in the second half of the semester.
