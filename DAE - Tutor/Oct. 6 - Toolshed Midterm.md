@@ -11,4 +11,6 @@
 5. 社會生活在於人們如何通過社會系統而發生聯繫。除非社會關係改變，否則社會系統不會改變。
 6. Knowledge itself is power,” Francis Bacon wrote in the sixteenth century, but in the internet era, sorting knowledge might be even more powerful.
 ---
-# Mi
+# Midterm
+- The results of the workshops carried out during the first part of the course: Share your learnings with us! 帶工作坊的成品，分享學習過程
+- 
