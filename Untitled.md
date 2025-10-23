@@ -5,3 +5,6 @@ Archive 過了幾年後無法存取，以及 Archive 可否轉化比如 2 D 變 
 Archive 由誰來管理以及誰能貢獻這些 archive
 
 https://vlaamsvredesinstituut.eu/en/
+
+If you’re a designer and you still alive you can decide what you want to hold, if you dead your stuff is handling by someone else
+
