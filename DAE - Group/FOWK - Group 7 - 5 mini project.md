@@ -57,7 +57,8 @@ Another thing I wanted to mention — when I was taking photographs of windows a
 
 So, ultimately, I’d like to find meaningful ways to involve the community.
 
-**Instructor:** That’s a great direction. I think at this point, it’s less about synthesizing your experiments into one piece, and more about allowing them to influence each other — to let the different experiments infuse one another.
+**Instructor:** 
+That’s a great direction. I think at this point, it’s less about synthesizing your experiments into one piece, and more about allowing them to influence each other — to let the different experiments infuse one another.
 
 Now that you’re exploring multisensory design, you have a set of principles and tools that can be pushed further. But I still wonder: what’s truly at stake here? You have stories, recipes, sensory experiments — but what are you expressing through them? What’s your deeper motivation or goal?
 
