@@ -72,7 +72,8 @@ Additionally, I’d encourage you to move slightly away from a purely representa
 
 If, instead, you worked with actual materials — for example, sourcing real windows, glass, and frames — you would gain a physical authenticity that printed representations lack. Using real objects will not only change the material presence of your work but also raise new questions you might not anticipate.
 
-**Instructor 2:** Exactly. When you abstract something too much, it becomes hard for people to trust or connect with it emotionally. But when you build with real materials, new layers of meaning naturally emerge — layers you can’t discover through representation alone.
+**Pete:**
+Exactly. When you abstract something too much, it becomes hard for people to trust or connect with it emotionally. But when you build with real materials, new layers of meaning naturally emerge — layers you can’t discover through representation alone.
 
 I want to return to Maxim’s earlier point about whether your project is about reclaiming public space or questioning domesticity. Rather than researching that conceptually through literature, I think you could explore it by doing something real.
 
@@ -83,3 +84,4 @@ So there’s both a physical design aspect and a personal engagement aspect — 
 If it’s easier, you could even do this near your own home. You already have access to real windows and spaces you can work with. Ask yourself: how do you give presence to the stories you’ve collected? Could they appear on blinds, where each slat holds a line of text? Or could you project text onto curtains that move slightly with air or water?
 
 You’ve conducted many interesting experiments, but they remain somewhat suggestive at this stage. Activating them in a physical, public setting will teach you far more about what your project can express.
+
