@@ -35,8 +35,50 @@ Exactly. Focus on the story first; the filming technique will come from there.
 **Zoë:** 
 That’s interesting, because even though I don’t enjoy filming personally, our team works very well together during the filming process.
 
-**Instructor:** That’s valuable. You already have strong collaboration, which is essential.
+**Pete:** 
+
+That’s valuable. You already have strong collaboration, which is essential.
 
 One more thing — your film doesn’t have to be solely about your interventions. You’ve already created a compelling film as a sketch, given the limited time. You could also produce a separate film focusing on the conceptual themes behind your project while still carrying out your public interventions independently. The two don’t need to be directly linked.
 
 Of course, that means additional work to decide how to present the public project itself, but it can be a rewarding way to explore both the conceptual and practical sides. You could stage a public event, bring elements from that event back into your presentation, and then use a separate film to explain the reasoning behind those interactions.
+
+## Part 2
+
+At this stage, our mission is to make a clear decision about the project’s direction — to define our focus and determine how we want to develop it further.
+
+Our central theme is the senses, which is a broad area. Personally, I like that we’ve been exploring windows and the experience of them in different ways. However, I don’t want to be limited to a single intervention. I want to preserve the complexity of the project — the richness of the different experiments we’ve conducted.
+
+If we were to focus solely on one of the five interventions, such as the “tasting windows” or “hacking interventions,” we might lose some of that complexity. The other experiments contributed valuable ideas that add depth and nuance.
+
+What I would like us to do now is to decide where to place our focus. For example, if we choose to build around the “long table” idea that Allie and Luci proposed, then we can concentrate on that while still integrating the methods and approaches we used to create our earlier prototypes.
+
+Another thing I wanted to mention — when I was taking photographs of windows and collecting stories, people were genuinely interested in the recipe book. Several said they would love to see something like that published — something that not only shares their own recipes but also lets them learn what others in their neighborhood like to cook. That kind of participation really inspired me.
+
+So, ultimately, I’d like to find meaningful ways to involve the community.
+
+**Instructor:** That’s a great direction. I think at this point, it’s less about synthesizing your experiments into one piece, and more about allowing them to influence each other — to let the different experiments infuse one another.
+
+Now that you’re exploring multisensory design, you have a set of principles and tools that can be pushed further. But I still wonder: what’s truly at stake here? You have stories, recipes, sensory experiments — but what are you expressing through them? What’s your deeper motivation or goal?
+
+Clarifying that will help you attract the public’s attention and engagement. I sense that this part isn’t entirely clear yet, which is fine — it’s something you can refine as you continue.
+
+I also noticed two strong threads running through your work. First, the idea of bringing domesticity into public space. This raises interesting questions and tensions worth exploring further. Second, the notion of reusing or referencing institutional and municipal languages, possibly to comment on gentrification. You mentioned that topic earlier, I believe.
+
+These two directions don’t have to be separate. There might be a space between them where your project truly exists — where sensory experience connects with social commentary.
+
+Additionally, I’d encourage you to move slightly away from a purely representational approach. The models and printed images you showed — the houses, the materials — still feel quite illustrative and abstract. They create a kind of distance.
+
+If, instead, you worked with actual materials — for example, sourcing real windows, glass, and frames — you would gain a physical authenticity that printed representations lack. Using real objects will not only change the material presence of your work but also raise new questions you might not anticipate.
+
+**Instructor 2:** Exactly. When you abstract something too much, it becomes hard for people to trust or connect with it emotionally. But when you build with real materials, new layers of meaning naturally emerge — layers you can’t discover through representation alone.
+
+I want to return to Maxim’s earlier point about whether your project is about reclaiming public space or questioning domesticity. Rather than researching that conceptually through literature, I think you could explore it by doing something real.
+
+For example, your earlier film staged life in public space — it was a representation. But what if you actually lived outside for a day? That would generate insights about public and domestic boundaries that no theoretical research could provide.
+
+So there’s both a physical design aspect and a personal engagement aspect — taking ownership of the questions through lived experimentation. You can approach it as both a design outcome and an investigative process.
+
+If it’s easier, you could even do this near your own home. You already have access to real windows and spaces you can work with. Ask yourself: how do you give presence to the stories you’ve collected? Could they appear on blinds, where each slat holds a line of text? Or could you project text onto curtains that move slightly with air or water?
+
+You’ve conducted many interesting experiments, but they remain somewhat suggestive at this stage. Activating them in a physical, public setting will teach you far more about what your project can express.
