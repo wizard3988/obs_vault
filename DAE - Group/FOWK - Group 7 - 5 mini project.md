@@ -12,6 +12,7 @@ I wrote down a few thoughts about where this project exists. You clearly have a 
 **Akshita:** 
 That’s something we’ve been debating. It took us time to gather all the information for this neighborhood, and I was wondering what would have happened if I’d done it near my own apartment instead. The windows there are already fascinating. Perhaps that’s a conversation we can continue later.
 
+**Gabi:** 
 I also had a question. I saw your project video during Design Week, and you showed it to us. You transformed your project so that it could be used repeatedly. I think that’s also what we’ll need to do — not by chance, but intentionally. Do you have any advice for us on how to create a video that captures the essence of the project, so viewers can later experience it as we intended?
 
 **Instructor:** That’s a good question, though a difficult one. Since your starting point is filmmaking, the concept must always come first. Making a video can be powerful, but the film itself shouldn’t be the goal — it should serve the concept. Decide first what your central topic or message is, and then determine whether a film is the right medium to express it.
