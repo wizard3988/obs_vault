@@ -85,3 +85,58 @@ If it’s easier, you could even do this near your own home. You already have ac
 
 You’ve conducted many interesting experiments, but they remain somewhat suggestive at this stage. Activating them in a physical, public setting will teach you far more about what your project can express.
 
+**Team Member:** For me, I was a little confused when you mentioned expanding the scale of what we’ve done. I got caught up in thinking about production — about what to prioritize. But the examples you gave helped me expand my thinking.
+
+I realized I’ve been struggling to identify a central theme. Our exploration of windows has spread widely, and it reminds me of our very first meeting with you both, when each of us developed our own ideas separately. Now, we’ve gone wide again and need to narrow back down — it’s like we’re at the second half of the double-diamond process, where we must converge toward focus and clarity.
+
+**Instructor:** Exactly. And I don’t think your experiments are separate projects. They share a common theme, and you can use them in different ways.
+
+For example, when you host an event, there’s no reason you can’t reuse earlier materials — such as the printed papers or visual tests — as part of your invitations or installations. Similarly, if your film explores domesticity in public space, you could bring that into a live event. Instead of setting up a long dining table, you could stage a kitchen outdoors.
+
+Use what you already have rather than inventing new concepts. Expansion doesn’t necessarily mean creating more; it can mean doing things for real — bringing them into lived reality.
+
+**Instructor 2:** Yes, exactly. Suppose you start working with the stories you’ve gathered about windows. You could use a public square to recreate the outline of a house, assembling actual windows into a kind of open domestic space filled with community stories.
+
+And regarding the recipe book — if you decide to cook something for the community, why not cook those exact recipes? Bring the sensory and the social together.
+
+**Team Member:** That’s an interesting idea. It reminds me of someone I saw online who stands on his balcony and calls out to random people, asking for their favorite dishes. Then he cooks those meals and delivers them.
+
+**Instructor:** That’s a good reference. It doesn’t necessarily have a theoretical framework behind it, but it’s full of creative potential.
+
+**Instructor 2:** You’ve also collected a lot from your community — stories, observations, and emotions. Now might be the moment to return those things back to them. Think of your project as a mirror: you’re reflecting the community back to itself so people can see what already exists around them, but perhaps in new ways.
+
+**Team Member:** That’s a powerful image — reflecting the neighborhood through their own stories.
+
+**Instructor:** Another point to consider is privacy. When you’re working with domestic imagery and personal stories, there’s an inherent tension there — between intimacy and exposure. It’s worth keeping in mind as you move forward.
+
+**Instructor 2:** When you presented earlier, I noticed how your work spanned a wide range of experiments, which is fantastic. Each person’s topic was visible through multiple lenses. Now, it’s time to bring it back into focus, to make the project more concise. That’s a natural part of the process.
+
+When you spoke about your work, I thought of something interesting — you’re becoming, in a sense, experts on windows. You’ve studied them from so many perspectives. That reminded me of window cleaners — people who constantly interact with windows.
+
+**Team Member:** That’s funny you mention that. We actually saw some window cleaners while we were working on site.
+
+**Instructor:** Think about that comparison. A window cleaner’s job is to look at the window, not through it. It’s a subtle but profound difference — one that could inspire how you frame your own project.
+
+**Team Member:** True. When cleaning a window, it’s hard not to look through it, but to truly clean it, you have to focus on the surface itself.
+
+**Instructor:** Exactly. That’s a great metaphor for your project — learning to see and reveal what’s usually invisible.
+
+**Instructor 2:** Before we wrap up, do you have any final questions for us?
+
+**Team Member:** Yes — can we send you an email once we’ve refined our project idea, just to get some feedback before our next meeting?
+
+**Instructor:** Of course. I’ll be around next week, so we can discuss it then. But my main advice is: don’t overthink — start doing. Push some of these ideas into real life. Don’t be afraid of scale. Use real materials. Avoid representational tests and move toward live experimentation.
+
+Even small actions — like staging a living room outside, using a real window as a mirror, or recreating domestic elements in public — will teach you more than endless planning.
+
+**Instructor 2:** Yes, exactly. Be strategic. It doesn’t have to happen in your original neighborhood. You can test ideas elsewhere — even outside your own home. Step slightly outside your comfort zone, but trust yourselves.
+
+This is not the time to sit and overanalyze ideas. Keep testing, experimenting, and learning from the outcomes. You’ll know instinctively when something works — you don’t need external validation for that.
+
+**Team Member:** Thank you — that’s encouraging.
+
+**Instructor:** Great. Keep going, and if you want to check in before next week, feel free to email us.
+
+**Team Member:** We will. Thanks again.
+
+**Instructor:** Perfect. Good luck — and remember, test your ideas in the real world.
