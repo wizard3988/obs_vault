@@ -15,19 +15,25 @@ That’s something we’ve been debating. It took us time to gather all the info
 **Gabi:** 
 I also had a question. I saw your project video during Design Week, and you showed it to us. You transformed your project so that it could be used repeatedly. I think that’s also what we’ll need to do — not by chance, but intentionally. Do you have any advice for us on how to create a video that captures the essence of the project, so viewers can later experience it as we intended?
 
-**Instructor:** That’s a good question, though a difficult one. Since your starting point is filmmaking, the concept must always come first. Making a video can be powerful, but the film itself shouldn’t be the goal — it should serve the concept. Decide first what your central topic or message is, and then determine whether a film is the right medium to express it.
+**Femke:** 
+That’s a good question, though a difficult one. Since your starting point is filmmaking, the concept must always come first. Making a video can be powerful, but the film itself shouldn’t be the goal — it should serve the concept. Decide first what your central topic or message is, and then determine whether a film is the right medium to express it.
 
 Personally, I never intended to make a film simply because it was easy. It’s too early to focus on that; first clarify what the project is truly about.
 
-**Team Member:** That makes sense. I don’t particularly enjoy making films, but for this project to be experienced elsewhere, there has to be some form of documentation. Maybe film isn’t the only option, but I want to be prepared if that’s the right direction.
+**Gabi:** 
+That makes sense. I don’t particularly enjoy making films, but for this project to be experienced elsewhere, there has to be some form of documentation. Maybe film isn’t the only option, but I want to be prepared if that’s the right direction.
 
-**Instructor:** There are many ways to film — documentary, fiction, experimental — and you don’t necessarily need to be the one behind the camera. If filming feels restrictive, think instead about how to document the story. It’s not about the film itself, but about the story within it. Once that’s clear, the method of documentation will naturally follow.
+**Femke:** 
+There are many ways to film — documentary, fiction, experimental — and you don’t necessarily need to be the one behind the camera. If filming feels restrictive, think instead about how to document the story. It’s not about the film itself, but about the story within it. Once that’s clear, the method of documentation will naturally follow.
 
-**Team Member:** I see. I actually enjoy documentaries because they capture real life.
+**Gabi:** 
+I see. I actually enjoy documentaries because they capture real life.
 
-**Instructor:** Exactly. Focus on the story first; the filming technique will come from there.
+**Femke:** 
+Exactly. Focus on the story first; the filming technique will come from there.
 
-**Team Member:** That’s interesting, because even though I don’t enjoy filming personally, our team works very well together during the filming process.
+**Zoë:** 
+That’s interesting, because even though I don’t enjoy filming personally, our team works very well together during the filming process.
 
 **Instructor:** That’s valuable. You already have strong collaboration, which is essential.
 
