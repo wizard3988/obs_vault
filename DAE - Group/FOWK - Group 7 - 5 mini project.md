@@ -36,7 +36,6 @@ Exactly. Focus on the story first; the filming technique will come from there.
 That’s interesting, because even though I don’t enjoy filming personally, our team works very well together during the filming process.
 
 **Pete:** 
-
 That’s valuable. You already have strong collaboration, which is essential.
 
 One more thing — your film doesn’t have to be solely about your interventions. You’ve already created a compelling film as a sketch, given the limited time. You could also produce a separate film focusing on the conceptual themes behind your project while still carrying out your public interventions independently. The two don’t need to be directly linked.
@@ -45,13 +44,14 @@ Of course, that means additional work to decide how to present the public projec
 
 ## Part 2
 
+**Akshita:** 
 At this stage, our mission is to make a clear decision about the project’s direction — to define our focus and determine how we want to develop it further.
 
 Our central theme is the senses, which is a broad area. Personally, I like that we’ve been exploring windows and the experience of them in different ways. However, I don’t want to be limited to a single intervention. I want to preserve the complexity of the project — the richness of the different experiments we’ve conducted.
 
 If we were to focus solely on one of the five interventions, such as the “tasting windows” or “hacking interventions,” we might lose some of that complexity. The other experiments contributed valuable ideas that add depth and nuance.
 
-What I would like us to do now is to decide where to place our focus. For example, if we choose to build around the “long table” idea that Allie and Luci proposed, then we can concentrate on that while still integrating the methods and approaches we used to create our earlier prototypes.
+What I would like us to do now is to decide where to place our focus. For example, if we choose to build around the “long table” idea that Ally and Luzi proposed, then we can concentrate on that while still integrating the methods and approaches we used to create our earlier prototypes.
 
 Another thing I wanted to mention — when I was taking photographs of windows and collecting stories, people were genuinely interested in the recipe book. Several said they would love to see something like that published — something that not only shares their own recipes but also lets them learn what others in their neighborhood like to cook. That kind of participation really inspired me.
 
