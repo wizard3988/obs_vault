@@ -1,15 +1,16 @@
-#### Part 1
+## Part 1
 
 **Pete:**
 I think the key question now is how to translate this into public space.
 There are already many interesting elements in your work.
 How can these be brought into the next phase, when you engage with the public?
 
-One possible approach could be hosting a community dinner with the general public, or perhaps restaging your interior experiments in an exterior setting, similar to what you explored in your film. You might also develop more community-driven experiments — finding ways to engage with people and observe their responses.
+One possible approach could be **hosting a community dinner with the general public**, or perhaps **re-staging your interior experiments in an exterior setting**, similar to what you explored in your film. You might also develop more community-driven experiments — finding ways to engage with people and observe their responses.
 
-I wrote down a few thoughts about where this project exists. You clearly have a starting point, such as the neighborhood you’ve been studying. However, the conversations you’ve had — for example, about windows and Dutch culture — suggest that your project isn’t limited to one location. Many of your design ideas could be applied elsewhere, which gives you flexibility. It makes sense to focus where it’s easiest for you to work, but the approach itself is adaptable to different neighborhoods.
+I wrote down a few thoughts about where this project exists. You clearly have a starting point, such as the neighborhood you’ve been studying. However, the conversations you’ve had — for example, about windows and Dutch culture — **suggest that your project isn’t limited to one location**. Many of your design ideas could be applied elsewhere, which gives you flexibility. It makes sense to focus where it’s easiest for you to work, but the approach itself is adaptable to different neighborhoods.
 
-**Team Member:** That’s something we’ve been debating. It took us time to gather all the information for this neighborhood, and I was wondering what would have happened if I’d done it near my own apartment instead. The windows there are already fascinating. Perhaps that’s a conversation we can continue later.
+**Akshita:** 
+That’s something we’ve been debating. It took us time to gather all the information for this neighborhood, and I was wondering what would have happened if I’d done it near my own apartment instead. The windows there are already fascinating. Perhaps that’s a conversation we can continue later.
 
 I also had a question. I saw your project video during Design Week, and you showed it to us. You transformed your project so that it could be used repeatedly. I think that’s also what we’ll need to do — not by chance, but intentionally. Do you have any advice for us on how to create a video that captures the essence of the project, so viewers can later experience it as we intended?
 
