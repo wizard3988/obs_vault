@@ -103,18 +103,22 @@ Yes, exactly. Suppose you start working with the stories you’ve gathered about
 And regarding the recipe book — if you decide to cook something for the community, why not cook those exact recipes? Bring the sensory and the social together.
 
 **Akshita:**
-
 That’s an interesting idea. It reminds me of someone I saw online who stands on his balcony and calls out to random people, asking for their favorite dishes. Then he cooks those meals and delivers them.
 
-**Instructor:** That’s a good reference. It doesn’t necessarily have a theoretical framework behind it, but it’s full of creative potential.
+**Pete:** 
+That’s a good reference. It doesn’t necessarily have a theoretical framework behind it, but it’s full of creative potential.
 
-**Instructor 2:** You’ve also collected a lot from your community — stories, observations, and emotions. Now might be the moment to return those things back to them. Think of your project as a mirror: you’re reflecting the community back to itself so people can see what already exists around them, but perhaps in new ways.
+**Maxine:**
+You’ve also collected a lot from your community — stories, observations, and emotions. Now might be the moment to return those things back to them. Think of your project as a mirror: you’re reflecting the community back to itself so people can see what already exists around them, but perhaps in new ways.
 
-**Team Member:** That’s a powerful image — reflecting the neighborhood through their own stories.
+**Akishita:**
+That’s a powerful image — reflecting the neighborhood through their own stories.
 
-**Instructor:** Another point to consider is privacy. When you’re working with domestic imagery and personal stories, there’s an inherent tension there — between intimacy and exposure. It’s worth keeping in mind as you move forward.
+**Maxine:**
+Another point to consider is privacy. When you’re working with domestic imagery and personal stories, there’s an inherent tension there — between intimacy and exposure. It’s worth keeping in mind as you move forward.
 
-**Instructor 2:** When you presented earlier, I noticed how your work spanned a wide range of experiments, which is fantastic. Each person’s topic was visible through multiple lenses. Now, it’s time to bring it back into focus, to make the project more concise. That’s a natural part of the process.
+**Femke:** 
+When you presented earlier, I noticed how your work spanned a wide range of experiments, which is fantastic. Each person’s topic was visible through multiple lenses. Now, it’s time to bring it back into focus, to make the project more concise. That’s a natural part of the process.
 
 When you spoke about your work, I thought of something interesting — you’re becoming, in a sense, experts on windows. You’ve studied them from so many perspectives. That reminded me of window cleaners — people who constantly interact with windows.
 
