@@ -85,7 +85,7 @@ If it’s easier, you could even do this near your own home. You already have ac
 
 You’ve conducted many interesting experiments, but they remain somewhat suggestive at this stage. Activating them in a physical, public setting will teach you far more about what your project can express.
 
-**Team Member:** For me, I was a little confused when you mentioned expanding the scale of what we’ve done. I got caught up in thinking about production — about what to prioritize. But the examples you gave helped me expand my thinking.
+**Akshita:** For me, I was a little confused when you mentioned expanding the scale of what we’ve done. I got caught up in thinking about production — about what to prioritize. But the examples you gave helped me expand my thinking.
 
 I realized I’ve been struggling to identify a central theme. Our exploration of windows has spread widely, and it reminds me of our very first meeting with you both, when each of us developed our own ideas separately. Now, we’ve gone wide again and need to narrow back down — it’s like we’re at the second half of the double-diamond process, where we must converge toward focus and clarity.
 
