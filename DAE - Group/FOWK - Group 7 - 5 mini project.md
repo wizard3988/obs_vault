@@ -122,7 +122,8 @@ When you presented earlier, I noticed how your work spanned a wide range of expe
 
 When you spoke about your work, I thought of something interesting — you’re becoming, in a sense, experts on windows. You’ve studied them from so many perspectives. That reminded me of window cleaners — people who constantly interact with windows.
 
-**Team Member:** That’s funny you mention that. We actually saw some window cleaners while we were working on site.
+**Akishta:**
+That’s funny you mention that. We actually saw some window cleaners while we were working on site.
 
 **Instructor:** Think about that comparison. A window cleaner’s job is to look at the window, not through it. It’s a subtle but profound difference — one that could inspire how you frame your own project.
 
