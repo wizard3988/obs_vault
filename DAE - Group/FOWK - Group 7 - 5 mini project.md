@@ -125,7 +125,8 @@ When you spoke about your work, I thought of something interesting — you’re 
 **Akishta:**
 That’s funny you mention that. We actually saw some window cleaners while we were working on site.
 
-**Instructor:** Think about that comparison. A window cleaner’s job is to look at the window, not through it. It’s a subtle but profound difference — one that could inspire how you frame your own project.
+**Pete:**
+Think about that comparison. A window cleaner’s job is to look at the window, not through it. It’s a subtle but profound difference — one that could inspire how you frame your own project.
 
 **Team Member:** True. When cleaning a window, it’s hard not to look through it, but to truly clean it, you have to focus on the surface itself.
 
