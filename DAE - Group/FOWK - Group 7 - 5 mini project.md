@@ -138,7 +138,7 @@ Think about that comparison. A window cleaner’s job is to look at the window, 
 
 **Instructor:** Of course. I’ll be around next week, so we can discuss it then. But my main advice is: don’t overthink — start doing. Push some of these ideas into real life. Don’t be afraid of scale. Use real materials. Avoid representational tests and move toward live experimentation.
 
-Even small actions — like staging a living room outside, using a real window as a mirror, or recreating domestic elements in public — will teach you more than endless planning.
+But I would suggest trying something, pushing this idea into real life. We talk about not being afraid to scale up and go big. Do it with real materials, not just representations. These are great tests, but now it’s time to put them into practice with simple, real-world examples. Even small actions, like staging a living room outside, using a real window as a mirror, or recreating domestic elements in public, will teach you more than endless planning.
 
 **Instructor 2:** Yes, exactly. Be strategic. It doesn’t have to happen in your original neighborhood. You can test ideas elsewhere — even outside your own home. Step slightly outside your comfort zone, but trust yourselves.
 
