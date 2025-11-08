@@ -114,6 +114,8 @@ You’ve also collected a lot from your community — stories, observations, and
 **Akishita:**
 That’s a powerful image — reflecting the neighborhood through their own stories.
 
+## Part 3
+
 **Maxine:**
 Another point to consider is privacy. When you’re working with domestic imagery and personal stories, there’s an inherent tension there — between intimacy and exposure. It’s worth keeping in mind as you move forward.
 
