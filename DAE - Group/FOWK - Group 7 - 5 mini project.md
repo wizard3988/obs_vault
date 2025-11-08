@@ -85,21 +85,26 @@ If it’s easier, you could even do this near your own home. You already have ac
 
 You’ve conducted many interesting experiments, but they remain somewhat suggestive at this stage. Activating them in a physical, public setting will teach you far more about what your project can express.
 
-**Akshita:** For me, I was a little confused when you mentioned expanding the scale of what we’ve done. I got caught up in thinking about production — about what to prioritize. But the examples you gave helped me expand my thinking.
+**Akshita:**
+For me, I was a little confused when you mentioned expanding the scale of what we’ve done. I got caught up in thinking about production — about what to prioritize. But the examples you gave helped me expand my thinking.
 
 I realized I’ve been struggling to identify a central theme. Our exploration of windows has spread widely, and it reminds me of our very first meeting with you both, when each of us developed our own ideas separately. Now, we’ve gone wide again and need to narrow back down — it’s like we’re at the second half of the double-diamond process, where we must converge toward focus and clarity.
 
-**Instructor:** Exactly. And I don’t think your experiments are separate projects. They share a common theme, and you can use them in different ways.
+**Pete:**
+Exactly. And I don’t think your experiments are separate projects. They share a common theme, and you can use them in different ways.
 
 For example, when you host an event, there’s no reason you can’t reuse earlier materials — such as the printed papers or visual tests — as part of your invitations or installations. Similarly, if your film explores domesticity in public space, you could bring that into a live event. Instead of setting up a long dining table, you could stage a kitchen outdoors.
 
 Use what you already have rather than inventing new concepts. Expansion doesn’t necessarily mean creating more; it can mean doing things for real — bringing them into lived reality.
 
-**Instructor 2:** Yes, exactly. Suppose you start working with the stories you’ve gathered about windows. You could use a public square to recreate the outline of a house, assembling actual windows into a kind of open domestic space filled with community stories.
+**Maxine:**
+Yes, exactly. Suppose you start working with the stories you’ve gathered about windows. You could use a public square to recreate the outline of a house, assembling actual windows into a kind of open domestic space filled with community stories.
 
 And regarding the recipe book — if you decide to cook something for the community, why not cook those exact recipes? Bring the sensory and the social together.
 
-**Team Member:** That’s an interesting idea. It reminds me of someone I saw online who stands on his balcony and calls out to random people, asking for their favorite dishes. Then he cooks those meals and delivers them.
+**Akshita:**
+
+That’s an interesting idea. It reminds me of someone I saw online who stands on his balcony and calls out to random people, asking for their favorite dishes. Then he cooks those meals and delivers them.
 
 **Instructor:** That’s a good reference. It doesn’t necessarily have a theoretical framework behind it, but it’s full of creative potential.
 
