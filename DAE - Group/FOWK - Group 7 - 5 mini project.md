@@ -128,26 +128,36 @@ That’s funny you mention that. We actually saw some window cleaners while we w
 **Pete:**
 Think about that comparison. A window cleaner’s job is to look at the window, not through it. It’s a subtle but profound difference — one that could inspire how you frame your own project.
 
-**Team Member:** True. When cleaning a window, it’s hard not to look through it, but to truly clean it, you have to focus on the surface itself.
+**Akshita:** 
+True. When cleaning a window, it’s hard not to look through it, but to truly clean it, you have to focus on the surface itself.
 
-**Instructor:** Exactly. That’s a great metaphor for your project — learning to see and reveal what’s usually invisible.
+**Pete:** 
+Exactly. That’s a great metaphor for your project — learning to see and reveal what’s usually invisible.
 
-**Instructor 2:** Before we wrap up, do you have any final questions for us?
+**Pete:** 
+Before we wrap up, do you have any final questions for us?
 
-**Team Member:** Yes — can we send you an email once we’ve refined our project idea, just to get some feedback before our next meeting?
+**Akshita:**
+Yes — can we send you an email once we’ve refined our project idea, just to get some feedback before our next meeting?
 
-**Instructor:** Of course. I’ll be around next week, so we can discuss it then. But my main advice is: don’t overthink — start doing. Push some of these ideas into real life. Don’t be afraid of scale. Use real materials. Avoid representational tests and move toward live experimentation.
+**Pete:**
+Of course. I’ll be around next week, so we can discuss it then. But my main advice is: don’t overthink — start doing. Push some of these ideas into real life. Don’t be afraid of scale. Use real materials. Avoid representational tests and move toward live experimentation.
 
 But I would suggest trying something, pushing this idea into real life. We talk about not being afraid to scale up and go big. Do it with real materials, not just representations. These are great tests, but now it’s time to put them into practice with simple, real-world examples. Even small actions, like staging a living room outside, using a real window as a mirror, or recreating domestic elements in public, will teach you more than endless planning.
 
-**Instructor 2:** Yes, exactly. Be strategic. It doesn’t have to happen in your original neighborhood. You can test ideas elsewhere — even outside your own home. Step slightly outside your comfort zone, but trust yourselves.
+**Maxine:**
+Yes, exactly. Be strategic. It doesn’t have to happen in your original neighborhood. You can test ideas elsewhere — even outside your own home. Step slightly outside your comfort zone, but trust yourselves.
 
 This is not the time to sit and overanalyze ideas. Keep testing, experimenting, and learning from the outcomes. You’ll know instinctively when something works — you don’t need external validation for that.
 
-**Team Member:** Thank you — that’s encouraging.
+**Zoë:**
+Thank you — that’s encouraging.
 
-**Instructor:** Great. Keep going, and if you want to check in before next week, feel free to email us.
+**Maxine:** 
+Great. Keep going, and if you want to check in before next week, feel free to email us.
 
-**Team Member:** We will. Thanks again.
+**All:** 
+We will. Thanks again.
 
-**Instructor:** Perfect. Good luck — and remember, test your ideas in the real world.
+***Maxine:** 
+Perfect. Good luck — and remember, test your ideas in the real world.
