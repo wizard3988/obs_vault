@@ -3,18 +3,18 @@ Sponge
 Zakole group
 Fauna District
 Create the layer, water flow on top to bottom
-The accessibility about frozen water
+The accessibility of frozen water
 Water bowl by Alina Scholtz
 台灣路邊的無氧缸
 How much human can take care of them
-Air as an achitecture, able to modify
+Air as an architecture, able to modify
 Tool
-Postartistic Assemby
-Could changing, use history, mammutaes cloud, big atm
-The earth shadow demostrates our globe’s roatation - expand the power of that event
-Light pollution that makes unable to see
-Phenomonon
-Explore how people interact with sky
-Individual/ collective reading
+Postartistic Assemblage
+Could change, use history, mammutaes cloud, big atm
+The earth shadow demonstrates our globe’s rotation - expand the power of that event
+Light pollution that makes it unable to see
+Phenomenon
+Explore how people interact with the sky
+Individual/collective reading
 Reconnaissance of the heavens
 Centrala_architecture
