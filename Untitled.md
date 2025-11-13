@@ -16,3 +16,4 @@ Light pollution that makes unable to see
 Phenomonon
 Explore how people interact with sky
 Individual/ collective reading
+Reconnaissance of the heavens
