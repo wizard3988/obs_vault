@@ -20,4 +20,4 @@ Reconnaissance of the heavens
 Centrala_architecture
 
 History date, science data, pro founded
-Collage
+Collage, embody the experience, interact with people, embody this phenomenon and become to this phenomenon
