@@ -23,3 +23,4 @@ History date, science data, pro founded
 Collage, embody the experience, interact with people, embody this phenomenon and become to this phenomenon
 What we want to live manifestio
 Collect data about how sky behave
+Plants as a sensor they can detect weather. The environment know how to. Take them as a companion to guide us 
