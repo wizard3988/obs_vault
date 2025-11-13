@@ -11,3 +11,4 @@ Air as an achitecture, able to modify
 Tool
 Postartistic Assemby
 Could changing, use history, mammutaes cloud, big atm
+The earth shadow demostrates our globe’s roatation
