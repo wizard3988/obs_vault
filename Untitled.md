@@ -22,3 +22,4 @@ Centrala_architecture
 History date, science data, pro founded
 Collage, embody the experience, interact with people, embody this phenomenon and become to this phenomenon
 What we want to live manifestio
+Collect data about how sky behave
