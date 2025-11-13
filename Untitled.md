@@ -12,3 +12,5 @@ Tool
 Postartistic Assemby
 Could changing, use history, mammutaes cloud, big atm
 The earth shadow demostrates our globe’s roatation - expand the power of that event
+Light pollution that makes unable to see
+Phenomonon
