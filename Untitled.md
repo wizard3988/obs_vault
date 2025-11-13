@@ -10,3 +10,4 @@ How much human can take care of them
 Air as an achitecture, able to modify
 Tool
 Postartistic Assemby
+Could changing, use history, mammutaes cloud, big atm
