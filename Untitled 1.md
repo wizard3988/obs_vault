@@ -1,2 +1,2 @@
 
-Specif intimate activity 
+Specify intimate activity?
