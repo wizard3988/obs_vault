@@ -36,3 +36,5 @@ Structure of the Text
 Curation of Reference
 - Situate your knowledge. “Feminism” is not specific. Mention who’s feminism you think with and through and why.
 Surface reading, fast scanning each chapter, and find if interested or relative. Close reading, inquiry or discovery reading, critical reading.
+
+It doesn’t need to be objective, but it needs to be analytical.
