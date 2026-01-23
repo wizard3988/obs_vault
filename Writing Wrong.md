@@ -45,3 +45,5 @@ Analytical
 
 ## On Reference - Chicago Style
 
+
+What’s in this black and white picture, you can see a white man wearing bold glasses and dramatic teeth, dressed in a Japanese kimono, You can also see the background that filled with lots of book so it’s mostly likey an book store or can be library setting. This man’s right hand is partialy inside the kimono with his left hand above it you can spot there’s a black ring on his ring 
