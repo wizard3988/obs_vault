@@ -24,4 +24,4 @@ Maxime Benvenuto -
 
 ## On Tone
 
-The process of the essay should be evidence to people
+The process of the essay should be evidence to people. An essay is the conviction of the logic.
