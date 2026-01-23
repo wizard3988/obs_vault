@@ -1,10 +1,10 @@
 Danae Io -
 
-If the beginning of your topic turns out not to be the same as your ending, you probably didn’t do enough research. To think of the structure of drafting, rewriting, reviewing. The first draft is the raw material for reshaping
+If the beginning of your topic turns out not to be the same as your ending, you probably didn’t do enough research. Think of the structure of drafting, rewriting, and reviewing. The first draft is the raw material for reshaping. Let’s say in this 20 min you do free writing, then you take a look and pick up one word that makes sense connecting.
 
 Michiel Huijben -
 
-Writing is a way to challenge your assumption. To be on that page is the progress
+Writing is a way to challenge your assumptions. To be on that page is progress. One of the processes through writing is deleting.
 
 Maxime Benvenuto -
 
