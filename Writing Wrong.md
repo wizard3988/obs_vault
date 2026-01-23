@@ -54,4 +54,4 @@ What’s in this black and white picture, you can see a white man wearing bold g
 2nd try
 This picture is from a Hollywood movie called *Breakfast at Tiffany's 1961* The character you see is a character called Mr. Yunioshi played by Mickey Rooney. The setting of this is he’s nationality is Japanese played as a comedy and neighbor. However Mickey Rooney himself is white yet his play is to represent culture from Japan. This played create criticism along stereotype and cultural misleading. In that period time Hollywood is trying to bring the Eastern exotic into their institution give their audience more fresh content. Bruce lee is another example the trend of martial art and the controversial how he challenge the hollywood system in terms of white leading rule in the movie. Yet this impact the following year of how Hollywood have a certain stereotype of Eastern culture.
 
-Political identity, diaspora
+Political identity, diaspora. Add my own
