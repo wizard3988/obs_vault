@@ -16,7 +16,7 @@ Maxime Benvenuto -
 
 Danae Io -
 
-Essay about an author is that you need to have your point in it. And explain how you position yourself in it.
+An essay about an author is that you need to have your point in it. And explain how you position yourself in it. Interpret the essay and analyze it; sometimes you will realize you just break down other people’s minds; there’s no new thought coming from you, and it’s normal; it’s part of the process.
 
 Michiel Huijben -
 
