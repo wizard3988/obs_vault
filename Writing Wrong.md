@@ -16,12 +16,8 @@ Maxime Benvenuto -
 
 Danae Io -
 
-An essay about an author is that you need to have your point in it. And explain how you position yourself in it. Interpret the essay and analyze it; sometimes you will realize you just break down other people’s minds; there’s no new thought coming from you, and it’s normal; it’s part of the process. Say doesn’t need to be academic; it can be a fiction or poetry.
+An essay about an author is that you need to have your point in it. And explain how you position yourself in it. Interpret the essay and analyze it; sometimes you will realize you just break down other people’s minds; there’s no new thought coming from you, and it’s normal; it’s part of the process. Say doesn’t need to be academic; it can be a fiction or poetry. The process of the essay should be evidence to people. An essay is the conviction of the logic.
 
 Michiel Huijben -
 
 Maxime Benvenuto -
-
-## On Tone
-
-The process of the essay should be evidence to people. An essay is the conviction of the logic.
