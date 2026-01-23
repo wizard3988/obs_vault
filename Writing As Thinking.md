@@ -12,7 +12,11 @@ Maxime Benvenuto -
 
 ## What is an essay?
 
+*The essay is first of all a type of measurement or judgement*
+
 Danae Io -
+
+
 
 Michiel Huijben -
 
