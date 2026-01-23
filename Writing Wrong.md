@@ -23,3 +23,9 @@ Michiel Huijben -
 Maxime Benvenuto -
 
 Origins, Principles of an essay, formality
+
+## On Clarity & Specificity
+
+Definition of Research Area
+- Research question needs to be specific
+- 
