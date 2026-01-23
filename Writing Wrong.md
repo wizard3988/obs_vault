@@ -42,3 +42,5 @@ It doesn’t need to be objective, but it needs to be analytical.
 Analytical
 - Focus on arguments and analysis (Objectivity)
 - The poetic tone is always welcome, but secondary: the aim is to elaborate
+
+## On Reference - Chicago Style
