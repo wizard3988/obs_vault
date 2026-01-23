@@ -22,3 +22,6 @@ Michiel Huijben -
 
 Maxime Benvenuto -
 
+## On Tone
+
+The process of the essay should be evidence to people
