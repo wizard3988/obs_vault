@@ -31,3 +31,7 @@ Definition of Research Area
 Definition of a Research Question
 Structure of the Text
 - Allow your reader to follow you in your reflection
+## On Arguments
+
+Curation of Reference
+- Situate your knowledge “feminism” is not specific, mention who’s femenism you think with and through and why
