@@ -16,7 +16,7 @@ Maxime Benvenuto -
 
 Danae Io -
 
-
+Essay about an author is that you need to have your point in it. And explain how you position yourself in it.
 
 Michiel Huijben -
 
