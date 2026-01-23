@@ -43,7 +43,10 @@ Analytical
 - Focus on arguments and analysis (Objectivity)
 - The poetic tone is always welcome, but secondary: the aim is to elaborate
 
+---
 ## Exercise
+
+![[IMG_5262.jpeg]]
 
 1st try 
 What’s in this black and white picture, you can see a white man wearing bold glasses and dramatic teeth, dressed in a Japanese kimono, with an extreme facial expression you can see the muscle around his chin muscle is expanded widely he seems smiling. You can also see the background that filled with lots of book so it’s mostly likey an book store or can be in a library setting. This man’s right hand is partially inside the kimono with his left hand above it you can spot there’s a black ring on his ring finger.
