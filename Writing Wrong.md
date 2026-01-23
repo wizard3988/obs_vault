@@ -44,3 +44,4 @@ Analytical
 - The poetic tone is always welcome, but secondary: the aim is to elaborate
 
 ## On Reference - Chicago Style
+
