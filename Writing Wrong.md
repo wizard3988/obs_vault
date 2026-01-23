@@ -34,5 +34,5 @@ Structure of the Text
 ## On Arguments
 
 Curation of Reference
-- Situate your knowledge “feminism” is not specific, mention who’s femenism you think with and through and why.
-Surface reading, fast scanning each chapter and find if interested or relative, Close reading, Inquiry or discovery reading, critical reading
+- Situate your knowledge. “Feminism” is not specific. Mention who’s feminism you think with and through and why.
+Surface reading, fast scanning each chapter, and find if interested or relative. Close reading, inquiry or discovery reading, critical reading.
