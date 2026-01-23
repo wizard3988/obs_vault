@@ -30,3 +30,4 @@ Definition of Research Area
 - Research question needs to be specific
 Definition of a Research Question
 Structure of the Text
+- Allow your reader to follow you in your reflection
