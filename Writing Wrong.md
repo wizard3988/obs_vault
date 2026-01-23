@@ -28,4 +28,5 @@ Origins, Principles of an essay, formality
 
 Definition of Research Area
 - Research question needs to be specific
-- 
+Definition of a Research Question
+Structure of the Text
