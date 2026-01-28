@@ -3,7 +3,6 @@ What: Bruce Lee as a "Perfect Product"
 In this project, I’m not focusing on Bruce Lee as a hero or even as a person. Instead, I’m looking at him as a product. He began as a real human being, expressing himself freely. But over time, the market turned him into a brand — a fixed, repeatable formula. His image became so polished and “perfect” that he stopped feeling like a person and started feeling like a product design that was too successful.
 
 Why: The Fake "Truth" of the Market
-    
 
 The failure here is that the market created a version of "Truth" that is too polished. It’s a lot like a social media influencer’s feed. We see the perfect body, the amazing travels, and the constant success. It looks real, but it’s just a "highlight reel." The market sold this "perfect" Bruce Lee to both the West and the East because it was profitable. But the real failure is that this "Market-Truth" has no room for real life. It ignores the messy, weak, or boring moments that we all have. To make the product sell better, the market basically "deleted" the reality of being human.
 
