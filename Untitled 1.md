@@ -1,7 +1,7 @@
 What: Bruce Lee as a "Symbolic” pattern
 
-It is important to recognize that Bruce Lee may not have clear aspirations for social reform; he may have originally pursued only personal fulfillment and breakthroughs in martial arts and acting. However he has been taken up by different powers throughout history, becoming a cultural symbol that crosses national borders. This failure is not personal but rather a consequence of how this symbol has been shaped by social, political, and market systems. It has transformed from a living individual into a stereotyped template designed to meet market demands.
-  
+It is important to recognize that Bruce Lee may not have clear aspirations for social reform; he may have originally pursued only personal fulfillment and breakthroughs in martial arts and acting. Yet In the global market system, his image has been significantly commercialized and standardized. This is no longer simply a personal story; it has turned into a manufactured “cultural product.”
+
 Why: The Fake "Truth" of the Market
 
 This case is characterized as a “societal and conceptual failure” because its operational logic has resulted in macro-level success while simultaneously causing micro-level fractures. From a Western perspective, the market perpetually consumes Bruce Lee’s physical spectacle as “exoticism,” while from an Eastern viewpoint, it monetizes sentiment through “national sentiment.” This seemingly “win-win” scenario within the market system is fundamentally a “lose-lose” for cultural representation. It solidifies a singular expectation that Asian men must embody specific performative traits, such as martial arts, toughness, and philosophical depth. The failure lies in revealing how social design is co-opted by capital, transforming original acts of resistance into mass-producible consumer symbols that erase the diversity of individual expression.
