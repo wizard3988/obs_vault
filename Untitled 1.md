@@ -1,6 +1,6 @@
 What: Bruce Lee as a "Perfect Product"
 
-In this project, I’m not looking at Bruce Lee as a hero or a person. Instead, I’m looking at "Bruce Lee the Product." I see him as a design that was too successful. He started as a real human being trying to express himself, but over time, the market turned him into a rigid template. He became a brand that was so "perfect" that he stopped being a human and started being a formula.
+In this project, I’m not focusing on Bruce Lee as a hero or even as a person. Instead, I’m looking at him as a product. He began as a real human being, expressing himself freely. But over time, the market turned him into a brand — a fixed, repeatable formula. His image became so polished and “perfect” that he stopped feeling like a person and started feeling like a product design that was too successful.
 
 Why: The Fake "Truth" of the Market
     
