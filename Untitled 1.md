@@ -1,7 +1,7 @@
 What: Bruce Lee as a "Perfect Product"
 
-In this project, I’m not focusing on Bruce Lee as a hero or even as a person. Instead, I’m looking at him as a product. He began as a real human being, expressing himself freely. But over time, the market turned him into a brand — a fixed, repeatable formula. His image became so polished and “perfect” that he stopped feeling like a person and started feeling like a product design that was too successful.
-
+We should not assume that Bruce Lee initially harbored any grand social reform goals; he may have initially pursued only personal fulfillment and breakthroughs in martial arts and acting. However, this “personal project” was hijacked by various forces throughout history, transforming into a cultural symbol that transcends national borders. This failure is not a personal one, but rather an unintended consequence arising from the process of this symbol being “designed” and ‘exploited’ by social, political, and market systems. It evolved from a living individual into a highly stereotyped “template” used to fill market demands.
+  
 Why: The Fake "Truth" of the Market
 
 This case is characterized as a “societal and conceptual failure” because its operational logic has resulted in macro-level success while simultaneously causing micro-level fractures. From a Western perspective, the market perpetually consumes Bruce Lee’s physical spectacle as “exoticism,” while from an Eastern viewpoint, it monetizes sentiment through “national sentiment.” This seemingly “win-win” scenario within the market system is fundamentally a “lose-lose” for cultural representation. It solidifies a singular expectation that Asian men must embody specific performative traits, such as martial arts, toughness, and philosophical depth. The failure lies in revealing how social design is co-opted by capital, transforming original acts of resistance into mass-producible consumer symbols that erase the diversity of individual expression.
