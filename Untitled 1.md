@@ -1,6 +1,6 @@
 What: Bruce Lee as a "Symbolic” pattern
 
-It is important to recognize that Bruce Lee may not have clear aspirations for social reform; he may have originally pursued only personal fulfillment and breakthroughs in martial arts and acting. This "personal project" has been taken up by different powers throughout history, becoming a cultural symbol that crosses national borders. This failure is not personal but rather a consequence of how this symbol has been shaped by social, political, and market systems. It has transformed from a living individual into a stereotyped template designed to meet market demands.
+It is important to recognize that Bruce Lee may not have clear aspirations for social reform; he may have originally pursued only personal fulfillment and breakthroughs in martial arts and acting. However he has been taken up by different powers throughout history, becoming a cultural symbol that crosses national borders. This failure is not personal but rather a consequence of how this symbol has been shaped by social, political, and market systems. It has transformed from a living individual into a stereotyped template designed to meet market demands.
   
 Why: The Fake "Truth" of the Market
 
