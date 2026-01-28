@@ -4,11 +4,11 @@ In this project, I’m not focusing on Bruce Lee as a hero or even as a person. 
 
 Why: The Fake "Truth" of the Market
 
-The failure here isn't a lack of success; it’s a **"Double-Win, Double-Loss"** situation created by the market.
+This case is defined as a “societal and conceptual failure” because its operational logic has produced macro-level success alongside micro-level fractures. From a Western perspective, the market perpetually consumes Bruce Lee's physical spectacle as “exoticism”; from an Eastern viewpoint, it monetizes sentiment through “national sentiment.” This seemingly “win-win” scenario within the market system is fundamentally a “lose-lose” for cultural representation: it solidifies a singular expectation that Asian men must embody specific performative traits (martial arts, toughness, philosophical depth). The failure lies in revealing how social design gets co-opted by capital, transforming original acts of resistance into mass-producible consumer symbols that erase the diversity of individual expression.
 
-- **The "Win":** Western markets successfully sold him as an exotic spectacle, while Eastern markets sold him as a symbol of national pride. Everyone made money, and a global icon was born.
+  
 
-- **The "Loss":** This commercial success created a **"Market-Truth"**—a simplified version of reality that only values strength, speed, and perfection. Yet It create a gap between the reality and expand the distance  
+_Translated with [DeepL.com](https://www.deepl.com/?utm_campaign=product&utm_source=web_translator&utm_medium=web&utm_content=copy_free_translation) (free version)_  
 
 The failure here is that the market created a version of "Truth" that is too polished. It’s a lot like a social media influencer’s feed. We see the perfect body, the amazing travels, and the constant success. It looks real, but it’s just a "highlight reel." The market sold this "perfect" Bruce Lee to both the West and the East because it was profitable. But the real failure is that this "Market-Truth" has no room for real life. It ignores the messy, weak, or boring moments that we all have. To make the product sell better, the market basically "deleted" the reality of being human.
 
