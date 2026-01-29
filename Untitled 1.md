@@ -4,7 +4,7 @@ It is important to recognize that Bruce Lee may not have clear aspirations for s
 
 Why: The Fake "Truth" of the Market
 
-This case is characterized as a “societal and conceptual failure” because its operational logic has resulted in macro-level success while simultaneously causing micro-level fractures. From a Western perspective, the market perpetually consumes Bruce Lee’s physical spectacle as “exoticism,” while from an Eastern viewpoint, it monetizes sentiment through “national sentiment.” This seemingly “win-win” scenario within the market system is fundamentally a “lose-lose” for cultural representation. It solidifies a singular expectation that Asian men must embody specific performative traits, such as martial arts, toughness, and philosophical depth. The failure lies in revealing how social design is co-opted by capital, transforming original acts of resistance into mass-producible consumer symbols that erase the diversity of individual expression.
+From a Western perspective, the market continuously consumes Bruce Lee’s physical spectacle as “exoticism,” while from an Eastern perspective, it monetizes emotion through “national pride.” This “win-win” scenario within the market system is fundamentally a “lose-lose” for cultural representation. It firms a particular expectation that Asian men must embody specific performative traits, such as martial arts, toughness, and philosophical depth. The issue lies in exposing how social design is co-opted by capital, turning original acts of resistance into mass-produced consumer symbols that erase individual expression's diversity.
 
 3. ### My Position: The "Gap" Between the Icon and Me
     
