@@ -26,3 +26,5 @@ My focus will be when a complex figures enter different systems. How has their m
 ### Why this focus?
 
 It is important to recognize that Bruce Lee may not have clear aspirations for social reform; he may have originally pursued only personal fulfillment and breakthroughs in martial arts and acting. This focus allows me to examine cultural dynamics that are often taken for granted, such as translation, representation, and categorization. These processes play a key role in shaping how things are understood, valued, or remembered, yet they are rarely neutral.
+
+
