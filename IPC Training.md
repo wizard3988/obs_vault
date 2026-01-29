@@ -9,3 +9,4 @@ BCC/MCC -> The head of participate training (About programme about study)
 Student council -> Structure -> Program (Dutch language) Security (workshop) (Informal)
 
 Right to consent, advice, take the initiative, information, conduct meetings with the board, appointments, start an arbitration and le
+
