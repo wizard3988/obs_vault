@@ -25,3 +25,4 @@ IPC- Right to consent
 - Student Charter
 - Profile fund
 - Outline budget
+- Decision of merge
