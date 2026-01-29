@@ -2,7 +2,7 @@
 
 University of applied sciences is not a company but an academic community shaped by students. A university of applied sciences is a teaching  and research institution and requires an academic culture in which reflection and contradiction are valued.
 
-IPC -> Executive -> Local Meeting (Formal advice) -> Organization with school -> Budget (have right to consent)
+IPC -> Executive -> Local Meeting (Formal advice) -> Organization with school -> Budget (have right to consent) -> General staff policy, budget, guidelines for the EER, institutional plan -> 50% consists from staff 50% consists from students
 
 BCC/MCC -> The head of participate training (About programme about study)
 
