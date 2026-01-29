@@ -21,4 +21,4 @@ In this trimester, I want to start with Bruce Lee, not about his biography but L
 
 My focus will be when a complex figures enter different systems. How has their meaning been simplified, translate, or translate over time? 
 
-(關鍵字：簡化、轉譯、再造) ()
+(關鍵字：簡化、轉譯、再造) (一張李小龍的簡單生平)（一張李小龍的複雜程度）（一張 Bruce Lee
