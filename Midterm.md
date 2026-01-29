@@ -25,4 +25,4 @@ My focus will be when a complex figures enter different systems. How has their m
 
 ### Why this focus?
 
-It is important to recognize that Bruce Lee may not have clear aspirations for social reform; he may have originally pursued only personal fulfillment and breakthroughs in martial arts and acting
+It is important to recognize that Bruce Lee may not have clear aspirations for social reform; he may have originally pursued only personal fulfillment and breakthroughs in martial arts and acting. But 
