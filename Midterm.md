@@ -23,6 +23,8 @@ My focus will be when a complex figures enter different systems. How has their m
 
 (關鍵字：簡化、轉譯、再造) (一張李小龍的簡單生平)（一張李小龍的複雜程度）（一張 Bruce Lee 但在不同時空的詮釋來講所謂的 Bruce lee phenomenon）
 
+(Icon 的產生)（偶像的產生）
+
 ### Why this focus?
 
 It is important to recognize that Bruce Lee may not have clear aspirations for social reform; he may have originally pursued only personal fulfillment and breakthroughs in martial arts and acting. This focus allows me to examine cultural dynamics that are often taken for granted, such as translation, representation, and categorization. These processes play a key role in shaping how things are understood, valued, or remembered, yet they are rarely neutral.
