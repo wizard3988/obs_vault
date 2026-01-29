@@ -1,5 +1,9 @@
 文化符號在社會系統中的生命週期與損耗
 
+從「動態哲學」到「靜態符號」的熵增
+
+
+
 What: Bruce Lee as a "Symbolic” pattern
 
 It is important to recognize that Bruce Lee may not have clear aspirations for social reform; he may have originally pursued only personal fulfillment and breakthroughs in martial arts and acting. Yet In the global market system, his image has been significantly commercialized and standardized. This is no longer simply a personal story; it has turned into a manufactured “cultural product.”
