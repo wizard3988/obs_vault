@@ -21,4 +21,4 @@ In this trimester, I want to start with Bruce Lee, not about his biography but L
 
 My focus will be when a complex figures enter different systems. How has their meaning been simplified, fixed, or unified over time? 
 
-(關鍵字：簡化、　》)
+(關鍵字：簡化、轉譯、再造)
