@@ -2,6 +2,8 @@
 
 University of applied sciences is not a company but an academic community shaped by students. A university of applied sciences is a teaching  and research institution and requires an academic culture in which reflection and contradiction are valued.
 
-IPC -> Executive -> Local Meeting
+IPC -> Executive -> Local Meeting (Formal advice)
 
-Student council -> Structure -> Program (Dutch language) Security (workshop)
+BCC/MCC -> The head of participate training (About programme about study)
+
+Student council -> Structure -> Program (Dutch language) Security (workshop) (Informal)
