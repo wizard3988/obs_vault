@@ -15,8 +15,10 @@
 
 ~~My position is about the deep disconnect I feel. This isn't just about being Asian; it’s a universal feeling. When we are surrounded by these "perfect" market images—like an influencer's life or a superhero—we start to feel like failures in our own daily lives. When I’m washing dishes, cleaning the floor, or feeling anxious, I feel a "gap" between my life and that "perfect" image. I feel like my life is "wrong" because it doesn’t look like the movie or the Instagram post. My position is to stand up for the "right to be ordinary." I want to talk about the pressure of living in the shadow of these "perfect" symbols that were designed to sell, not to represent us.~~
 
-What are we talking about?
+### What are we talking about?
 
 In this trimester, I want to start with Bruce Lee, not about his biography but Lee’s body image and idea as a cultural process that has been circulated, re-translated across different cultures, times, and locations, which I call “Bruce Lee phenomenon”. This meaning didn’t stay fixed but kept changing by watching, using, or representing him.
 
-I’m interested in when such complex figure enter different system. How does the system simp-flied it or react 
+My focus will be when a complex figures enter different systems. How has their meaning been simplified, fixed, or unified over time? 
+
+(關鍵字：簡化、　》)
