@@ -17,4 +17,4 @@
 
 What are we talking about?
 
-In this trimester I want to start with Bruce lee, not about his biography but as a cultural process that 
+In this trimester I want to start with Bruce lee, not about his biography but as a cultural process that contains 
