@@ -16,4 +16,12 @@ Course committee
 - Aim of the programme (Studio)
 - Graduation directions
 - Learning outcome
-
+IPC- Right to consent
+- Participation regulations
+- Institution plan
+- Formation of quality
+- Rules on working conditions
+- Choice of participation
+- Student Charter
+- Profile fund
+- Outline budget
