@@ -17,6 +17,6 @@
 
 What are we talking about?
 
-In this trimester I want to start with Bruce lee, not about his biography but lee’s body image and idea as a cultural process that have been circulated re-translated across different culture and time and location which I called “Bruce Lee phenomenon”. This meaning didn’t stay fixed but kept changing by watching, using or representing him.
+In this trimester, I want to start with Bruce Lee, not about his biography but Lee’s body image and idea as a cultural process that has been circulated, re-translated across different cultures, times, and locations, which I call “Bruce Lee phenomenon”. This meaning didn’t stay fixed but kept changing by watching, using, or representing him.
 
-I’m interested in how a single figure can
+I’m interested in when such single figure enter different system
