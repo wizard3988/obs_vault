@@ -19,4 +19,4 @@ What are we talking about?
 
 In this trimester, I want to start with Bruce Lee, not about his biography but Lee’s body image and idea as a cultural process that has been circulated, re-translated across different cultures, times, and locations, which I call “Bruce Lee phenomenon”. This meaning didn’t stay fixed but kept changing by watching, using, or representing him.
 
-I’m interested in when such single figure enter different system. How does the system simpifiled it or react 
+I’m interested in when such complex figure enter different system. How does the system simp-flied it or react 
