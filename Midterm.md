@@ -23,7 +23,7 @@ My focus will be when a complex figures enter different systems. How has their m
 
 (關鍵字：簡化、轉譯、再造) (一張李小龍的簡單生平)（一張李小龍的複雜程度）（一張 Bruce Lee 但在不同時空的詮釋來講所謂的 Bruce lee phenomenon）
 
-(Icon 的產生)（偶像的產生）（他的影響能放大多大）（你對李小龍感興趣的點哪，你在哪看過他）（重複性）（無聊）（
+(Icon 的產生)（偶像的產生）（他的影響能放大多大）（你對李小龍感興趣的點哪，你在哪看過他）（重複性）（無聊）（武力）（時代需求）
 
 ### Why this focus?
 
