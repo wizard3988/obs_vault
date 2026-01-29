@@ -10,3 +10,10 @@ Student council -> Structure -> Program (Dutch language) Security (workshop) (In
 
 Right to consent, advice, take the initiative, information, conduct meetings with the board, appointments, start an arbitration and le
 
+Course committee
+- Study Load
+- Obligatory practicals
+- Aim of the programme (Studio)
+- Graduation directions
+- Learning outcome
+
