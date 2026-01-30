@@ -30,14 +30,11 @@ It is important to recognize that Bruce Lee may not have clear aspirations for s
 ### The Failure
 
 (Will show the Bruce Lee Modern Quotes)
+![[IMG_5298.jpeg]]
 
+The "failure" here isn't about a lack of fame; it is a **Conceptual and Systemic failure** caused by the way modern culture handles information. Let’s take a look about "Modern Quote"
 
-
-The "failure" here isn't about a lack of fame; it is a **Conceptual and Systemic failure** caused by the way modern culture handles information. That’s take a look about "Modern Quote"
-
-- **Conceptual Erasure:**   In today’s digital world, we often see a portrait of Lee paired with a generic slogan without explanation. This can lead to something called Temporal Decay: the more a quote is taken out of context, the more the original meaning gets lost, and we focus on how easy it is to share.
-
-- **The "Writing" of the Author:** When a quote is turned into a meme, the original subject (Bruce Lee) is no longer the speaker. The "speaker" is the person who created the meme, using the subject’s face as a **visual stamp of authority**. This is a "non-representation"—the image is being used to validate a thought that may have no connection to the subject's actual philosophy.
+In today’s digital world, we often see a portrait of Lee paired with a generic slogan without explanation. This can lead to something called Temporal Decay: the more a quote is taken out of context, the more the original meaning gets lost, and we focus on how easy it is to share. When a quote is turned into a meme, the original subject (Bruce Lee) is no longer the speaker. The "speaker" is the person who created the meme, using the subject’s face as a visual stamp of authority. This is a "non-representation"—the image is being used to validate a thought that may have no connection to the subject's actual philosophy.
 
 ### How I’m going to do?
 
