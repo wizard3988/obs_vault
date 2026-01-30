@@ -35,4 +35,8 @@ The "failure" here isn't about a lack of fame; it is a **Conceptual and Systemi
 
 - **The "Writing" of the Author:** When a quote is turned into a meme, the original subject (Bruce Lee) is no longer the speaker. The "speaker" is the person who created the meme, using the subject’s face as a **visual stamp of authority**. This is a "non-representation"—the image is being used to validate a thought that may have no connection to the subject's actual philosophy.
 
+### How I’m going to do?
+
+I want to use “System Mapping” 
+
 (Icon 的產生)（偶像的產生）（他的影響能放大多大）（你對李小龍感興趣的點哪，你在哪看過他）（重複性）（無聊）（武力）（時代需求）（媒體批判）（獨特視角 （
