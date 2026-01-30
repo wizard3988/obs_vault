@@ -39,4 +39,8 @@ The "failure" here isn't about a lack of fame; it is a **Conceptual and Systemi
 
 I want to use “System Mapping” as the core design methodology.
 
-This method can visualizes the abstract translation process, tracing the evolutionary path of the sign through different nodes
+This method allows me to visualize the abstract translation process, tracing the evolutionary journey of the sign through various nodes. By mapping the system, I aim to analyze how it filters out the noise of the subject.
+
+### My Position as a Social Designer
+
+Finally, my position here is not as a fan or a historian, but as a **System Observer.** As a social designer, I am interested in the **Architecture of Representation.** I am questioning how our modern culture relies on simplified symbols to understand complex human experiences. By deconstructing this phenomenon, I want to reveal how these systems shape—and sometimes distort—the way we remember history and perceive other cultures.
