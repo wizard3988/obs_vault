@@ -37,9 +37,7 @@ The "failure" here isn't about a lack of fame; it is a **Conceptual and Systemi
 
 ### How I’m going to do?
 
-I want to use “System Mapping” as the core design methodology.
-
-This method allows me to visualize the abstract translation process, tracing the evolutionary journey of the sign through various nodes. By mapping the system, I aim to analyze how it filters out the noise of the subject.
+I am using **"System Mapping"** to track these points of displacement. I will visualize the "filters" in the system—tracing how information moves from an original context into others. I want to identify the specific moments where the logic is stripped away and replaced by "visual authority."
 
 ### My Position as a Social Designer
 
