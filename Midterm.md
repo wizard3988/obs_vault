@@ -41,4 +41,4 @@ For the next stage of this project, I want to use **"System Mapping"** to track
 
 ### My Position as a Social Designer
 
-My role will be a System Observer. I am interested in how our culture uses simplified symbols to manage complexity. My goal is to reveal the "price" we pay for this simplification: the loss of history and the hollowing out of human experience into empty, easy-to-digest icons.
+My role will be a System Observer. I am interested in how our culture uses simplified symbols to manage complexity. My goal is to reveal the "price" we pay for this simplification, like the loss of history or how hollowing out human experience into an empty, easy-to-digest icon.
