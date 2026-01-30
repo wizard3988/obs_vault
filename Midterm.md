@@ -41,4 +41,4 @@ For the next stage of this project, I want to use **"System Mapping"** to track
 
 ### My Position as a Social Designer
 
-Finally, my position here is not as a fan or a historian, but as a **System Observer.** As a social designer, I am interested in the **Architecture of Representation.** I am questioning how our modern culture relies on simplified symbols to understand complex human experiences. By deconstructing this phenomenon, I want to reveal how these systems shape—and sometimes distort—the way we remember history and perceive other cultures.
+My role will be a System Observer. 
