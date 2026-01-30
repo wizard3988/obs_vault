@@ -19,7 +19,7 @@
 
 In this trimester, I want to start with Bruce Lee, but not looking at it as a biography. The Bruce Lee I see here is a dynamic cultural process. To me, "Bruce Lee" has evolved into a **cultural protocol**—a set of images and ideas that circulate and translate across different cultures and locations, which I call “Bruce Lee phenomenon”. This meaning didn’t stay fixed but kept changing by watching, using, or representing him.
 
-My focus will be when a complex figures enter different systems. How has their meaning been simplified, translate, or translate over time? 
+My focus of this project is a "Shift of Meaning" that occurs when a complex subject enters a system. How does it get simplified, re-translated or delete over time? 
 
 (關鍵字：簡化、轉譯、再造) (一張李小龍的簡單生平)（一張李小龍的複雜程度）（一張 Bruce Lee 但在不同時空的詮釋來講所謂的 Bruce lee phenomenon）
 
