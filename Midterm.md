@@ -27,5 +27,12 @@ My focus of this project is a "Shift of Meaning" that occurs when a complex subj
 
 It is important to recognize that Bruce Lee may not have clear aspirations for social reform; he may have originally pursued only personal fulfillment and breakthroughs in martial arts and acting. This allows me to see how **external systems** take over the narrative. Something we often take for granted, such as translation, representation, and categorization. These processes play a key role in shaping how things are understood, valued, or remembered, yet they are rarely neutral.
 
+### The Failure
+
+The "failure" in this process is a **systemic misalignment** between the representation and the original referent. This is most visible in the "Modern Quote" phenomenon:
+
+- In today’s digital world, a “quote” is often just a picture with a catchy phrase, without any real story or background. This can lead to **Temporal Decay**: the more you take a picture out of context, the less you remember what it was really about, and the more you focus on just getting it out there.
+
+- **The "Writing" of the Author:** When a quote is turned into a meme, the original subject (Bruce Lee) is no longer the speaker. The "speaker" is the person who created the meme, using the subject’s face as a **visual stamp of authority**. This is a "non-representation"—the image is being used to validate a thought that may have no connection to the subject's actual philosophy.
 
 (Icon 的產生)（偶像的產生）（他的影響能放大多大）（你對李小龍感興趣的點哪，你在哪看過他）（重複性）（無聊）（武力）（時代需求）（媒體批判）（獨特視角 （
