@@ -37,6 +37,6 @@ The "failure" here isn't about a lack of fame; it is a **Conceptual and Systemi
 
 ### How I’m going to do?
 
-I want to use “System Mapping” 
+I want to use “System Mapping” as the core design methodology.
 
-(Icon 的產生)（偶像的產生）（他的影響能放大多大）（你對李小龍感興趣的點哪，你在哪看過他）（重複性）（無聊）（武力）（時代需求）（媒體批判）（獨特視角 （
+This method can visualizes the abstract translation process, tracing the evolutionary path of the sign through different nodes
