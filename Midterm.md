@@ -37,7 +37,7 @@ The "failure" here isn't about a lack of fame; it is a **Conceptual and Systemi
 
 ### How I’m going to do?
 
-I am using **"System Mapping"** to track these points of displacement. I will visualize the "filters" in the system—tracing how information moves from an original context into others. I want to identify the specific moments where the logic is stripped away and replaced by "visual authority."
+For the next stage of this project, I want to use **"System Mapping"** to track the displacement. I will visualize the "filters" in the system—tracing how information moves from an original context into others. I want to identify the specific moments where the logic is stripped away and replaced by "visual authority."
 
 ### My Position as a Social Designer
 
