@@ -25,7 +25,7 @@ My focus of this project is a "Shift of Meaning" that occurs when a complex subj
 
 ### Why this focus?
 
-It is important to recognize that Bruce Lee may not have clear aspirations for social reform; he may have originally pursued only personal fulfillment and breakthroughs in martial arts and acting. This focus allows me to examine cultural dynamics that are often taken for granted, such as translation, representation, and categorization. These processes play a key role in shaping how things are understood, valued, or remembered, yet they are rarely neutral.
+It is important to recognize that Bruce Lee may not have clear aspirations for social reform; he may have originally pursued only personal fulfillment and breakthroughs in martial arts and acting. This allows me to see how **external systems** take over the narrative. Something we often taken for granted, such as translation, representation, and categorization. These processes play a key role in shaping how things are understood, valued, or remembered, yet they are rarely neutral.
 
 
 (Icon 的產生)（偶像的產生）（他的影響能放大多大）（你對李小龍感興趣的點哪，你在哪看過他）（重複性）（無聊）（武力）（時代需求）（媒體批判）（獨特視角 （
