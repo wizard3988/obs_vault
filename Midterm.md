@@ -31,7 +31,7 @@ It is important to recognize that Bruce Lee may not have clear aspirations for s
 
 The "failure" in this process is a **systemic misalignment** between the representation and the original referent. This is most visible in the "Modern Quote" phenomenon:
 
-- In today’s digital world, a “quote” is often just a picture with a catchy phrase, without any real story or background. This can lead to **Temporal Decay**: the more you take a picture out of context, the less you remember what it was really about, and the more you focus on just getting it out there.
+- **Conceptual Erasure:**   In today’s digital world, a “quote” is often just a picture with a catchy phrase, without any real background or history. This can lead to something called **Temporal Decay**: the more a quote is taken out of context, the more the original meaning gets lost, and we focus on how easy it is to share.
 
 - **The "Writing" of the Author:** When a quote is turned into a meme, the original subject (Bruce Lee) is no longer the speaker. The "speaker" is the person who created the meme, using the subject’s face as a **visual stamp of authority**. This is a "non-representation"—the image is being used to validate a thought that may have no connection to the subject's actual philosophy.
 
