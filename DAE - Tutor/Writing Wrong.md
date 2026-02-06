@@ -64,19 +64,18 @@ Generating Questions
 
 - Who are they?
 - What are they doing?
-- Why do they appeared at the same time?
+- Why do they appear at the same time?
 - Where is the location?
 - What makes them fight?
 - When has this happened?
 - Why is the car in the back blue?
 - Why does the car look damaged?
-- Who win?
+- Who wins?
 - Are there any witnesses who saw this?
 - Is there anyone who got hurt?
 - How do others think if they saw this?
-- How does this happened in the first place?
+- How did this happen in the first place?
 - Is this acting?
-- Why no one stop them?
-- Who capture this?
+- Why hasn’t anyone stopped them?
+- Who captured this?
 - Where do they come from?
-- 
