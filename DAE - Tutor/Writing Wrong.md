@@ -102,3 +102,8 @@ Political identity, diaspora. Add my own opinion (make a new option)
 - Why hasn’t anyone stopped them?
 - How do others think if they saw this?
 - How did this happen in the first place?
+
+“Three important questions”
+<font color="#9bbb59">- Does this evolved others? </font>
+<font color="#9bbb59">- How do others think if they saw this?</font>
+<font color="#9bbb59">- Who witness this fight?</font>
