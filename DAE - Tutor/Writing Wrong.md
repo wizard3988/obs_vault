@@ -77,12 +77,15 @@ Political identity, diaspora. Add my own opinion (make a new option)
 - Why hasn’t anyone stopped them?
 - Who captured this?
 - Where do they come from?
+- Does this evolved others? 
 
 ”Closed Question”
 - ~~Is this acting?~~ -> Where this thing happened?
 - ~~Are there any witnesses who saw this?~~ -> Who witness this fight?
 - ~~Is there anyone who got hurt?~~ ->What happened in the end? Hurt or safe?
+
 “Open-ended Question”
+- Does this evolved others? 
 - Who are they?
 - Who wins?
 - Who captured this?
