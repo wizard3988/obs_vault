@@ -107,3 +107,5 @@ Political identity, diaspora. Add my own opinion (make a new option)
 <font color="#9bbb59">- Does this involved others? </font>
 <font color="#9bbb59">- How do others think if they saw this?</font>
 <font color="#9bbb59">- Who witness this fight?</font>
+
+What’s the impact of 
