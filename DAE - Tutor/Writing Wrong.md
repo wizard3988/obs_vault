@@ -85,7 +85,7 @@ Political identity, diaspora. Add my own opinion (make a new option)
 - ~~Is there anyone who got hurt?~~ ->What happened in the end? Hurt or safe?
 
 “Open-ended Question”
-- Does this evolved others? 
+- Does this involved others? 
 - Who are they?
 - Who wins?
 - Who captured this?
@@ -104,6 +104,6 @@ Political identity, diaspora. Add my own opinion (make a new option)
 - How did this happen in the first place?
 
 “Three important questions”
-<font color="#9bbb59">- Does this evolved others? </font>
+<font color="#9bbb59">- Does this involved others? </font>
 <font color="#9bbb59">- How do others think if they saw this?</font>
 <font color="#9bbb59">- Who witness this fight?</font>
