@@ -74,3 +74,9 @@ Generating Questions
 - Are there any witnesses who saw this?
 - Is there anyone who got hurt?
 - How do others think if they saw this?
+- How does this happened in the first place?
+- Is this acting?
+- Why no one stop them?
+- Who capture this?
+- Where do they come from?
+- 
