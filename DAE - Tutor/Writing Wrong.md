@@ -79,3 +79,5 @@ Generating Questions
 - Why hasn’t anyone stopped them?
 - Who captured this?
 - Where do they come from?
+
+”Closed Question”
