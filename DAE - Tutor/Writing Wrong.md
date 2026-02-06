@@ -60,3 +60,4 @@ Political identity, diaspora. Add my own opinion (make a new option)
 
 ![[IMG_5400.webp]]
 
+Who are they?
