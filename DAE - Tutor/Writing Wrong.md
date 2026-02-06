@@ -62,10 +62,15 @@ Political identity, diaspora. Add my own opinion (make a new option)
 
 Generating Questions
 
-- Who are they? Bratt Pit & Bruce lee
-- What are they doing? Fighting
-- Why they shows in the same time?
+- Who are they?
+- What are they doing?
+- Why do they appeared at the same time?
 - Where is the location?
 - What makes them fight?
-- When is this happended?
-- 
+- When has this happened?
+- Why is the car in the back blue?
+- Why does the car look damaged?
+- Who win?
+- Are there any witnesses who saw this?
+- Is there anyone who got hurt?
+- How do others think if they saw this?
