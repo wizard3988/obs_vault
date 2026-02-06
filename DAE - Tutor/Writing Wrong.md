@@ -65,4 +65,5 @@ Generating Questions
 - Who are they? Bratt Pit & Bruce lee
 - What are they doing? Fighting
 - Why they shows in the same time?
+- Where is the location?
 - 
