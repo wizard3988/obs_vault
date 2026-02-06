@@ -58,9 +58,7 @@ Political identity, diaspora. Add my own opinion (make a new option)
 
 ---
 
-![[IMG_5400.webp]]
-
-Generating Questions
+![[IMG_5400.webp]]Generating Questions
 
 - Who are they?
 - What are they doing?
