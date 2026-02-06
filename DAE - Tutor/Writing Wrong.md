@@ -81,5 +81,23 @@ Generating Questions
 - Where do they come from?
 
 ”Closed Question”
-- ~~Is this acting?~~ -> 
+- ~~Is this acting?~~ -> Where this thing happened?
+- ~~Are there any witnesses who saw this?~~ -> Who witness this fight?
+- ~~Is there anyone who got hurt?~~ ->What happened in the end? Hurt or safe?
 “Open-ended Question”
+- Who are they?
+- Who wins?
+- Who captured this?
+- Who witness this fight?
+- When has this happened?
+- What are they doing?
+- What happened in the end? Hurt or safe?
+- What makes them fight?
+- Where is the location?
+- Where do they come from?
+- Why is the car in the back blue?
+- Why does the car look damaged?
+- Why do they appear at the same time?
+- Why hasn’t anyone stopped them?
+- How do others think if they saw this?
+- How did this happen in the first place?
