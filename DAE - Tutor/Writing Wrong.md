@@ -66,4 +66,6 @@ Generating Questions
 - What are they doing? Fighting
 - Why they shows in the same time?
 - Where is the location?
+- What makes them fight?
+- When is this happended?
 - 
