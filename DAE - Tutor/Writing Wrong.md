@@ -56,3 +56,7 @@ This picture is from a Hollywood movie called *Breakfast at Tiffany's 1961* The 
 
 Political identity, diaspora. Add my own opinion (make a new option)
 
+---
+
+![[IMG_5400.webp]]
+
