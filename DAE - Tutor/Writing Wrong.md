@@ -82,3 +82,4 @@ Generating Questions
 
 ”Closed Question”
 - ~~Is this acting?~~ -> 
+“Open-ended Question”
