@@ -2,7 +2,7 @@
 # Table of Contents
 
 Introduction
-1.1 Arrivederci / Bienvenue
+[1.1 Arrivederci / Bienvenue](obsidian://open?vault=obs_vault&file=Arrivederci%2C%20Bienvenue)
 1.2 The Architecture of Non-Entry
 1.3 The White Screen
 2.1 Below Zero
