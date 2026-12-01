@@ -11,4 +11,4 @@
 7. [[Chairlift ride]]: Fixed ski-lift transport that carries resort visitors over mountain slopes.
 8. [[Mobility system]]: The connected roads, buses, and ski lifts built to move visitors through the resort and across the pass.
 9. [[Pedestrian sidewalks]]: Paved walkways along village roads designed for foot traffic.
-10. [[Inspection booth]]: A fixed checkpoint along the route where officers stop and question travelers
+10. [[Inspection booth]]: A fixed checkpoint along the route where officers stop and question travelers.
