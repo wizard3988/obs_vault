@@ -1,5 +1,7 @@
 #Graduation #Project #Navigation 
 
+# Guiding-travelers-into-checkpoints
+
 1. [[Italian railway station]]: The train stop on the Italian side where cross-border travelers switch to buses or continue on foot.
 2. [[Italian state road]]: The main road climbing from Italy toward the mountain pass.
 3. [[French national road]]: The continuation of the main road on the French side of the border.
