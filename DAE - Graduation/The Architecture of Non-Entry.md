@@ -1,4 +1,4 @@
-#Thesis 
+#Graduation #Thesis 
 
 In Lucas Pope’s simulation game Papers, Please, border control is staged at an architectural archetype: an [[inspection booth]] where an official checks travel documents passed through a vehicle window before deciding whether to admit the traveler. At Montgenèvre, the customs booth on RN 94 long reduced the international border to this exact physical transaction: an officer stationed on duty at the roadway as a driver rolls down a window to pass a[[passport]] across the sill —an arrangement that still defines the roadside checkpoint today. For white European motorists, skiing families with roof racks, and chartered resort shuttles, this [[glazed timber booth (aubette)]] functions as an instrument of rapid dispatch. Stationed officers from the Police aux Frontières (PAF) conduct momentary glances through windshields at moving traffic, waving travelers through with a brief hand gesture in seconds so that private vehicles enter the resort village without interruption.
 

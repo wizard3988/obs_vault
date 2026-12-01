@@ -1,4 +1,4 @@
-#Thesis 
+#Graduation #Thesis 
 
 In an essay on the politics of visibility, Mariam Ben Slama contrasts the exposed "sun" of state scrutiny with the figure of the "mole"—an animal that survives by retreating beneath the surface and refusing to be seen. On the Montgenèvre pass, this tactic becomes an immediate physical necessity. French border police concentrate their patrols along the paved highway and at local bus stops, leaving non-white travelers exposed to immediate stops and identity checks. To avoid interception, exiles leave the cleared road behind, using the trees, gullies, and snowbanks to slip out of the direct sightlines of police patrols.
 
