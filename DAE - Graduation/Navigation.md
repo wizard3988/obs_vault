@@ -36,7 +36,7 @@
 
 <span style="background:#fff88f">6. [[snowcats (dameuses)]]:Grooming machines that level the snow at night, removing earlier tracks and changing the ground surface.</span>
 
-7. [[floodlights]]: Bright lights along main roads and slopes that affect night vision and leave surrounding areas dark.
+<span style="background:#fff88f">7. [[floodlights]]: Bright lights along main roads and slopes that affect night vision and leave surrounding areas dark.</span>
 
 8. [[smartphones]]: Used for digital maps and directions, though cold weather drains batteries and mountain terrain can affect GPS accuracy.
 
@@ -46,7 +46,7 @@
 
 # locating-bodies-across-the-mountain
 
-1. [[112]]: The European emergency number used by skiers and exiles to request help, which provides location details to responders.
+<span style="background:#fff88f">1. [[112]]: The European emergency number used by skiers and exiles to request help, which provides location details to responders.</span>
 
 2. [[VHF channel]]: A radio frequency used by mountain rescue and resort teams to share locations across the pass.
 
@@ -58,11 +58,11 @@
 
 6. [[drone cameras]]: Unmanned aerial cameras used to scan areas off the main roads.
 
-7. [[thermal scopes]]: Heat-sensing optics that show warmer objects against cold snow.
+<span style="background:#fff88f">7. [[thermal scopes]]: Heat-sensing optics that show warmer objects against cold snow.</span>
 
-8. [[flashlight]]: Handheld lights used by patrols to check dark areas, trees, and roadsides at night.
+<span style="background:#fff88f">8. [[flashlight]]: Handheld lights used by patrols to check dark areas, trees, and roadsides at night.</span>
 
-9. [[panoramic webcams]]: Elevated cameras showing wide live views of the slopes and pass.
+<span style="background:#fff88f">9. [[panoramic webcams]]: Elevated cameras showing wide live views of the slopes and pass.</span>
 
 10. [[resort camera]]: Fixed cameras positioned around ski lifts, stations, and approach areas.
 
