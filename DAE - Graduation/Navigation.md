@@ -24,7 +24,7 @@
 
 # losing-orientation-off-the-tourist-path
 
-1. [[snow]]: Covers ground markers, paths, and terrain features during winter.
+<span style="background:#fff88f">1. [[snow]]: Covers ground markers, paths, and terrain features during winter.</span>
 
 2. [[ski slopes]]: Marked ski runs during daytime hours that are harder to follow on foot at night.
 
@@ -34,7 +34,7 @@
 
 5. [[pedestrian sidewalks]]: Paved paths that end outside the village center, leaving walkers near roads or snowbanks.
 
-6. [[snowcats (dameuses)]]:Grooming machines that level the snow at night, removing earlier tracks and changing the ground surface.
+<span style="background:#fff88f">6. [[snowcats (dameuses)]]:Grooming machines that level the snow at night, removing earlier tracks and changing the ground surface.</span>
 
 7. [[floodlights]]: Bright lights along main roads and slopes that affect night vision and leave surrounding areas dark.
 
