@@ -47,18 +47,30 @@
 # locating-bodies-across-the-mountain
 
 1. [[112]]: The European emergency number used by skiers and exiles to request help, which provides location details to responders.
+
 2. [[VHF channel]]: A radio frequency used by mountain rescue and resort teams to share locations across the pass.
+
 3. [[two-way radio system]]: Handheld or vehicle radios used by patrols and staff to coordinate positions.
+
 4. [[PGHM helicopter]]: Mountain rescue aircraft used to search for and reach people in remote snow areas.
+
 5. [[police dog]] — Trained dogs used by border patrols to follow scents through snow and trees.
+
 6. [[drone cameras]]: Unmanned aerial cameras used to scan areas off the main roads.
+
 7. [[thermal scopes]]: Heat-sensing optics that show warmer objects against cold snow.
+
 8. [[flashlight]]: Handheld lights used by patrols to check dark areas, trees, and roadsides at night.
+
 9. [[panoramic webcams]]: Elevated cameras showing wide live views of the slopes and pass.
+
 10. [[resort camera]]: Fixed cameras positioned around ski lifts, stations, and approach areas.
+
 11. [[smartphones]]: Devices that connect to cell towers and share GPS coordinates during calls or network use.
+
 12. [[Wi-Fi masts]]: Relay equipment that carries local wireless signals and device connections.
-telecommunications provider Orange** — The French carrier infrastructure that registers when a mobile device connects on the French side.
+
+13. [[telecommunications provider Orange]]: The French carrier infrastructure that registers when a mobile device connects on the French side.
 
 
 
