@@ -49,7 +49,6 @@
 1. [[112]]: The European emergency number used by skiers and exiles to request help, which provides location details to responders.
 2. [[VHF channel]]: A radio frequency used by mountain rescue and resort teams to share locations across the pass.
 3. **two-way radio system** — Handheld or vehicle radios used by patrols and staff to coordinate positions.
-    
 - **PGHM helicopter** — Mountain rescue aircraft used to search for and reach people in remote snow areas.
     
 - **police dog** — Trained dogs used by border patrols to follow scents through snow and trees.
