@@ -22,5 +22,3 @@ Introduction
 Conclusion
 
 Bibliography
-
-**
