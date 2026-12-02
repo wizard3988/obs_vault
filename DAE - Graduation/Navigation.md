@@ -74,4 +74,4 @@
 
 ## Pre-final feedback from peer
 
-Explain it like audience is 8 years old
+Zoë: Explain it like audience is 8 years old
