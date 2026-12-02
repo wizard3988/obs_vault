@@ -76,4 +76,4 @@
 
 Zoë: Explain the context, to specificize the artifact, no need to involved the everything, will be nice to see the real footages.
 
-Video about the reverb, being chase and chaser, feel a bit of lonely, game footage (what is that game), night vision, manhunt aspect, very disconnect from the exiles people, 
+Video about the reverb, being chase and chaser, feel a bit of lonely, game footage (what is that game), night vision, manhunt aspect, feel disconnect from the exiles people, Sanha mentioned the video game, game had different stage, hidden gems in the game, a project in Van abbe museum, extraction material, 
