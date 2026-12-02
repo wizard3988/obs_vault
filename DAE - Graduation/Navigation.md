@@ -74,4 +74,5 @@
 
 ## Pre-final feedback from peer
 
-Zoë: Explain the context, to specificize the artific, no need to involved the everything, all real footages
+Zoë: Explain the context, to specificize the artifact, no need to involved the everything, will be nice to see the real footages.
+
