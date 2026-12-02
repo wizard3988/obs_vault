@@ -74,4 +74,4 @@
 
 ## Pre-final feedback from peer
 
-Zoë: Explain it like audience is 8 years old
+Zoë: Explain the context, to specificize the artific, no need to involved the everything, all real footages
