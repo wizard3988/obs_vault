@@ -74,6 +74,6 @@
 
 ## Pre-final feedback from peer
 
-Zoë: Explain the context, to specificity the artifact, no need to involved the everything, will be nice to see the real footages.
+Zoë: Explain the context, to specificity the artifact, no need to involve everything, will be nice to see the real footages.
 
 Aki asked the video about the reverb, being chase and chaser, Sanha feel a bit of lonely in the beginning, game footage (what is that game), the message of night vision is clear for the manhunt aspect, feel disconnect from the exiles people, Sanha mentioned the video game, game had different stage, hidden gems in the game, a project in Van abbe museum, extraction material, registration to create the characters, make them perform the way player want, if just film will create more questions about (where the footage from?) (who film it?) 
