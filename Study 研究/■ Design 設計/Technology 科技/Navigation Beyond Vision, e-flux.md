@@ -10,4 +10,7 @@ Disorientation may have become much more than a structural liability techno-lite
 
 Jennifer Gabrys
 
-I begin with Farocki’s computer game provocation to consider the question of where *this* word ends, especially through digital environmental sensing technologies turned to detecting environmental change. 
+I begin with Farocki’s computer game provocation to consider the question of where *this* word ends, especially through digital environmental sensing technologies turned to detecting environmental change.
+
+Which world is *this* world that could be ending? How might these sensor systems or perceptive capacities then be extended to attend to worlds that have already ended, or that might be hastened along in their ending?
+
