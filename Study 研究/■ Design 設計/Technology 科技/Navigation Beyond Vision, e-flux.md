@@ -8,3 +8,5 @@ Disorientation may have become much more than a structural liability techno-lite
 
 # Ocean Sensing and Navigation the End of this world
 
+Jennifer Gabrys
+
