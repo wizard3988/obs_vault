@@ -10,3 +10,4 @@ Disorientation may have become much more than a structural liability techno-lite
 
 Jennifer Gabrys
 
+I begin with Farocki’s computer game provocation to consider the question of where *this* word ends, especially through digital environmental sensing technologies turned to detecting environmental change. 
