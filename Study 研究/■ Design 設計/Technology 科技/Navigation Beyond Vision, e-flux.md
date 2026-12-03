@@ -1,2 +1,10 @@
 #e-flux #Technology #Navigation 
 
+# Introduction
+
+Freedom of movement rights, land and trespassing, restrictions, immigration laws, GPS regulations international trade protocols: They all codify and enforce (and constantly transform) the navigation condition, which turn informs this emergent politics (and actionability) of the image.
+
+Disorientation may have become much more than a structural liability techno-literacy, or security threat. It may instead be an ethical resource that we are only begging to explore.
+
+# Ocean Sensing and Navigation the End of this world
+
