@@ -76,7 +76,7 @@
 
 Zoë: Explain the context easier, specific the artifact with all these infrastructure, no need to involve everything, will be nice to see the real footages.(webcam from resort where really see people on the move)
 
-Ian: Would be nice to see the stakeholder context in the space (commercialize survelience)
+Ian: Would be nice to see the stakeholder context in the space (commercialize survelience) and maybe what’s the commercial income number from the site.  
 
 
 
