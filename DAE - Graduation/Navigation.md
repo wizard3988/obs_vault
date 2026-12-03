@@ -74,7 +74,7 @@
 
 ## Pre-final feedback from peer
 
-Zoë: Explain the context, to specificity the artifact, no need to involve everything, will be nice to see the real footages.(webcam from resort where really see people on the move)
+Zoë: Explain the context easier, specific the artifact with all these infrastructure, no need to involve everything, will be nice to see the real footages.(webcam from resort where really see people on the move)
 
 Ian: Would be nice to see the stakeholder context in the space (commercialize survelience)
 
