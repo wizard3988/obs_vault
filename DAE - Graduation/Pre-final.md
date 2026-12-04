@@ -1,4 +1,4 @@
-#Graduation #Project #Navigation 
+#Graduation #Project 
 
 ## Pre-final feedback from peer
 
