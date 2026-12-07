@@ -2,7 +2,7 @@
 
 # When Light Meets a Border Landscape
 
-Montgenèvre is a mountain town on the French-Italian border and an international ski destination. During the winter, tourists can cross between France and Italy through the interconnected ski domain, using chairlifts and groomed pistes without routine passport checks. But this freedom of movement is not shared by everyone. Since France reinstated internal border controls in 2015, police have carried out identity checks on the roads and public transport. People who are prevented from using these routes may have to cross the mountain on foot.
+Montgenèvre is a mountain town on the French-Italian border and an international ski destination. During the winter, tourists can cross between France and Italy through the interconnected ski domain, using chairlifts without routine passport checks. But this freedom of movement is not shared by everyone. Since France reinstated internal border controls in 2015, police have carried out identity checks on the roads and public transport. People who are prevented from using these routes may have to cross the mountain on foot.
 
 This difference is not simply about people choosing different ways to move. The infrastructure of the resort shapes which routes are accessible and under what conditions. The ski slopes are maintained for tourism, while the resort's radio network connects slope patrols to its directors, who can notify the border police when unauthorised walkers are spotted. The same landscape that enables tourists to move easily across the border is also a place where other people's movement is restricted and monitored.
 
