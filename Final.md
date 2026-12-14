@@ -4,4 +4,4 @@ Alice: How do I actually add the value to other? She’s the facilator. Still na
 
 Carlotta: History of the fabric, heritage, Can question a reality of how a fabric can became against us, how the fabric being using as a propogada. About the political aspect, About political (Gender, Right Win, Sexism)
 
-Moss: 
+Moss: What do you want achieve for the people know about the useless, Method of looking at thing, 
