@@ -7,3 +7,5 @@ Alice:
 
 How do I actually add the value to other? She’s the facilator. Still navigating the. do you any organization or people you want to approach?
 
+Carlotta:
+
