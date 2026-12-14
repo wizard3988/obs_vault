@@ -1,7 +1,7 @@
-       Sara K: 
+Sara K: 
    
-Sking is a lifestyle sport, it’s about how you present. Take sport thing out of context. how      ?
-o you know if you take things out of context not going back to the context. define the jargon big word. the meta level of the sport.
+Sking is a lifestyle sport, it’s about how you present. Take sport thing out of context. how?
+do you know if you take things out of context not going back to the context. define the jargon big word. the meta level of the sport.
 
 Alice: 
 
