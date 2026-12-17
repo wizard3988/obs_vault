@@ -39,3 +39,10 @@ one chapter & two chapter
 chapter 3 into 1 and 2
 
 Title for the chapter not just subtitle.
+
+In the moment it’s more a repetition. not to add extra
+
+Re-organized the chapter 3
+
+
+About the project.
