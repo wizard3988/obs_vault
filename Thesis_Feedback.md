@@ -32,4 +32,6 @@ Take the 3.1 elements to other section.
 
 Racial aspect, weath and racilazation.
 
-Expand the arguments from the 3 sectino s of the 
+Expand the arguments from the 3 sectinos of the
+
+
