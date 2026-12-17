@@ -24,3 +24,5 @@ Language (Grammar) 2
 
 Footnote brick, In the moment is not connect to the main text. 
 
+Repetition. 
+
