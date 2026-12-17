@@ -1,1 +1,1 @@
-Use the concept not dump the concept. Use concept as a tool. Good for explain the concept but still need to explain the concept to the reader
+Use the concept not dump the concept. Use concepts as a tool. Good for explaining the concept but still need to explain the concept to the reader. 
