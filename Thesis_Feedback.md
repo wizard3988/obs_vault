@@ -30,4 +30,4 @@ Define why use that term. Each term is a position. Citation. the fact of the cit
 
 Take the 3.1 elements to other section.
 
-Racial aspect, weath and racilazation
+Racial aspect, weath and racilazation.
