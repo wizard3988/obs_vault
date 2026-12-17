@@ -60,6 +60,6 @@ How the movement hide thing.
 
 You don’t need to put people in empathy mode to do solidarity. Cause a lot of the settle thing.
 
-Visibility of political. Right to opacity. We don’t need to
+Visibility of political. Right to opacity. 
 
 Landscape and how we look at the technology 
