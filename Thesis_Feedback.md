@@ -49,6 +49,6 @@ About the project.
 
 Tiffany Sia. On and-Off-screen imaginaries. Stage photography military.
 
-Jonathan crary.
+Jonathan crary. Techinique of observers. Perception is intergrate 
 
 Landscape and how we look at the technology 
