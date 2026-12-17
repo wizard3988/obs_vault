@@ -34,4 +34,8 @@ Racial aspect, weath and racilazation.
 
 Expand the arguments from the 3 sectinos of the
 
+one chapter & two chapter
 
+chapter 3 into 1 and 2
+
+Title for the chapter not just subtitle.
