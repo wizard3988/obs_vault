@@ -58,7 +58,7 @@ TJ shin. livestream (Gotta make time)
 
 How the movement hide thing.
 
-You don’t need to put people in empathy mode to do solidarity. Cause a lot of the settle thing.
+You don’t tneed to put people in empathy mode to do solidarity. Cause a lot of the settle thing.
 
 Visibility of political. Right to opacity. The power is constent shifting.  Power dynamic of the camera. (Floodlight on the site) The way of covering on the floodlight. Nature cover, thermal camera.
 
