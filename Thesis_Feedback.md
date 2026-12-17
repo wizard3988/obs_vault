@@ -46,3 +46,7 @@ Re-organized the chapter 3
 
 
 About the project.
+
+Tiffany Sia.
+
+Landscape and how we look at the technology 
