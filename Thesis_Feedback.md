@@ -13,7 +13,7 @@ Kill the repetition.
 For the 14th it needs to be design format but not printed.
 
 Central question and statement
-Structure Process
+Logical Structure Process
 Research
 Theory&Analysis
 Language
