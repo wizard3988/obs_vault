@@ -56,4 +56,8 @@ Japanese landscape theory. aka serial killer. Image is light. darkness and brigh
 
 TJ shin. livestream (Gotta make time)
 
+How the movement hide thing.
+
+
+
 Landscape and how we look at the technology 
