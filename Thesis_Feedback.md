@@ -7,3 +7,5 @@ Do not start the new section or paragraph in the previous using “This” What 
 Where the citation should be. Mention the fact, Can put the reference again and again. Fact also need a citation.
 
 Glossary. Conclusion is to summarize the argument and how it answers the research question. What should not happen in the conclusion. It’s not a place to add new concepts or new ideas. An abstract is a paragraph that summarizes your text. top information. The statement of the AI use in the front the purpose of using it in what way. Danae will not use it for synthesized or interpreted output. Make your meaning out of yourself. 
+
+Kill the repetition. 
