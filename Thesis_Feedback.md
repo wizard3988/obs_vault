@@ -50,8 +50,10 @@ About the project.
 Tiffany Sia. On and-Off-screen imaginaries. Stage photography military.
 
 Jonathan crary. Techinique of observers. Perception is intergrate 
-camera of obscure. percetion of cinema. suscention of perception.
+camera of obscure. perception of cinema. suscention of perception.
 
 Japanese landscape theory. aka serial killer. Image is light. darkness and brightness. 
+
+TJ shin. livestream (Gotta make time)
 
 Landscape and how we look at the technology 
