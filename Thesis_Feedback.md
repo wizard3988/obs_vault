@@ -47,6 +47,8 @@ Re-organized the chapter 3
 
 About the project.
 
-Tiffany Sia.
+Tiffany Sia. On and-Off-screen imaginaries. Stage photography military.
+
+Jonathan crary.
 
 Landscape and how we look at the technology 
