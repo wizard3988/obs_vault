@@ -60,6 +60,6 @@ How the movement hide thing.
 
 You don’t need to put people in empathy mode to do solidarity. Cause a lot of the settle thing.
 
-Visibility of political. Right to opacity. The power is constent shifting.  
+Visibility of political. Right to opacity. The power is constent shifting.  Power dynamic of the camera. 
 
 Landscape and how we look at the technology 
