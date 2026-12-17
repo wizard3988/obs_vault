@@ -26,3 +26,5 @@ Footnote brick, In the moment is not connect to the main text.
 
 Repetition. 
 
+Define why use that term. Each term is a position. Citation. the fact of the citation
+
