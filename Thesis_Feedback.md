@@ -28,4 +28,6 @@ Repetition.
 
 Define why use that term. Each term is a position. Citation. the fact of the citation. break into 2 paragraph. 
 
+Take the 3.1 elements to other section.
+
 Racial aspect, weath and racilazation
