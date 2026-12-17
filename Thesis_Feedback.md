@@ -10,7 +10,7 @@ Glossary. Conclusion is to summarize the argument and how it answers the researc
 
 Kill the repetition.
 
-For the 14th it needs to be design format but not printed.
+For the 14th it needs to be in design format but not printed.
 
 Central question and statement
 Logical Structure Process
