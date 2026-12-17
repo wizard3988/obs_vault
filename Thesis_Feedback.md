@@ -14,11 +14,13 @@ Kill the repetition.
 
 For the 14th it needs to be in design format but not printed.
 
-Central question and statement
-Logical Structure Process
-Research
-Theory&Analysis
-Language (Grammar)
+Central question and statement 4
+Logical Structure Process 4
+Research 4
+Theory&Analysis 3
+Language (Grammar) 2
 
 # 1 on 1
+
+Footnote brick, In the moment is not connect to the main text. 
 
