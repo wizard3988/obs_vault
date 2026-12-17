@@ -58,6 +58,8 @@ TJ shin. livestream (Gotta make time)
 
 How the movement hide thing.
 
-You don’t need to put people in epathy mode to do solidarity. Cause a lot of the settle thing
+You don’t need to put people in empathy mode to do solidarity. Cause a lot of the settle thing.
+
+Visibility of political. Right to opacity. We don’t need to
 
 Landscape and how we look at the technology 
