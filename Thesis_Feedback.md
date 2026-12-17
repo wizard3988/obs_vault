@@ -58,6 +58,6 @@ TJ shin. livestream (Gotta make time)
 
 How the movement hide thing.
 
-
+You don’t need to put people in epathy mode to do solidarity. Cause a lot of the settle thing
 
 Landscape and how we look at the technology 
